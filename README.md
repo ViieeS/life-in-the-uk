@@ -71,4 +71,5 @@ only, with Issues: read and write.
 - **Code:** MIT, see `LICENSE`. The licence does not cover the study content in `src/data/` and `public/hints/`.
 - **Rank, item and scene images** (`src/assets/ranks`, `items`, `scenes`): generated with OpenAI Codex for this app.
 - **Sounds:** CC0, each credited in `src/lib/sound.ts`.
-- **Pictures on cards:** loaded from Wikimedia Commons, each under its own licence.
+- **Pictures on cards:** loaded from Wikimedia Commons, each under its own licence. The card credits each one
+  (author, licence, file page) from `src/lib/picture-credits.json`, written by `node scripts/picture-credits.mjs`.

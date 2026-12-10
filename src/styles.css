@@ -193,6 +193,15 @@ button.active { border-color: var(--accent); color: var(--accent); font-weight: 
 .card .media-gallery figcaption { font-size: 12px; margin-top: 4px; }
 .card .media-gallery button.zoom { display: block; width: auto; max-width: 100%; padding: 0; border: 0; border-radius: 10px; background: none; cursor: zoom-in; }
 .card .media-gallery figcaption a, .card .media-audio a { color: var(--muted); }
+/* Picture credits: an ⓘ after the caption opens author, licence and file page on their own line. */
+.card .photo-caption { margin: 4px 0 0; font-size: 12px; color: var(--muted); }
+button.credit-toggle { position: relative; margin: 0 0 0 4px; padding: 0 2px; border: 0; border-radius: 4px; background: none; color: var(--muted); font-size: 13px; line-height: 1; }
+button.credit-toggle::before { content: ""; position: absolute; inset: -10px -8px; }
+button.credit-toggle.on { color: var(--fg); }
+.card .credit { display: block; margin-top: 2px; font-size: 11px; color: var(--muted); overflow-wrap: anywhere; }
+.card .credit a { color: inherit; }
+/* Wraps at the picture's width instead of widening the gallery item. */
+.card .media-gallery .credit { width: 0; min-width: 100%; }
 .card .media-audio { margin: 12px 0 0; font-size: 13px; }
 .card .media-audio audio { display: block; width: 100%; margin-bottom: 4px; }
 /* Every ref is a handbook section, so the book icon replaces the words. */
@@ -612,6 +621,8 @@ button.primary.checkpoint-next small { font-size: 13px; font-weight: 400; color:
 .picture-zoom figcaption { position: relative; z-index: 1; padding: 2px 8px; border-radius: 6px; background: rgb(0 0 0 / 0.6); }
 .picture-zoom .close { position: absolute; top: max(8px, env(safe-area-inset-top)); right: 8px; z-index: 2; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: rgb(0 0 0 / 0.5); color: #fff; font-size: 20px; }
 .picture-zoom figcaption { font-size: 14px; text-align: center; color: rgb(255 255 255 / 0.8); }
+.picture-zoom .credit { display: block; font-size: 12px; overflow-wrap: anywhere; }
+.picture-zoom .credit a { color: inherit; }
 .picture-zoom .count { white-space: nowrap; }
 .picture-zoom .step { position: absolute; top: 50%; z-index: 2; width: 44px; height: 44px; margin-top: -22px; padding: 0; border: 0; border-radius: 50%; background: rgb(0 0 0 / 0.5); color: #fff; font-size: 28px; line-height: 1; }
 .picture-zoom .step.prev { left: 8px; }
