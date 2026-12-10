@@ -1,11 +1,12 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { onRequestPost } from "../functions/api/flag";
+import { COMMENTS_PER_ISSUE } from "../server/github";
 
 const env = { GITHUB_TOKEN: "t" };
 const post = (body: unknown) =>
-  onRequestPost({ request: new Request("https://x/api/flag", { method: "POST", body: JSON.stringify(body) }), env });
+  onRequestPost({ request: new Request("https://x/api/flag", { method: "POST", headers: { Origin: "https://x" }, body: JSON.stringify(body) }), env });
 
-function mockGitHub(openIssues: { number: number; title: string }[]) {
+function mockGitHub(openIssues: { number: number; title: string; comments?: number }[]) {
   const calls: { url: string; method: string; body?: { title?: string; body: string } }[] = [];
   vi.stubGlobal("fetch", async (url: string, init?: RequestInit) => {
     calls.push({ url, method: init?.method ?? "GET", body: init?.body ? JSON.parse(init.body as string) : undefined });
@@ -47,6 +48,12 @@ describe("POST /api/flag", () => {
     const calls = mockGitHub([{ number: 7, title: "Flagged card: g-chartists-demand" }]);
     const res = await post({ id: "g-chartists-demand", note: "" });
     expect(res.status).toBe(200);
+    expect(calls.filter((c) => c.method === "POST")).toHaveLength(0);
+  });
+
+  it("drops further notes once a card holds many", async () => {
+    const calls = mockGitHub([{ number: 7, title: "Flagged card: g-chartists-demand", comments: COMMENTS_PER_ISSUE }]);
+    expect((await post({ id: "g-chartists-demand", note: "again" })).status).toBe(200);
     expect(calls.filter((c) => c.method === "POST")).toHaveLength(0);
   });
 });

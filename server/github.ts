@@ -9,6 +9,8 @@ export interface Issue {
   number: number;
   title: string;
   body: string | null;
+  created_at?: string;
+  comments?: number;
 }
 
 export function githubClient(env: Env) {
@@ -37,4 +39,30 @@ export function githubClient(env: Env) {
   };
 }
 
-export const quote = (text: string) => `> ${text.replace(/\n/g, "\n> ")}`;
+/**
+ * Anonymous text as a quote in a public issue. Links are cut, so a spam post is worth nothing to its sender, and an
+ * @mention is broken with a zero-width space, so a post can't make GitHub notify anyone.
+ */
+export function quote(text: string): string {
+  const safe = text
+    .replace(/\b(?:https?:\/\/|www\.)\S+/gi, "[link removed]")
+    .replace(/@(?=[A-Za-z0-9])/g, "@\u200b");
+  return `> ${safe.replace(/\n/g, "\n> ")}`;
+}
+
+/** New issues an anonymous caller may open per hour, all of them together: a flood waits instead of filling the repo. */
+export const ISSUES_PER_HOUR = 10;
+/** Notes one flagged card collects before further ones are dropped. */
+export const COMMENTS_PER_ISSUE = 20;
+
+/**
+ * Refuses a post from another site (a browser sends Origin on every POST) and a post past the hourly cap, counted
+ * from the open issues' creation times. Null lets the post through.
+ */
+export function refuse(request: Request, open: Issue[], now: Date): Response | null {
+  const origin = request.headers.get("Origin");
+  if (!origin || new URL(origin).host !== new URL(request.url).host) return Response.json({ error: "forbidden" }, { status: 403 });
+  const hourAgo = now.getTime() - 60 * 60 * 1000;
+  const recent = open.filter((i) => i.created_at && Date.parse(i.created_at) > hourAgo).length;
+  return recent >= ISSUES_PER_HOUR ? Response.json({ error: "too many reports, try later" }, { status: 429 }) : null;
+}

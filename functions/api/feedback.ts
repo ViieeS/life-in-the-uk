@@ -1,7 +1,7 @@
 // Cloudflare Pages Function: POST /api/feedback {text} → a GitHub issue, for bugs and ideas sent from the Guide.
 // Unlike /api/flag the text is free-form, so it is length-capped, and an exact repeat of an open issue (a double
 // tap or a retry after a lost response) is dropped. Repeats match on the whole text: titles alone collide.
-import { githubClient, quote, type Env } from "../../server/github";
+import { githubClient, quote, refuse, type Env } from "../../server/github";
 
 const TEXT_MAX = 2000;
 const TITLE_MAX = 70;
@@ -17,6 +17,8 @@ export async function onRequestPost({ request, env }: { request: Request; env: E
   const github = githubClient(env);
   const open = await github.openIssues();
   if (!open) return Response.json({ error: "GitHub unavailable" }, { status: 502 });
+  const refused = refuse(request, open, new Date());
+  if (refused) return refused;
   const body = quote(text);
   if (open.some((i) => i.body === body)) return Response.json({ ok: true });
 

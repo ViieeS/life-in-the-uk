@@ -1,6 +1,6 @@
 // Cloudflare Pages Function: POST /api/flag {id, note?} → a GitHub issue, so people without a GitHub account
 // can report a wrong card. The token lives in the Pages project's env, never in the client.
-import { githubClient, quote, type Env } from "../../server/github";
+import { COMMENTS_PER_ISSUE, githubClient, quote, refuse, type Env } from "../../server/github";
 import government from "../../src/data/government.json";
 import history from "../../src/data/history.json";
 import society from "../../src/data/society.json";
@@ -26,6 +26,8 @@ export async function onRequestPost({ request, env }: { request: Request; env: E
   const title = `Flagged card: ${card.id}`;
   const open = await github.openIssues();
   if (!open) return Response.json({ error: "GitHub unavailable" }, { status: 502 });
+  const refused = refuse(request, open, new Date());
+  if (refused) return refused;
   const existing = open.find((i) => i.title === title);
 
   const body = [
@@ -39,9 +41,10 @@ export async function onRequestPost({ request, env }: { request: Request; env: E
     .filter(Boolean)
     .join("\n");
 
-  // A repeat flag adds a comment only when it carries a new note; otherwise the open issue already says it all.
+  // A repeat flag adds a comment only when it carries a new note; otherwise the open issue already says it all. A
+  // card already holding many notes takes no more: past that they are noise, or a flood.
   const res = existing
-    ? note
+    ? note && (existing.comments ?? 0) < COMMENTS_PER_ISSUE
       ? await github.comment(existing.number, quote(note))
       : null
     : await github.create(title, body);

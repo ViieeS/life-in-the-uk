@@ -1,11 +1,12 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { onRequestPost } from "../functions/api/feedback";
+import { ISSUES_PER_HOUR } from "../server/github";
 
 const env = { GITHUB_TOKEN: "t" };
 const post = (body: unknown) =>
-  onRequestPost({ request: new Request("https://x/api/feedback", { method: "POST", body: JSON.stringify(body) }), env });
+  onRequestPost({ request: new Request("https://x/api/feedback", { method: "POST", headers: { Origin: "https://x" }, body: JSON.stringify(body) }), env });
 
-function mockGitHub(openIssues: { number: number; title: string; body: string | null }[]) {
+function mockGitHub(openIssues: { number: number; title: string; body: string | null; created_at?: string }[]) {
   const created: { title: string; body: string }[] = [];
   vi.stubGlobal("fetch", async (_url: string, init?: RequestInit) => {
     if (init?.method === "POST") created.push(JSON.parse(init.body as string));
@@ -43,5 +44,28 @@ describe("POST /api/feedback", () => {
     const created = mockGitHub([{ number: 9, title: "Feedback: Feedback", body: "> Feedback\n> Timeline crashes" }]);
     await post({ text: "Feedback\nPlease add larger text" });
     expect(created.map((c) => c.body)).toEqual(["> Feedback\n> Please add larger text"]);
+  });
+
+  it("refuses a post from another site", async () => {
+    const created = mockGitHub([]);
+    const res = await onRequestPost({
+      request: new Request("https://x/api/feedback", { method: "POST", headers: { Origin: "https://spam.example" }, body: JSON.stringify({ text: "hi" }) }),
+      env,
+    });
+    expect(res.status).toBe(403);
+    expect(created).toHaveLength(0);
+  });
+
+  it("waits once the hourly cap of new issues is reached", async () => {
+    const now = new Date().toISOString();
+    const created = mockGitHub(Array.from({ length: ISSUES_PER_HOUR }, (_, i) => ({ number: i, title: `Feedback: ${i}`, body: null, created_at: now })));
+    expect((await post({ text: "one more" })).status).toBe(429);
+    expect(created).toHaveLength(0);
+  });
+
+  it("cuts links and breaks @mentions in the public text", async () => {
+    const created = mockGitHub([]);
+    await post({ text: "Buy at https://spam.example/x and www.spam.example, cc @someone" });
+    expect(created[0].body).toBe("> Buy at [link removed] and [link removed] cc @\u200bsomeone");
   });
 });
