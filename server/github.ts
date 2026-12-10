@@ -44,10 +44,12 @@ export function githubClient(env: Env) {
  * @mention is broken with a zero-width space, so a post can't make GitHub notify anyone.
  */
 export function quote(text: string): string {
-  const safe = text
-    .replace(/\b(?:https?:\/\/|www\.)\S+/gi, "[link removed]")
-    .replace(/@(?=[A-Za-z0-9])/g, "@\u200b");
-  return `> ${safe.replace(/\n/g, "\n> ")}`;
+  return `> ${defang(text).replace(/\n/g, "\n> ")}`;
+}
+
+/** Anonymous text with its links cut and its @mentions broken, for anywhere it shows in public: a quote or a title. */
+export function defang(text: string): string {
+  return text.replace(/\b(?:https?:\/\/|www\.)\S+/gi, "[link removed]").replace(/@(?=[A-Za-z0-9])/g, "@\u200b");
 }
 
 /** New issues an anonymous caller may open per hour, all of them together: a flood waits instead of filling the repo. */

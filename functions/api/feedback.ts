@@ -1,7 +1,7 @@
 // Cloudflare Pages Function: POST /api/feedback {text} → a GitHub issue, for bugs and ideas sent from the Guide.
 // Unlike /api/flag the text is free-form, so it is length-capped, and an exact repeat of an open issue (a double
 // tap or a retry after a lost response) is dropped. Repeats match on the whole text: titles alone collide.
-import { githubClient, quote, refuse, type Env } from "../../server/github";
+import { defang, githubClient, quote, refuse, type Env } from "../../server/github";
 
 const TEXT_MAX = 2000;
 const TITLE_MAX = 70;
@@ -11,7 +11,7 @@ export async function onRequestPost({ request, env }: { request: Request; env: E
   const text = typeof input?.text === "string" ? input.text.trim().slice(0, TEXT_MAX) : "";
   if (!text) return Response.json({ error: "text is required" }, { status: 400 });
 
-  const firstLine = text.split("\n")[0];
+  const firstLine = defang(text.split("\n")[0]);
   const title = `Feedback: ${firstLine.length > TITLE_MAX ? `${firstLine.slice(0, TITLE_MAX - 1)}…` : firstLine}`;
 
   const github = githubClient(env);

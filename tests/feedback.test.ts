@@ -67,5 +67,6 @@ describe("POST /api/feedback", () => {
     const created = mockGitHub([]);
     await post({ text: "Buy at https://spam.example/x and www.spam.example, cc @someone" });
     expect(created[0].body).toBe("> Buy at [link removed] and [link removed] cc @\u200bsomeone");
+    expect(created[0].title).toBe("Feedback: Buy at [link removed] and [link removed] cc @\u200bsomeone");
   });
 });
