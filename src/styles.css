@@ -195,7 +195,12 @@ button.active { border-color: var(--accent); color: var(--accent); font-weight: 
 .card .media-gallery figcaption a, .card .media-audio a { color: var(--muted); }
 /* Notices and credits at the foot of the Guide: folded and small, the picture list long. */
 .credits { margin-top: 24px; font-size: 13px; color: var(--muted); }
-.credits summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; }
+.credits summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; list-style: none; }
+.credits summary::-webkit-details-marker { display: none; }
+/* The same chevron as the Guide's topics, so the line reads as something to open. */
+.credits summary::after { content: "›"; margin-left: 6px; font-size: 18px; transition: transform 0.2s ease-out; }
+.credits[open] summary::after { transform: rotate(90deg); }
+@media (prefers-reduced-motion: reduce) { .credits summary::after { transition: none; } }
 .credits p { margin: 0 0 8px; line-height: 1.45; }
 .credits ul { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; overflow-wrap: anywhere; }
 .credits a { color: inherit; }
