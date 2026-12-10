@@ -1,0 +1,118 @@
+{
+  "id": "what-is-uk",
+  "title": "What is the UK?",
+  "lessons": [
+    {
+      "id": "what-is-uk-four-countries",
+      "title": "Four countries, one UK",
+      "story": [
+        {
+          "text": "The UK is four countries: **England, Scotland, Wales and Northern Ireland**. Northern Ireland is in; the rest of Ireland is **an independent country**.",
+          "cards": [
+            "w-four-nations",
+            "w-rest-of-ireland"
+          ]
+        },
+        {
+          "text": "The official name spells it out: **the United Kingdom of Great Britain and Northern Ireland**.",
+          "cards": [
+            "w-official-name"
+          ]
+        },
+        {
+          "text": "**Great Britain** is the narrower term: **England, Scotland and Wales only**. The part it leaves out is **Northern Ireland**.",
+          "cards": [
+            "w-great-britain",
+            "w-ni-not-gb"
+          ]
+        },
+        {
+          "text": "Don't confuse it with plain 'Britain', 'British Isles' and 'British': the handbook uses these for **everyone in the UK**.",
+          "cards": [
+            "w-britain-british"
+          ]
+        },
+        {
+          "text": "The UK is governed by the parliament sitting at **Westminster**. Scotland, Wales and Northern Ireland also have **their own parliaments or assemblies**, with **devolved powers** in defined areas.",
+          "cards": [
+            "w-westminster",
+            "w-devolved"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Great Britain",
+          "England, Scotland, Wales"
+        ],
+        [
+          "United Kingdom",
+          "England, Scotland, Wales, NI"
+        ],
+        [
+          "Rest of Ireland",
+          "Independent country"
+        ],
+        [
+          "Westminster",
+          "Where the UK Parliament sits"
+        ],
+        [
+          "'British' in the handbook",
+          "Everyone in the UK"
+        ]
+      ]
+    },
+    {
+      "id": "what-is-uk-linked-not-part",
+      "title": "Linked, but not part",
+      "story": [
+        {
+          "text": "**The Channel Islands and the Isle of Man** are closely linked with the UK, yet **not part of it**. They have their own governments.",
+          "cards": [
+            "w-crown-dep-status",
+            "w-crown-dependencies"
+          ]
+        },
+        {
+          "text": "Their name: **Crown dependencies**. So **the Isle of Man** is **a Crown dependency**.",
+          "cards": [
+            "w-crown-dep-name",
+            "w-isle-of-man"
+          ]
+        },
+        {
+          "text": "In other parts of the world lie the **British overseas territories** — the handbook names **St Helena and the Falkland Islands**.",
+          "cards": [
+            "w-overseas-examples",
+            "w-st-helena"
+          ]
+        },
+        {
+          "text": "Same rule as the Crown dependencies: overseas territories are linked to the UK but **not part of it**.",
+          "cards": [
+            "w-overseas-status"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Isle of Man",
+          "Crown dependency"
+        ],
+        [
+          "St Helena",
+          "Overseas territory"
+        ],
+        [
+          "Northern Ireland",
+          "Part of the UK"
+        ],
+        [
+          "Rest of Ireland",
+          "Independent country"
+        ]
+      ]
+    }
+  ]
+}

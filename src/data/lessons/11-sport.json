@@ -1,0 +1,684 @@
+{
+  "id": "sport",
+  "title": "Sport",
+  "lessons": [
+    {
+      "id": "sport-stadiums-games",
+      "title": "Stadiums and three Games",
+      "story": [
+        {
+          "text": "**Cricket**, **football**, **lawn tennis**, **golf** and **rugby**: five famous sports that began in Britain.",
+          "cards": [
+            "s-sports-began"
+          ]
+        },
+        {
+          "text": "Big sporting events fill major stadiums such as **Wembley Stadium** (**London**) and the **Millennium Stadium** (**Cardiff**).",
+          "cards": [
+            "s-wembley",
+            "s-millennium-stadium"
+          ]
+        },
+        {
+          "text": "The UK has hosted the Olympic Games **three** times: in **1908**, **1948** and **2012**.",
+          "cards": [
+            "s-olympics-count",
+            "s-olympics-years",
+            "s-olympics-1908",
+            "s-olympics-1948"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Wembley Stadium",
+          "London"
+        ],
+        [
+          "Millennium Stadium",
+          "Cardiff"
+        ],
+        [
+          "First UK Olympics",
+          "1908"
+        ],
+        [
+          "Second UK Olympics",
+          "1948"
+        ],
+        [
+          "Three",
+          "Olympics hosted by the UK"
+        ]
+      ]
+    },
+    {
+      "id": "sport-london-2012",
+      "title": "London 2012",
+      "story": [
+        {
+          "when": "2012",
+          "text": "London hosts the **Olympic** and **Paralympic** Games in **2012**. The main Olympic site is at **Stratford**, in **East London**.",
+          "cards": [
+            "s-olympics-2012",
+            "s-olympic-site"
+          ]
+        },
+        {
+          "text": "The British team succeeds across a wide range of sports and ends **third** in the medal table.",
+          "cards": [
+            "s-2012-table"
+          ]
+        },
+        {
+          "text": "**Mo Farah**, a distance runner born in **Somalia**, wins gold in both the **5,000** and **10,000 metres**. No Briton had won Olympic gold over 10,000 metres before him.",
+          "cards": [
+            "s-farah",
+            "s-farah-events",
+            "s-farah-born"
+          ]
+        },
+        {
+          "text": "**Dame Jessica Ennis-Hill** takes gold in the **heptathlon**, which is made up of **seven** different track and field events.",
+          "cards": [
+            "s-ennis",
+            "s-heptathlon"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Jessica Ennis-Hill",
+          "Heptathlon gold"
+        ],
+        [
+          "Mo Farah",
+          "5,000 and 10,000 m"
+        ],
+        [
+          "Main 2012 Olympic site",
+          "Stratford"
+        ],
+        [
+          "2012 medal table",
+          "Third"
+        ],
+        [
+          "Heptathlon events",
+          "Seven"
+        ]
+      ]
+    },
+    {
+      "id": "sport-paralympians",
+      "title": "Paralympians",
+      "story": [
+        {
+          "text": "The Paralympics grow out of the work of **Sir Ludwig Guttmann**, a German refugee, at **Stoke Mandeville** hospital in **Buckinghamshire**. He found new ways to treat spinal injuries and got patients to take up exercise and sport.",
+          "cards": [
+            "s-guttman",
+            "s-stoke-mandeville"
+          ]
+        },
+        {
+          "text": "**Baroness Tanni Grey-Thompson**, an athlete who uses a wheelchair, wins **16** Paralympic medals, **11** of them gold, in races over five Paralympic Games.",
+          "cards": [
+            "s-tanni",
+            "s-tanni-medals"
+          ]
+        },
+        {
+          "text": "**David Weir**, also a Paralympian who uses a wheelchair, takes **six golds** over two Paralympic Games. He and **Tanni Grey-Thompson** have both won the **London Marathon**.",
+          "cards": [
+            "s-weir",
+            "s-marathon-six"
+          ]
+        },
+        {
+          "text": "**Ellie Simmonds** wins **swimming** golds at the 2008, 2012 and 2016 Paralympics. In 2008 she is the **youngest** member of the British team.",
+          "cards": [
+            "s-simmonds",
+            "s-simmonds-sport"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Ludwig Guttmann",
+          "Stoke Mandeville"
+        ],
+        [
+          "Tanni Grey-Thompson",
+          "16 medals, 11 gold"
+        ],
+        [
+          "David Weir",
+          "Six golds, two Games"
+        ],
+        [
+          "Ellie Simmonds",
+          "Swimming"
+        ]
+      ]
+    },
+    {
+      "id": "sport-records",
+      "title": "Runners, skaters, cyclists",
+      "story": [
+        {
+          "when": "1954",
+          "text": "**Sir Roger Bannister** runs a **mile** in under **four minutes** in **1954**, the first man in the world to do it.",
+          "cards": [
+            "s-bannister",
+            "s-bannister-1954"
+          ]
+        },
+        {
+          "text": "**Jayne Torvill** and **Christopher Dean** win Olympic gold for **ice dancing** in **1984**, and four world championships in a row.",
+          "cards": [
+            "s-torvill-dean",
+            "s-torvill-sport"
+          ]
+        },
+        {
+          "when": "2004",
+          "text": "**Dame Kelly Holmes** wins **two gold medals** for **running** at the 2004 Olympic Games.",
+          "cards": [
+            "s-kelly-holmes"
+          ]
+        },
+        {
+          "text": "Two cyclists. The Scot **Sir Chris Hoy** has six Olympic golds and one silver, plus **11** world championship titles.",
+          "cards": [
+            "s-hoy",
+            "s-hoy-world"
+          ]
+        },
+        {
+          "when": "2012, 2016",
+          "text": "In 2012 **Sir Bradley Wiggins** becomes the first Briton to win the **Tour de France**. By the end of the 2016 Games he has **eight** Olympic medals.",
+          "cards": [
+            "s-wiggins",
+            "s-wiggins-medals"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Roger Bannister",
+          "Four-minute mile"
+        ],
+        [
+          "Torvill and Dean",
+          "Ice dancing"
+        ],
+        [
+          "Kelly Holmes",
+          "Two running golds"
+        ],
+        [
+          "Chris Hoy",
+          "11 world titles"
+        ],
+        [
+          "Bradley Wiggins",
+          "Tour de France"
+        ]
+      ],
+      "order": [
+        "Bannister's four-minute mile",
+        "Torvill and Dean's Olympic gold",
+        "Kelly Holmes's two Olympic golds",
+        "Wiggins wins the Tour de France"
+      ],
+      "orderWhen": {
+        "Bannister's four-minute mile": "1954",
+        "Torvill and Dean's Olympic gold": "1984",
+        "Kelly Holmes's two Olympic golds": "2004",
+        "Wiggins wins the Tour de France": "2012"
+      }
+    },
+    {
+      "id": "sport-cricket",
+      "title": "Cricket",
+      "story": [
+        {
+          "text": "**Cricket** began in **England** and is now played in many countries. A game can go on for **up to five days** and still end in a draw.",
+          "cards": [
+            "s-cricket-origin",
+            "s-cricket-days"
+          ]
+        },
+        {
+          "text": "Its phrases have entered everyday English: '**rain stopped play**', '**batting on a sticky wicket**', 'it's just not cricket'.",
+          "cards": [
+            "s-cricket-idioms",
+            "s-cricket-rain"
+          ]
+        },
+        {
+          "text": "The most famous competition is **the Ashes**: a series of **Test** matches between **England** and **Australia**.",
+          "cards": [
+            "s-ashes"
+          ]
+        },
+        {
+          "text": "**Baron (Ian) Botham** captains the English cricket team and holds English Test records for both **batting** and **bowling**.",
+          "cards": [
+            "s-botham"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "The Ashes",
+          "England v Australia"
+        ],
+        [
+          "A cricket game",
+          "Up to five days"
+        ],
+        [
+          "Ian Botham",
+          "Batting and bowling"
+        ],
+        [
+          "Sticky wicket",
+          "A cricket saying"
+        ]
+      ]
+    },
+    {
+      "id": "sport-football",
+      "title": "Football",
+      "story": [
+        {
+          "text": "**Football** is the UK's **most popular sport**. The first **professional** clubs form in the **late 19th century**.",
+          "cards": [
+            "s-football-popular",
+            "s-football-clubs"
+          ]
+        },
+        {
+          "text": "England, Scotland, Wales and Northern Ireland each run separate leagues. The **English Premier League** draws a huge **international audience**, and many of the world's best players play in it.",
+          "cards": [
+            "s-premier-league"
+          ]
+        },
+        {
+          "when": "1966",
+          "text": "England wins the **World Cup** in **1966**, a tournament **hosted in the UK**. The captain is **Bobby Moore**.",
+          "cards": [
+            "s-world-cup-1966",
+            "s-england-only-win",
+            "s-bobby-moore"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Most popular UK sport",
+          "Football"
+        ],
+        [
+          "First pro football clubs",
+          "Late 19th century"
+        ],
+        [
+          "Premier League",
+          "Huge international audience"
+        ],
+        [
+          "Bobby Moore",
+          "1966 World Cup captain"
+        ]
+      ],
+      "order": [
+        "First professional football clubs",
+        "First UK Olympics",
+        "England wins the World Cup"
+      ],
+      "orderWhen": {
+        "First professional football clubs": "late 19th c.",
+        "First UK Olympics": "1908",
+        "England wins the World Cup": "1966"
+      }
+    },
+    {
+      "id": "sport-rugby",
+      "title": "Two kinds of rugby",
+      "story": [
+        {
+          "when": "early 19th century",
+          "text": "**Rugby** begins in England in the **early 19th century**, earlier than the first professional football clubs.",
+          "cards": [
+            "s-rugby-origin"
+          ]
+        },
+        {
+          "text": "There are **two types**, with different rules: **union** and **league**. In rugby, Northern Ireland plays together with the **Irish Republic**.",
+          "cards": [
+            "s-rugby-types",
+            "s-ni-rugby"
+          ]
+        },
+        {
+          "text": "**Rugby union**'s best-known competition is the **Six Nations**: **England**, **Ireland**, **Scotland**, **Wales**, **France** and **Italy**.",
+          "cards": [
+            "s-six-nations",
+            "s-six-nations-sport"
+          ]
+        },
+        {
+          "text": "In **rugby league**, the best-known club competition is the **Super League**. Don't mix it up with football's **Premier League**.",
+          "cards": [
+            "s-super-league"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Six Nations",
+          "Rugby union"
+        ],
+        [
+          "Early 19th century",
+          "Rugby begins in England"
+        ],
+        [
+          "Premier League",
+          "Football"
+        ],
+        [
+          "Irish Republic",
+          "Plays rugby with NI"
+        ]
+      ]
+    },
+    {
+      "id": "sport-horse-racing",
+      "title": "Horse racing",
+      "story": [
+        {
+          "text": "Britain's **horse racing** goes back a long way: there is evidence of races in **Roman times**. The sport has long links with **royalty**.",
+          "cards": [
+            "s-horse-racing"
+          ]
+        },
+        {
+          "text": "**Royal Ascot**, in **Berkshire**, is a race meeting lasting **five days**; members of the Royal Family attend.",
+          "cards": [
+            "s-royal-ascot",
+            "s-ascot-days"
+          ]
+        },
+        {
+          "text": "The **Grand National** is a **horse race** at **Aintree**, near Liverpool. Scotland has its own, the Scottish Grand National, at **Ayr**.",
+          "cards": [
+            "s-grand-national",
+            "s-grand-national-sport",
+            "s-scottish-gn"
+          ]
+        },
+        {
+          "text": "The **National Horseracing Museum** is in **Newmarket**, **Suffolk**.",
+          "cards": [
+            "s-horseracing-museum"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Royal Ascot",
+          "Berkshire"
+        ],
+        [
+          "Grand National",
+          "Aintree"
+        ],
+        [
+          "Scottish Grand National",
+          "Ayr"
+        ],
+        [
+          "Horseracing Museum",
+          "Newmarket"
+        ]
+      ]
+    },
+    {
+      "id": "sport-golf-tennis",
+      "title": "Golf, then tennis",
+      "story": [
+        {
+          "text": "Modern **golf** can be traced to **15th-century Scotland**. **St Andrews** is known as the home of golf.",
+          "cards": [
+            "s-golf-origin",
+            "s-st-andrews"
+          ]
+        },
+        {
+          "text": "**The Open Championship** is the only golf **'Major'** held **outside the USA**, and a **different course** hosts it each year.",
+          "cards": [
+            "s-open"
+          ]
+        },
+        {
+          "when": "late 19th century",
+          "text": "Modern **tennis** takes shape in England in the **late 19th century**.",
+          "cards": [
+            "s-tennis-evolved"
+          ]
+        },
+        {
+          "when": "1872",
+          "text": "The first tennis club is founded in **Leamington Spa** in **1872**.",
+          "cards": [
+            "s-tennis-club",
+            "s-tennis-1872"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "St Andrews",
+          "Home of golf"
+        ],
+        [
+          "Leamington Spa",
+          "First tennis club"
+        ],
+        [
+          "The Open",
+          "New course every year"
+        ],
+        [
+          "Modern golf",
+          "15th century"
+        ]
+      ],
+      "order": [
+        "Golf traced to Scotland",
+        "Rugby begins in England",
+        "First tennis club, Leamington Spa"
+      ],
+      "orderWhen": {
+        "Golf traced to Scotland": "15th century",
+        "Rugby begins in England": "early 19th c",
+        "First tennis club, Leamington Spa": "1872"
+      }
+    },
+    {
+      "id": "sport-wimbledon",
+      "title": "Wimbledon and Murray",
+      "story": [
+        {
+          "text": "Britain's most famous tennis tournament is **Wimbledon**, held yearly. Its home is the **All England Lawn Tennis and Croquet Club**. No tennis tournament in the world is **older**, and it is the only Grand Slam played on **grass**.",
+          "cards": [
+            "s-wimbledon",
+            "s-wimbledon-club"
+          ]
+        },
+        {
+          "text": "Not to be confused with golf's **Open**: Wimbledon is the oldest and on grass; The Open is the only Major outside the USA.",
+          "cards": []
+        },
+        {
+          "when": "2012",
+          "text": "In 2012 the Scot **Andy Murray** wins the men's singles at the **US Open**: the first British man to win a Grand Slam singles title since **1936**.",
+          "cards": [
+            "s-murray",
+            "s-murray-1936"
+          ]
+        },
+        {
+          "text": "That same year he wins Olympic **gold** and **silver**, and finishes **runner-up** in the men's singles at **Wimbledon**.",
+          "cards": [
+            "s-murray-2012"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Wimbledon",
+          "Only Grand Slam on grass"
+        ],
+        [
+          "The Open",
+          "Golf Major outside the USA"
+        ],
+        [
+          "Murray's 2012 Grand Slam win",
+          "US Open"
+        ],
+        [
+          "Murray at Wimbledon 2012",
+          "Runner-up"
+        ]
+      ]
+    },
+    {
+      "id": "sport-water",
+      "title": "On the water",
+      "story": [
+        {
+          "text": "Sailing stays popular, in keeping with Britain's maritime heritage. **Sir Francis Chichester** sails single-handed around the world in **1966/67**.",
+          "cards": [
+            "s-chichester"
+          ]
+        },
+        {
+          "text": "Two years later, **Sir Robin Knox-Johnston** becomes the first person to sail single-handed around the world **without stopping**.",
+          "cards": [
+            "s-knox-johnston"
+          ]
+        },
+        {
+          "when": "2005",
+          "text": "In **2005** the yachtswoman **Dame Ellen MacArthur** becomes the **fastest** person to sail around the world single-handed.",
+          "cards": [
+            "s-macarthur"
+          ]
+        },
+        {
+          "text": "The most famous of the UK's many sailing events is held at **Cowes**, on the **Isle of Wight**.",
+          "cards": [
+            "s-cowes"
+          ]
+        },
+        {
+          "text": "Rowing is popular too: each year **Oxford** and **Cambridge** universities race on the **Thames**. **Sir Steve Redgrave** wins rowing gold at **five** Olympic Games in a row.",
+          "cards": [
+            "s-boat-race",
+            "s-redgrave",
+            "s-redgrave-count"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Francis Chichester",
+          "Single-handed, 1966/67"
+        ],
+        [
+          "Robin Knox-Johnston",
+          "Solo without stopping"
+        ],
+        [
+          "Ellen MacArthur",
+          "Fastest solo, 2005"
+        ],
+        [
+          "Cowes",
+          "Isle of Wight"
+        ],
+        [
+          "Steve Redgrave",
+          "Five rowing golds in a row"
+        ]
+      ],
+      "order": [
+        "Chichester sails around the world",
+        "Knox-Johnston sails it non-stop",
+        "Ellen MacArthur's speed record"
+      ],
+      "orderWhen": {
+        "Chichester sails around the world": "1966/67",
+        "Ellen MacArthur's speed record": "2005"
+      }
+    },
+    {
+      "id": "sport-motors-snow",
+      "title": "Motors and ski slopes",
+      "story": [
+        {
+          "when": "1902",
+          "text": "**Motor-car racing** in the UK starts in **1902**.",
+          "cards": [
+            "s-motor-1902"
+          ]
+        },
+        {
+          "text": "The UK remains a world leader in developing and making **motor-sport technology**, and a **Formula 1 Grand Prix** takes place in the UK **every year**.",
+          "cards": [
+            "s-motorsport-tech",
+            "s-grand-prix"
+          ]
+        },
+        {
+          "text": "British drivers have won the Formula 1 World Championship: the Scot **Sir Jackie Stewart** **three** times, and more recently **Damon Hill**, **Lewis Hamilton** and **Jenson Button**.",
+          "cards": [
+            "s-jackie-stewart",
+            "s-stewart-count",
+            "s-f1-winners"
+          ]
+        },
+        {
+          "text": "For skiers, Scotland has **five ski centres**, and Europe's longest **dry ski slope** is near **Edinburgh**.",
+          "cards": [
+            "s-ski-centres",
+            "s-dry-slope"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "1902",
+          "UK motor-car racing begins"
+        ],
+        [
+          "Jackie Stewart",
+          "Three F1 titles"
+        ],
+        [
+          "Ski centres in Scotland",
+          "Five"
+        ],
+        [
+          "Europe's longest dry slope",
+          "Near Edinburgh"
+        ]
+      ]
+    }
+  ]
+}

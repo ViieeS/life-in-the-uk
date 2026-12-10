@@ -1,0 +1,453 @@
+{
+  "id": "literature",
+  "title": "Literature and poetry",
+  "lessons": [
+    {
+      "id": "literature-prizes",
+      "title": "Nobel and Booker",
+      "story": [
+        {
+          "text": "The UK's literary tradition is a prestigious one. Among British winners of the **Nobel Prize in Literature**, the handbook names three: **Sir William Golding**, **Seamus Heaney** and **Harold Pinter**.",
+          "cards": [
+            "s-nobel"
+          ]
+        },
+        {
+          "text": "One for each form: **Golding** is the **novelist**, **Heaney** the **poet**, **Pinter** the **playwright**.",
+          "cards": [
+            "s-golding",
+            "s-heaney",
+            "s-pinter"
+          ]
+        },
+        {
+          "when": "1969",
+          "text": "The **Booker Prize** goes each year to a **fiction novel**. The prize's own history dates the first award to **1969**; the 2019 handbook prints 1968.",
+          "cards": [
+            "s-booker",
+            "s-booker-year"
+          ]
+        },
+        {
+          "text": "Booker winners include **Ian McEwan**, **Hilary Mantel** and **Julian Barnes**. Keep them apart from the Nobel trio, and from Turner Prize winners Hirst and Wright.",
+          "cards": [
+            "s-booker-winners"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "William Golding",
+          "Nobel: novelist"
+        ],
+        [
+          "Seamus Heaney",
+          "Nobel: poet"
+        ],
+        [
+          "Harold Pinter",
+          "Nobel: playwright"
+        ],
+        [
+          "Hilary Mantel",
+          "Booker Prize winner"
+        ],
+        [
+          "Booker Prize",
+          "First awarded 1969"
+        ]
+      ]
+    },
+    {
+      "id": "literature-popular",
+      "title": "Detectives and best-sellers",
+      "story": [
+        {
+          "text": "Popular fiction has its own stars. **Agatha Christie**'s **detective stories** are read all over the world.",
+          "cards": [
+            "s-christie-detective"
+          ]
+        },
+        {
+          "when": "1859–1930",
+          "text": "The other detective name: **Sir Arthur Conan Doyle**, a **Scottish doctor** and writer, best known for his stories about **Sherlock Holmes**, one of the first fictional detectives.",
+          "cards": [
+            "s-conan-doyle"
+          ]
+        },
+        {
+          "text": "**Ian Fleming**'s books introduce **James Bond**.",
+          "cards": [
+            "s-fleming"
+          ]
+        },
+        {
+          "when": "born 1965",
+          "text": "**J K Rowling** writes the **Harry Potter** books for children, a huge success around the world, and now writes for adults too. Two sets of initials: JRR Tolkien, J K Rowling.",
+          "cards": [
+            "s-rowling"
+          ]
+        },
+        {
+          "when": "2003",
+          "text": "In **2003** the country votes **The Lord of the Rings**, by **JRR Tolkien**, its best-loved novel.",
+          "cards": [
+            "s-lotr",
+            "s-tolkien"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Conan Doyle",
+          "Sherlock Holmes"
+        ],
+        [
+          "Ian Fleming",
+          "James Bond"
+        ],
+        [
+          "JRR Tolkien",
+          "The Lord of the Rings"
+        ],
+        [
+          "J K Rowling",
+          "Harry Potter"
+        ]
+      ]
+    },
+    {
+      "id": "literature-classics",
+      "title": "Austen to Stevenson",
+      "story": [
+        {
+          "when": "1775–1817",
+          "text": "**Jane Austen**, an English novelist, writes **Pride and Prejudice** and **Sense and Sensibility**. Her novels deal with **marriage and family relationships**, and many become TV programmes or films.",
+          "cards": [
+            "s-austen",
+            "s-austen-themes"
+          ]
+        },
+        {
+          "when": "1812–70",
+          "text": "**Charles Dickens** writes very famous novels, among them **Oliver Twist** and **Great Expectations**.",
+          "cards": [
+            "s-dickens"
+          ]
+        },
+        {
+          "text": "His characters turn up in everyday talk: a **Scrooge** is a **mean** person, and someone like **Mr Micawber** is **always hopeful**.",
+          "cards": [
+            "s-scrooge",
+            "s-micawber"
+          ]
+        },
+        {
+          "when": "1840–1928",
+          "text": "**Thomas Hardy**, author and poet, sets his best-known novels in **rural society**: **Far from the Madding Crowd** and **Jude the Obscure**.",
+          "cards": [
+            "s-hardy",
+            "s-hardy-theme"
+          ]
+        },
+        {
+          "when": "1850–94",
+          "text": "**Robert Louis Stevenson** writes **Treasure Island**, **Kidnapped** and **Dr Jekyll and Mr Hyde**, still read by adults and children. Gertrude Jekyll, the garden designer, is someone else.",
+          "cards": [
+            "s-stevenson"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Jane Austen",
+          "Marriage and family"
+        ],
+        [
+          "Thomas Hardy",
+          "Rural society"
+        ],
+        [
+          "Scrooge",
+          "A mean person"
+        ],
+        [
+          "Mr Micawber",
+          "Always hopeful"
+        ],
+        [
+          "Stevenson",
+          "Treasure Island"
+        ]
+      ],
+      "order": [
+        "Jane Austen",
+        "Charles Dickens",
+        "Thomas Hardy",
+        "Robert Louis Stevenson",
+        "Sir Arthur Conan Doyle"
+      ],
+      "orderWhen": {
+        "Jane Austen": "1775–1817",
+        "Charles Dickens": "1812–70",
+        "Thomas Hardy": "1840–1928",
+        "Robert Louis Stevenson": "1850–94",
+        "Sir Arthur Conan Doyle": "1859–1930"
+      }
+    },
+    {
+      "id": "literature-modern-novels",
+      "title": "Waugh, Greene and Amis",
+      "story": [
+        {
+          "when": "1903–66",
+          "text": "**Evelyn Waugh** writes satirical novels such as **Decline and Fall** and **Scoop**, and is perhaps best known for **Brideshead Revisited**.",
+          "cards": [
+            "s-waugh"
+          ]
+        },
+        {
+          "when": "1904–91",
+          "text": "Born a year later, **Graham Greene** writes novels often shaped by his **religious beliefs**: **Brighton Rock**, **Our Man in Havana**, The Heart of the Matter, The Honorary Consul.",
+          "cards": [
+            "s-greene"
+          ]
+        },
+        {
+          "text": "Two Bs, two authors: **Brideshead Revisited** is Waugh's, **Brighton Rock** is Greene's.",
+          "cards": [
+            "s-which-waugh",
+            "s-which-greene"
+          ]
+        },
+        {
+          "when": "1922–95",
+          "text": "**Sir Kingsley Amis**, an English novelist and poet, writes **more than 20 novels**; the best known is **Lucky Jim**.",
+          "cards": [
+            "s-amis"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Brideshead Revisited",
+          "Evelyn Waugh"
+        ],
+        [
+          "Brighton Rock",
+          "Graham Greene"
+        ],
+        [
+          "Lucky Jim",
+          "Kingsley Amis"
+        ],
+        [
+          "Jude the Obscure",
+          "Thomas Hardy"
+        ],
+        [
+          "Great Expectations",
+          "Charles Dickens"
+        ]
+      ],
+      "order": [
+        "Evelyn Waugh",
+        "Graham Greene",
+        "Sir Kingsley Amis",
+        "J K Rowling"
+      ],
+      "orderWhen": {
+        "Evelyn Waugh": "1903–66",
+        "Graham Greene": "1904–91",
+        "Sir Kingsley Amis": "1922–95",
+        "J K Rowling": "1965–"
+      }
+    },
+    {
+      "id": "literature-early-poetry",
+      "title": "Beowulf to Walter Scott",
+      "story": [
+        {
+          "when": "Anglo-Saxon",
+          "text": "Britain's poetry is among the world's richest. The Anglo-Saxon poem **Beowulf** tells of a **hero's battles against monsters**; translators still put it into modern English.",
+          "cards": [
+            "s-beowulf"
+          ]
+        },
+        {
+          "when": "Middle Ages",
+          "text": "From the Middle Ages survive Chaucer's Canterbury Tales and **Sir Gawain and the Green Knight**, about **one of the knights at the court of King Arthur**.",
+          "cards": [
+            "s-gawain"
+          ]
+        },
+        {
+          "text": "Besides his plays, **Shakespeare** writes many **sonnets**: poems that **must be 14 lines long**.",
+          "cards": [
+            "s-sonnet"
+          ]
+        },
+        {
+          "text": "As **Protestant ideas** spread, some poets write from their **religious views**. One is **John Milton**, who writes **Paradise Lost**.",
+          "cards": [
+            "s-milton"
+          ]
+        },
+        {
+          "text": "Others, like **William Wordsworth**, take **nature** as their inspiration. **Sir Walter Scott** writes poems drawing on **Scotland** and on traditional songs and stories from the **Scotland–England borders**, and novels, many set in Scotland.",
+          "cards": [
+            "s-wordsworth-nature",
+            "s-walter-scott"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Beowulf",
+          "Hero against monsters"
+        ],
+        [
+          "Sir Gawain",
+          "King Arthur's court"
+        ],
+        [
+          "Sonnet",
+          "14 lines"
+        ],
+        [
+          "John Milton",
+          "Paradise Lost"
+        ],
+        [
+          "Wordsworth",
+          "Inspired by nature"
+        ]
+      ]
+    },
+    {
+      "id": "literature-famous-lines",
+      "title": "Famous lines",
+      "story": [
+        {
+          "text": "Poetry is very popular in the **19th century**. Its poets include **Lord Byron**, **John Keats**, **William Blake**, Percy Shelley, Alfred Lord Tennyson, and the Brownings, Robert and Elizabeth.",
+          "cards": [
+            "s-19c-poets"
+          ]
+        },
+        {
+          "when": "1757–1827",
+          "text": "**William Blake** writes **The Tyger**: '**Tyger! Tyger! burning bright** / In the forests of the night'.",
+          "cards": [
+            "s-quote-tyger",
+            "s-poem-tyger"
+          ]
+        },
+        {
+          "when": "1770–1850",
+          "text": "**William Wordsworth**, the nature poet of the last lesson, writes **The Daffodils**: '**I wander'd lonely as a cloud** … A host of golden daffodils'.",
+          "cards": [
+            "s-quote-daffodils",
+            "s-poem-daffodils"
+          ]
+        },
+        {
+          "when": "1788–1824",
+          "text": "**Lord Byron** writes **She Walks in Beauty**: '**She walks in beauty, like the night**'.",
+          "cards": [
+            "s-quote-beauty",
+            "s-poem-beauty"
+          ]
+        },
+        {
+          "when": "1812–89",
+          "text": "**Robert Browning** writes **Home Thoughts from Abroad**: '**Oh to be in England now that April's there**'.",
+          "cards": [
+            "s-quote-england",
+            "s-poem-home-thoughts"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "The Tyger",
+          "William Blake"
+        ],
+        [
+          "The Daffodils",
+          "William Wordsworth"
+        ],
+        [
+          "She Walks in Beauty",
+          "Lord Byron"
+        ],
+        [
+          "Home Thoughts from Abroad",
+          "Robert Browning"
+        ]
+      ],
+      "order": [
+        "William Blake",
+        "William Wordsworth",
+        "Lord Byron",
+        "Robert Browning"
+      ],
+      "orderWhen": {
+        "William Blake": "1757–1827",
+        "William Wordsworth": "1770–1850",
+        "Lord Byron": "1788–1824",
+        "Robert Browning": "1812–89"
+      }
+    },
+    {
+      "id": "literature-war-poets",
+      "title": "War poets, Poet's Corner",
+      "story": [
+        {
+          "when": "First World War",
+          "text": "Later, poets such as **Wilfred Owen** and **Siegfried Sassoon** write about their **experiences in the First World War**.",
+          "cards": [
+            "s-ww1-poets"
+          ]
+        },
+        {
+          "when": "1893–1918",
+          "text": "Owen's **Anthem for Doomed Youth** includes: '**What passing-bells for these who die as cattle?** / Only the monstrous anger of the guns.'",
+          "cards": [
+            "s-quote-bells",
+            "s-poem-anthem"
+          ]
+        },
+        {
+          "text": "More recent popular poets: **Walter de la Mare**, **John Masefield**, **John Betjeman** and **Ted Hughes**.",
+          "cards": [
+            "s-recent-poets"
+          ]
+        },
+        {
+          "text": "Some of the best-known poets are buried or commemorated in **Poet's Corner**, in **Westminster Abbey**.",
+          "cards": [
+            "s-poets-corner"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Wilfred Owen",
+          "Anthem for Doomed Youth"
+        ],
+        [
+          "Poet's Corner",
+          "Westminster Abbey"
+        ],
+        [
+          "Ted Hughes",
+          "Recent popular poet"
+        ],
+        [
+          "William Blake",
+          "The Tyger"
+        ]
+      ]
+    }
+  ]
+}

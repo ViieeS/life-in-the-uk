@@ -1,0 +1,443 @@
+{
+  "id": "uk-today",
+  "title": "The UK today",
+  "lessons": [
+    {
+      "id": "uk-today-map",
+      "title": "From end to end",
+      "story": [
+        {
+          "text": "The UK lies in the **north west of Europe**.",
+          "cards": [
+            "s-uk-location"
+          ]
+        },
+        {
+          "text": "Its longest stretch of mainland runs from **John O'Groats**, on Scotland's north coast, to **Land's End** in England's south-west corner: about **870 miles (1,400 km)**.",
+          "cards": [
+            "s-lands-end",
+            "s-mainland-distance"
+          ]
+        },
+        {
+          "text": "**Most people live in towns and cities**, yet **much of Britain is still countryside**. People still go there on holiday and for **walking, camping and fishing**.",
+          "cards": [
+            "s-countryside",
+            "s-countryside-leisure"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "John O'Groats",
+          "North coast of Scotland"
+        ],
+        [
+          "Land's End",
+          "South-west corner of England"
+        ],
+        [
+          "John O'Groats to Land's End",
+          "About 870 miles"
+        ],
+        [
+          "Countryside leisure",
+          "Walking, camping, fishing"
+        ]
+      ]
+    },
+    {
+      "id": "uk-today-cities",
+      "title": "Cities of the four nations",
+      "story": [
+        {
+          "text": "England's list of cities is long: London and Birmingham, **Leeds** and **Bradford**, Manchester and Liverpool, Sheffield, Bristol and Newcastle upon Tyne, and also **Plymouth**, **Southampton** and **Norwich**.",
+          "cards": [
+            "s-cities-leeds-bradford",
+            "s-cities-england-south"
+          ]
+        },
+        {
+          "text": "**Wales**: Cardiff, **Swansea** and **Newport**. **Scotland**: Edinburgh, Glasgow, **Dundee** and **Aberdeen**. Northern Ireland: Belfast.",
+          "cards": [
+            "s-cities-wales",
+            "s-cities-scotland"
+          ]
+        },
+        {
+          "text": "A trap to watch for: **Dublin** is not on the handbook's list at all.",
+          "cards": [
+            "s-not-uk-city"
+          ]
+        },
+        {
+          "text": "Four capitals side by side: **London** for the UK as a whole, **Edinburgh** for Scotland, **Cardiff** for Wales and **Belfast** for Northern Ireland.",
+          "cards": [
+            "s-capital-uk",
+            "s-capital-scotland",
+            "s-capital-wales",
+            "s-capital-ni"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Newport",
+          "Wales"
+        ],
+        [
+          "Aberdeen",
+          "Scotland"
+        ],
+        [
+          "Bradford",
+          "England"
+        ],
+        [
+          "Capital of Scotland",
+          "Edinburgh"
+        ],
+        [
+          "Capital of Wales",
+          "Cardiff"
+        ]
+      ]
+    },
+    {
+      "id": "uk-today-money",
+      "title": "Pounds and pence",
+      "story": [
+        {
+          "text": "The currency is the **pound sterling**, written **£**. One pound is **100** pence.",
+          "cards": [
+            "s-pound",
+            "s-pence"
+          ]
+        },
+        {
+          "text": "The coins run **1p, 2p, 5p, 10p, 20p, 50p, £1 and £2**, so the handbook's coin list tops out at **£2**. Its notes pick up from there: **£5, £10, £20 and £50**, with **£50** the highest on that list.",
+          "cards": [
+            "s-coins",
+            "s-highest-coin",
+            "s-notes",
+            "s-highest-note"
+          ]
+        },
+        {
+          "text": "**Scotland and Northern Ireland** have banknotes of their own. They are valid anywhere in the UK, **but shops and businesses need not accept them**.",
+          "cards": [
+            "s-own-banknotes",
+            "s-banknotes-accept"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "One pound",
+          "100 pence"
+        ],
+        [
+          "Highest coin on the list",
+          "£2"
+        ],
+        [
+          "Highest note on the list",
+          "£50"
+        ],
+        [
+          "Own banknotes",
+          "Scotland and Northern Ireland"
+        ]
+      ]
+    },
+    {
+      "id": "uk-today-tongues-flowers",
+      "title": "Four nations: words, flowers",
+      "story": [
+        {
+          "text": "Language varies across the UK. English alone has **many accents and dialects**.",
+          "cards": [
+            "s-accents"
+          ]
+        },
+        {
+          "text": "In Wales many people speak **Welsh**, which is **a completely different language from English** and is **taught in schools and universities**.",
+          "cards": [
+            "s-welsh-language"
+          ]
+        },
+        {
+          "text": "Scotland has **Gaelic**, another separate language, heard **in some parts of the Highlands and Islands**. In **Northern Ireland** some people speak **Irish Gaelic**.",
+          "cards": [
+            "s-gaelic-where",
+            "s-irish-gaelic"
+          ]
+        },
+        {
+          "text": "Each nation also has a flower linked with it, sometimes worn on saints' days: the **rose** for England, the **thistle** for Scotland, the **daffodil** for Wales and the **shamrock** for Northern Ireland.",
+          "cards": [
+            "s-flower-england",
+            "s-flower-scotland",
+            "s-flower-wales",
+            "s-flower-ni"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Rose",
+          "England"
+        ],
+        [
+          "Thistle",
+          "Scotland"
+        ],
+        [
+          "Daffodil",
+          "Wales"
+        ],
+        [
+          "Irish Gaelic",
+          "Northern Ireland"
+        ]
+      ]
+    },
+    {
+      "id": "uk-today-pop-early",
+      "title": "Population, 1600 to 1951",
+      "story": [
+        {
+          "when": "1600–1700",
+          "text": "In **1600** the population is **just over 4 million**; by **1700**, **5 million**.",
+          "cards": [
+            "s-pop-1600",
+            "s-pop-1700"
+          ]
+        },
+        {
+          "when": "1801",
+          "text": "By **1801** it reaches **8 million**.",
+          "cards": [
+            "s-pop-1801"
+          ]
+        },
+        {
+          "when": "1851–1901",
+          "text": "Then a jump: **20 million** in **1851** and **40 million** in **1901**, doubling in fifty years.",
+          "cards": [
+            "s-pop-1851",
+            "s-pop-1901"
+          ]
+        },
+        {
+          "when": "1951",
+          "text": "In **1951**: **50 million**.",
+          "cards": [
+            "s-pop-1951"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "1600",
+          "Just over 4 million"
+        ],
+        [
+          "1801",
+          "8 million"
+        ],
+        [
+          "1851",
+          "20 million"
+        ],
+        [
+          "1951",
+          "50 million"
+        ]
+      ],
+      "order": [
+        "Just over 4 million",
+        "5 million",
+        "8 million",
+        "20 million",
+        "40 million",
+        "50 million"
+      ],
+      "orderWhen": {
+        "Just over 4 million": "1600",
+        "5 million": "1700",
+        "8 million": "1801",
+        "20 million": "1851",
+        "40 million": "1901",
+        "50 million": "1951"
+      }
+    },
+    {
+      "id": "uk-today-pop-recent",
+      "title": "Faster growth, longer lives",
+      "story": [
+        {
+          "when": "1998–2010",
+          "text": "**57 million** in **1998**, **just under 60 million** in **2005**, **just over 62 million** in **2010**.",
+          "cards": [
+            "s-pop-1998",
+            "s-pop-2005",
+            "s-pop-2010"
+          ]
+        },
+        {
+          "when": "mid-2022",
+          "text": "The estimate for the middle of **2022**: **67.6 million**.",
+          "cards": [
+            "s-pop-2022"
+          ]
+        },
+        {
+          "text": "Growth has sped up in recent years, helped along by two things: **migration into the UK** and **longer life expectancy**.",
+          "cards": [
+            "s-pop-growth-why"
+          ]
+        },
+        {
+          "text": "People live longer than ever, thanks to **better living standards and health care**. A record number are now **aged 85 and over**, which **has an impact on the cost of pensions and health care**.",
+          "cards": [
+            "s-ageing",
+            "s-ageing-why"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "1998",
+          "57 million"
+        ],
+        [
+          "2005",
+          "Just under 60 million"
+        ],
+        [
+          "2010",
+          "Just over 62 million"
+        ],
+        [
+          "2022 (estimate)",
+          "67.6 million"
+        ]
+      ],
+      "order": [
+        "50 million",
+        "57 million",
+        "Just under 60 million",
+        "Just over 62 million",
+        "Estimated 67.6 million"
+      ],
+      "orderWhen": {
+        "50 million": "1951",
+        "57 million": "1998",
+        "Just under 60 million": "2005",
+        "Just over 62 million": "2010",
+        "Estimated 67.6 million": "2022"
+      }
+    },
+    {
+      "id": "uk-today-diversity",
+      "title": "Unequal and diverse",
+      "story": [
+        {
+          "text": "The UK is **more diverse than a century ago**, both **ethnically and religiously**. Because of **post-war immigration**, **nearly 10%** of people have a parent or grandparent born outside the UK.",
+          "cards": [
+            "s-immigration-10",
+            "s-uk-more-diverse"
+          ]
+        },
+        {
+          "text": "The people are spread very unequally over the four parts: **England** has about **84%** of the population, **Scotland just over 8%**, **Wales around 5%** and **Northern Ireland less than 3%**.",
+          "cards": [
+            "s-england-84",
+            "s-scotland-8",
+            "s-wales-5",
+            "s-ni-3"
+          ]
+        },
+        {
+          "text": "Britain's people are **ethnically diverse and changing rapidly**, especially **in big cities such as London**.",
+          "cards": [
+            "s-ethnic-diversity"
+          ]
+        },
+        {
+          "text": "In surveys the most common ethnic description is **white**, a label that also covers people whose descent is European, Australian, Canadian, New Zealand or American. Other significant groups are of Asian, black and mixed descent.",
+          "cards": [
+            "s-ethnic-common"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "England",
+          "84%"
+        ],
+        [
+          "Scotland",
+          "Just over 8%"
+        ],
+        [
+          "Wales",
+          "Around 5%"
+        ],
+        [
+          "Northern Ireland",
+          "Less than 3%"
+        ],
+        [
+          "Parent or grandparent from abroad",
+          "Nearly 10%"
+        ]
+      ]
+    },
+    {
+      "id": "uk-today-equal",
+      "title": "An equal society",
+      "story": [
+        {
+          "text": "By law, nobody may be discriminated against for their gender or for being married or not. Men and women share the same rights **to work, own property, marry and divorce**.",
+          "cards": [
+            "s-equal-rights"
+          ]
+        },
+        {
+          "text": "When parents are married, **both** are **equally** responsible for their children.",
+          "cards": [
+            "s-parents-equal"
+          ]
+        },
+        {
+          "text": "About **half** of the workforce are women. On average **girls** leave school better qualified than boys, and **more women than men** go on to study at university.",
+          "cards": [
+            "s-women-workforce",
+            "s-girls-school",
+            "s-university"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Women in the workforce",
+          "About half"
+        ],
+        [
+          "Better school results on average",
+          "Girls"
+        ],
+        [
+          "Married parents' responsibility",
+          "Shared equally"
+        ],
+        [
+          "An equal right of both sexes",
+          "Owning property"
+        ]
+      ]
+    }
+  ]
+}

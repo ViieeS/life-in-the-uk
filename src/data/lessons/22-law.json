@@ -1,0 +1,576 @@
+{
+  "id": "law",
+  "title": "Respecting the law",
+  "lessons": [
+    {
+      "id": "law-criminal-civil",
+      "title": "Criminal or civil?",
+      "story": [
+        {
+          "text": "Everyone in the UK gets equal treatment under the law: **the law applies in the same way to everyone, no matter who they are or where they are from**.",
+          "cards": [
+            "g-obey-law"
+          ]
+        },
+        {
+          "text": "Law comes in two kinds. **Criminal law** deals with crimes: **the police, or another authority such as a council**, usually investigate them, and the courts punish them.",
+          "cards": [
+            "g-criminal-law",
+            "g-criminal-investigators"
+          ]
+        },
+        {
+          "text": "**Civil law** is for **settling disputes between individuals or groups**.",
+          "cards": [
+            "g-civil-law"
+          ]
+        },
+        {
+          "text": "Civil examples: a **landlord and tenant** arguing over repairs (housing law); **faulty goods or services** (consumer rights); wages, **unfair dismissal** or **discrimination at work** (employment law); and **debt**, when someone is taken to court over money they owe.",
+          "cards": [
+            "g-civil-housing",
+            "g-civil-consumer",
+            "g-civil-employment",
+            "g-civil-example",
+            "g-civil-debt"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Landlord vs tenant over repairs",
+          "Housing law"
+        ],
+        [
+          "Faulty goods",
+          "Consumer rights"
+        ],
+        [
+          "Unfair dismissal",
+          "Employment law"
+        ],
+        [
+          "Money owed",
+          "Debt"
+        ],
+        [
+          "Police or a council",
+          "Investigate crimes"
+        ]
+      ]
+    },
+    {
+      "id": "law-crimes",
+      "title": "Some criminal laws",
+      "story": [
+        {
+          "text": "Carrying **any weapon** is a criminal offence, **even for self-defence**: a gun, a knife, or anything made or adapted to injure.",
+          "cards": [
+            "g-weapon"
+          ]
+        },
+        {
+          "text": "**Heroin, cocaine, ecstasy and cannabis**: buying or selling these drugs is illegal. Racial crime is causing **harassment, alarm or distress** to someone **because of their religion or ethnic origin**.",
+          "cards": [
+            "g-drugs",
+            "g-racial-crime"
+          ]
+        },
+        {
+          "text": "Tobacco products may not be sold to anyone under **18**, and smoking them is against the law **in nearly every enclosed public place**; signs show where.",
+          "cards": [
+            "g-tobacco-age",
+            "g-smoking"
+          ]
+        },
+        {
+          "text": "Selling alcohol to anyone under **18**, or buying it for them, is a criminal offence. From **16**, wine or beer may be drunk with a meal in a hotel or restaurant, with an adult over 18.",
+          "cards": [
+            "g-alcohol-age",
+            "g-alcohol-meal"
+          ]
+        },
+        {
+          "text": "Some places are **alcohol-free zones**. Drink there and the police **can confiscate the alcohol**, and you **can be fined or arrested**.",
+          "cards": [
+            "g-drinking-public"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Age to be sold tobacco",
+          "18"
+        ],
+        [
+          "Wine or beer with a meal",
+          "16, with an adult over 18"
+        ],
+        [
+          "Enclosed public places",
+          "Smoking banned in nearly all"
+        ],
+        [
+          "Carrying a knife",
+          "A crime, even for self-defence"
+        ]
+      ]
+    },
+    {
+      "id": "law-police",
+      "title": "The police's job",
+      "story": [
+        {
+          "text": "The police have three duties: **protect life and property**; **prevent and detect crime**; and **prevent disturbances**, which is also called **keeping the peace**.",
+          "cards": [
+            "g-police-duties",
+            "g-keeping-peace"
+          ]
+        },
+        {
+          "text": "They are organised in separate forces, each headed by a **Chief Constable**, and they are **independent of the government**.",
+          "cards": [
+            "g-chief-constables",
+            "g-police-independent"
+          ]
+        },
+        {
+          "text": "In **2012** the public in England and Wales elect **Police and Crime Commissioners** (PCCs). A PCC **sets local police priorities and the local policing budget**, and **appoints the Chief Constable**.",
+          "cards": [
+            "g-pcc-date",
+            "g-pcc-role",
+            "g-pcc-appoint"
+          ]
+        },
+        {
+          "text": "Policing is **a public service that helps and protects everyone**, whatever their background and wherever they live.",
+          "cards": [
+            "g-police-public-service"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Keeping the peace",
+          "Preventing disturbances"
+        ],
+        [
+          "Chief Constable",
+          "Heads a police force"
+        ],
+        [
+          "PCC",
+          "Sets the local police budget"
+        ],
+        [
+          "2012",
+          "Commissioners first elected"
+        ]
+      ]
+    },
+    {
+      "id": "law-police-complaints",
+      "title": "Police conduct, complaints",
+      "story": [
+        {
+          "text": "Officers must obey the law themselves. They must not **misuse their authority, make false statements, be rude or abusive, or commit racial discrimination**.",
+          "cards": [
+            "g-police-conduct"
+          ]
+        },
+        {
+          "text": "**Police community support officers** (PCSOs) back them up. Their roles vary by area, but typically they **patrol the streets, work with the public and support officers at crime scenes and major events**.",
+          "cards": [
+            "g-pcso"
+          ]
+        },
+        {
+          "text": "If you are arrested and taken to a police station, you are **told the reason for your arrest** and **can seek legal advice**.",
+          "cards": [
+            "g-arrest"
+          ]
+        },
+        {
+          "text": "To complain about the police, **go to a police station** or **write to the Chief Constable** of the force involved.",
+          "cards": [
+            "g-police-complaint"
+          ]
+        },
+        {
+          "text": "There are also independent bodies. England and Wales: the **Independent Office for Police Conduct (IOPC)**. Scotland, if you are unhappy with how the police handled your complaint: the **PIRC**. Northern Ireland: the **Police Ombudsman**.",
+          "cards": [
+            "g-ipcc",
+            "g-police-complaints-scot",
+            "g-police-ombudsman"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "England and Wales",
+          "IOPC"
+        ],
+        [
+          "Scotland",
+          "PIRC"
+        ],
+        [
+          "Northern Ireland",
+          "Police Ombudsman"
+        ],
+        [
+          "PCSOs",
+          "Patrol the streets"
+        ]
+      ]
+    },
+    {
+      "id": "law-terrorism",
+      "title": "Terrorism and extremism",
+      "story": [
+        {
+          "text": "Everyone in the UK is expected to do their part: **help the police prevent and detect crimes** whenever they can.",
+          "cards": [
+            "g-help-police"
+          ]
+        },
+        {
+          "text": "The UK faces several terrorist threats. The handbook names the most serious: **Al Qa'ida, its affiliates and like-minded organisations**. Northern Ireland-related terrorism is another.",
+          "cards": [
+            "g-terror-threat"
+          ]
+        },
+        {
+          "text": "The handbook defines extremism as **vocal or active opposition to fundamental British values**, religious and far-right extremism included.",
+          "cards": [
+            "g-extremism-def"
+          ]
+        },
+        {
+          "text": "If someone tries to draw you into an extremist or terrorist cause, tell **your local police force**.",
+          "cards": [
+            "g-extremism-report"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Most serious terrorist threat",
+          "Al Qa'ida and affiliates"
+        ],
+        [
+          "Extremism",
+          "Opposing British values"
+        ],
+        [
+          "Local police force",
+          "Where to report recruiters"
+        ]
+      ]
+    },
+    {
+      "id": "law-judges-jury",
+      "title": "Judges and the jury",
+      "story": [
+        {
+          "text": "Judges, together called **the judiciary**, **interpret the law and make sure trials are fair**. The government cannot interfere with that.",
+          "cards": [
+            "g-judiciary"
+          ]
+        },
+        {
+          "text": "If judges agree that the government has acted illegally, it must **change its policies or ask Parliament to change the law**. A public body that does not respect someone's legal rights can be ordered to **change its practices and/or pay compensation**.",
+          "cards": [
+            "g-govt-illegal",
+            "g-public-body"
+          ]
+        },
+        {
+          "text": "Jurors are picked **at random from the local electoral register**; in England and Wales the age range is **18 to 75**. Anyone summoned must serve unless **not eligible** (a criminal conviction, say) or they give **a good reason, such as ill health**.",
+          "cards": [
+            "g-jury-selection",
+            "g-jury-age",
+            "g-jury-excused"
+          ]
+        },
+        {
+          "text": "In England, Wales and Northern Ireland the jury hears the evidence and returns **guilty or not guilty**. If the verdict is guilty, **the judge** decides the penalty.",
+          "cards": [
+            "g-jury-verdicts",
+            "g-penalty"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "The judiciary",
+          "Interpret law, fair trials"
+        ],
+        [
+          "Electoral register",
+          "Source of jurors"
+        ],
+        [
+          "Jury age, England and Wales",
+          "18 to 75"
+        ],
+        [
+          "Guilty verdict",
+          "Then the judge sets penalty"
+        ]
+      ]
+    },
+    {
+      "id": "law-youth",
+      "title": "Young people in court",
+      "story": [
+        {
+          "text": "In England, Wales and Northern Ireland, an accused person aged **10 to 17** is normally tried in a **Youth Court**. **Up to three specially trained magistrates or a District Judge** hear the case; the most serious cases go instead to **the Crown Court**.",
+          "cards": [
+            "g-youth-age",
+            "g-youth-bench",
+            "g-youth-serious"
+          ]
+        },
+        {
+          "text": "**The public is not allowed in**, and the young person's **name or photo cannot be published** by the media. Their **parents or carers** are expected to attend.",
+          "cards": [
+            "g-youth-public",
+            "g-youth-parents"
+          ]
+        },
+        {
+          "text": "Scotland deals with children and young people who offend through the **Children's Hearings System**. Northern Ireland uses **youth conferencing** to consider how to deal with a child who has offended.",
+          "cards": [
+            "g-childrens-hearings",
+            "g-youth-conferencing"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Scotland's system",
+          "Children's Hearings System"
+        ],
+        [
+          "Northern Ireland's system",
+          "Youth conferencing"
+        ],
+        [
+          "Youth Court ages",
+          "10 to 17"
+        ],
+        [
+          "Most serious youth cases",
+          "Crown Court"
+        ]
+      ]
+    },
+    {
+      "id": "law-magistrates",
+      "title": "Minor crimes: magistrates",
+      "story": [
+        {
+          "text": "Minor criminal cases: in England, Wales and Northern Ireland most go to a **Magistrates' Court**; in Scotland, to a **Justice of the Peace Court**.",
+          "cards": [
+            "g-magistrates-court",
+            "g-jp-court"
+          ]
+        },
+        {
+          "text": "In England, Wales and Scotland, magistrates and JPs are **members of the local community**, usually **unpaid**, and **they do not need legal qualifications**. They **receive training** and are **supported by a legal adviser**.",
+          "cards": [
+            "g-magistrates-who",
+            "g-magistrates-support"
+          ]
+        },
+        {
+          "text": "Magistrates decide **the verdict** and, if the person is guilty, **the sentence**.",
+          "cards": [
+            "g-magistrates-decide"
+          ]
+        },
+        {
+          "text": "Northern Ireland is different: a **District Judge or Deputy District Judge**, who is **legally qualified and paid**, hears the cases.",
+          "cards": [
+            "g-ni-magistrates"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Minor crime, England",
+          "Magistrates' Court"
+        ],
+        [
+          "Minor crime, Scotland",
+          "Justice of the Peace Court"
+        ],
+        [
+          "Legally qualified, paid, NI",
+          "District Judge"
+        ],
+        [
+          "Verdict and sentence",
+          "Decided by magistrates"
+        ]
+      ]
+    },
+    {
+      "id": "law-serious-crime",
+      "title": "Serious crimes",
+      "story": [
+        {
+          "text": "Serious offences in England, Wales and Northern Ireland go to trial **in a Crown Court, before a judge and jury**. The jury has **12** members.",
+          "cards": [
+            "g-crown-court",
+            "g-jury-12"
+          ]
+        },
+        {
+          "text": "In Scotland, serious cases go to a **Sheriff Court**, with **a sheriff, or a sheriff and jury**. The most serious, such as murder, go to a **High Court**, with **a judge and jury**. A Scottish jury has **15** members.",
+          "cards": [
+            "g-sheriff-criminal",
+            "g-high-court-scotland",
+            "g-jury-15"
+          ]
+        },
+        {
+          "when": "Until 2026",
+          "text": "Scotland had **3** verdicts: guilty, not guilty and a third, **not proven**. For new criminal trials from 1 January 2026 there are two: guilty or not guilty.",
+          "cards": [
+            "g-scotland-verdicts",
+            "g-not-proven"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Crown Court jury",
+          "12"
+        ],
+        [
+          "Scottish jury",
+          "15"
+        ],
+        [
+          "Murder trial, Scotland",
+          "High Court"
+        ],
+        [
+          "Serious crime, Wales",
+          "Crown Court"
+        ],
+        [
+          "Scotland's old third verdict",
+          "Not proven"
+        ]
+      ]
+    },
+    {
+      "id": "law-civil-courts",
+      "title": "The civil courts",
+      "story": [
+        {
+          "text": "In England and Wales, civil disputes such as debts, personal injury, family matters, breach of contract and divorce go to **County Courts**. In Scotland most of these go to **the Sheriff Court**, the same court that hears serious crime.",
+          "cards": [
+            "g-county-court",
+            "g-sheriff-civil"
+          ]
+        },
+        {
+          "text": "Bigger civil cases, such as a large compensation claim, go to **the High Court** in England, Wales and Northern Ireland, and to **the Court of Session in Edinburgh** in Scotland.",
+          "cards": [
+            "g-high-court-civil",
+            "g-court-of-session"
+          ]
+        },
+        {
+          "text": "For details of the small claims procedure, ask **your local County Court or Sheriff Court**.",
+          "cards": [
+            "g-small-claims-court"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Divorce, England",
+          "County Court"
+        ],
+        [
+          "Divorce, Scotland",
+          "Sheriff Court"
+        ],
+        [
+          "Large claim, England",
+          "High Court"
+        ],
+        [
+          "Large claim, Scotland",
+          "Court of Session"
+        ]
+      ]
+    },
+    {
+      "id": "law-small-claims",
+      "title": "Small claims, solicitors",
+      "story": [
+        {
+          "text": "The **small claims procedure** is **an informal way to settle minor disputes without spending a lot on a lawyer**.",
+          "cards": [
+            "g-small-claims-def"
+          ]
+        },
+        {
+          "text": "The usual ceiling is **£10,000** for the small claims track in England and Wales, and **£5,000** for Scotland's simple procedure and Northern Ireland's small claims; some types of claim follow other rules.",
+          "cards": [
+            "g-small-claims-ew",
+            "g-small-claims-scot"
+          ]
+        },
+        {
+          "text": "The hearing is **in front of a judge in an ordinary room, with both sides around a table**. In England and Wales a claim can be issued online through **Money Claim Online**.",
+          "cards": [
+            "g-small-claims-hearing",
+            "g-small-claims-online"
+          ]
+        },
+        {
+          "text": "**Solicitors** are trained lawyers: they **give legal advice, take action for clients and represent them in court**. They usually charge **by how much time they spend** on a case.",
+          "cards": [
+            "g-solicitors",
+            "g-solicitor-charges"
+          ]
+        },
+        {
+          "text": "To find local solicitors and the areas of law they specialise in, ask **the Citizens Advice** or **the Law Society**.",
+          "cards": [
+            "g-find-solicitor"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Small claims, England and Wales",
+          "£10,000"
+        ],
+        [
+          "Scotland and Northern Ireland",
+          "£5,000"
+        ],
+        [
+          "Small claims hearing",
+          "Judge, ordinary room"
+        ],
+        [
+          "Time spent",
+          "Basis of solicitors' fees"
+        ],
+        [
+          "Citizens Advice or Law Society",
+          "Find local solicitors"
+        ]
+      ]
+    }
+  ]
+}

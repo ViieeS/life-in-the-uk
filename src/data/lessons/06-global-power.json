@@ -1,0 +1,1160 @@
+{
+  "id": "global-power",
+  "title": "A global power",
+  "lessons": [
+    {
+      "id": "global-power-union-1707",
+      "title": "The Union and the first PM",
+      "story": [
+        {
+          "when": "1707",
+          "text": "Queen Anne has no surviving children, so the succession is uncertain. The answer is the **Act of Union** — in Scotland, the **Treaty of Union** — which creates the **Kingdom of Great Britain** in **1707**.",
+          "cards": [
+            "h-act-of-union-1707",
+            "h-treaty-of-union"
+          ]
+        },
+        {
+          "text": "Scotland stops being an independent country, but it holds on to its own **legal system**, its own **education system** and its **Presbyterian Church**.",
+          "cards": [
+            "h-scotland-kept"
+          ]
+        },
+        {
+          "when": "1714",
+          "text": "Anne dies. Parliament picks **George I**, a **German**, because he is her nearest **Protestant** relative.",
+          "cards": [
+            "h-george-i"
+          ]
+        },
+        {
+          "text": "George I's **English is not very good**, so he depends heavily on his **ministers**. The most important minister in Parliament comes to be called the **Prime Minister**.",
+          "cards": [
+            "h-george-i-english"
+          ]
+        },
+        {
+          "when": "1721–42",
+          "text": "The first man to carry that title is **Sir Robert Walpole**, Prime Minister from **1721 to 1742**.",
+          "cards": [
+            "h-walpole"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Treaty of Union",
+          "Scotland's name for the Act"
+        ],
+        [
+          "1707",
+          "Kingdom of Great Britain"
+        ],
+        [
+          "George I",
+          "Chosen king in 1714"
+        ],
+        [
+          "Sir Robert Walpole",
+          "First Prime Minister"
+        ]
+      ],
+      "order": [
+        "Act of Union creates Great Britain",
+        "Anne dies; Parliament picks George I",
+        "Walpole becomes Prime Minister"
+      ],
+      "orderWhen": {
+        "Act of Union creates Great Britain": "1707",
+        "Anne dies; Parliament picks George I": "1714",
+        "Walpole becomes Prime Minister": "1721"
+      }
+    },
+    {
+      "id": "global-power-culloden",
+      "title": "Culloden and the Clearances",
+      "story": [
+        {
+          "when": "1745",
+          "text": "Another try to put a **Stuart** back on the throne, this time instead of George II. **Charles Edward Stuart** — **Bonnie Prince Charlie**, grandson of James II — lands in Scotland.",
+          "cards": [
+            "h-bonnie-prince-charlie"
+          ]
+        },
+        {
+          "text": "Clansmen from the **Scottish Highlands** back him, and he raises an army. At first he has some successes.",
+          "cards": [
+            "h-charlie-highlands"
+          ]
+        },
+        {
+          "text": "George II's army beats him at the **Battle of Culloden** in **1746**. Charles escapes back to Europe.",
+          "cards": [
+            "h-culloden"
+          ]
+        },
+        {
+          "text": "After Culloden the clans lose much of their power. **Chieftains become landlords**, if the English king favours them, and **clansmen become tenants** who must **pay for their land**.",
+          "cards": [
+            "h-clans-after-culloden"
+          ]
+        },
+        {
+          "text": "Then the **Highland Clearances** begin: landlords pull down small farms, called **crofts**, to make room for big flocks of **sheep and cattle**. Evictions are very common in the early 19th century, and many Scots leave for **North America**.",
+          "cards": [
+            "h-highland-clearances",
+            "h-clearances-emigration"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Bonnie Prince Charlie",
+          "Grandson of James II"
+        ],
+        [
+          "Battle of Culloden",
+          "1746"
+        ],
+        [
+          "Crofts",
+          "Small farms"
+        ],
+        [
+          "Chieftains after Culloden",
+          "Became landlords"
+        ],
+        [
+          "Clansmen after Culloden",
+          "Became paying tenants"
+        ]
+      ],
+      "order": [
+        "Act of Union creates Great Britain",
+        "Walpole becomes Prime Minister",
+        "Bonnie Prince Charlie lands in Scotland",
+        "Battle of Culloden"
+      ],
+      "orderWhen": {
+        "Act of Union creates Great Britain": "1707",
+        "Walpole becomes Prime Minister": "1721",
+        "Bonnie Prince Charlie lands in Scotland": "1745",
+        "Battle of Culloden": "1746"
+      }
+    },
+    {
+      "id": "global-power-enlightenment",
+      "title": "Burns and the Enlightenment",
+      "story": [
+        {
+          "when": "18th century",
+          "text": "New ideas about **politics, philosophy and science** appear: **the Enlightenment**. Many of its great thinkers are Scottish.",
+          "cards": [
+            "h-enlightenment"
+          ]
+        },
+        {
+          "text": "**Adam Smith**'s ideas on **economics** are still referred to today. **David Hume**'s ideas on **human nature** still influence philosophers.",
+          "cards": [
+            "h-adam-smith",
+            "h-hume"
+          ]
+        },
+        {
+          "text": "Science moves too: **James Watt**'s work on **steam power** helps the Industrial Revolution forward.",
+          "cards": [
+            "h-james-watt"
+          ]
+        },
+        {
+          "text": "One key Enlightenment principle still matters in the UK today: people are entitled to hold their own **political and religious beliefs**, and the **state should not dictate** them.",
+          "cards": [
+            "h-enlightenment-principle"
+          ]
+        },
+        {
+          "when": "1759–96",
+          "text": "**Robert Burns**, called **'The Bard'** in Scotland, writes in Scots, in English with some Scottish words, and in standard English. He also reworks many traditional folk songs.",
+          "cards": [
+            "h-burns"
+          ]
+        },
+        {
+          "text": "His best-known work is probably **Auld Lang Syne**, sung in the UK and other countries to celebrate the **New Year** — **Hogmanay** in Scotland.",
+          "cards": [
+            "h-auld-lang-syne-when"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Adam Smith",
+          "Economics"
+        ],
+        [
+          "David Hume",
+          "Human nature"
+        ],
+        [
+          "James Watt",
+          "Steam power"
+        ],
+        [
+          "Robert Burns",
+          "Auld Lang Syne"
+        ],
+        [
+          "Hogmanay",
+          "New Year in Scotland"
+        ]
+      ]
+    },
+    {
+      "id": "global-power-industrial-revolution",
+      "title": "The Industrial Revolution",
+      "story": [
+        {
+          "when": "Pre-18th century",
+          "text": "**Agriculture** is Britain's biggest source of jobs. In many **cottage industries** people work **from home**, making goods such as **cloth and lace**.",
+          "cards": [
+            "h-agriculture-employment",
+            "h-cottage-industries"
+          ]
+        },
+        {
+          "when": "18th–19th centuries",
+          "text": "Then industry in Britain develops fast: the **Industrial Revolution**. Britain is the first country to industrialise on a large scale.",
+          "cards": [
+            "h-industrial-revolution"
+          ]
+        },
+        {
+          "text": "It is driven by new **machinery** and the use of **steam power**. Farming and manufacturing are mechanised, factories need coal and other raw materials, and many people leave the countryside for mines and factories.",
+          "cards": [
+            "h-industrial-cause"
+          ]
+        },
+        {
+          "text": "Working conditions are **very poor**: no laws protect employees, hours are long and the work is dangerous, and children are treated like adults.",
+          "cards": [
+            "h-working-conditions"
+          ]
+        },
+        {
+          "text": "The **Bessemer process** allows the **mass production of steel**, and with it the **shipbuilding** industry and the **railways** develop. **Manufacturing** becomes the main source of jobs.",
+          "cards": [
+            "h-bessemer",
+            "h-bessemer-effect",
+            "h-manufacturing-employment"
+          ]
+        },
+        {
+          "text": "**Richard Arkwright**, once a barber and wig-maker, turns to textiles. He improves the **carding machine**, develops **horse-driven spinning mills**, and later uses the **steam engine** to power machinery. He is remembered for running his factories efficiently and profitably.",
+          "cards": [
+            "h-arkwright",
+            "h-arkwright-factories"
+          ]
+        },
+        {
+          "text": "Goods and raw materials need moving, so **canals** are built to link **factories** to **towns, cities and ports**, especially in the new industrial areas of the middle and north of England.",
+          "cards": [
+            "h-canals"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Richard Arkwright",
+          "Improved the carding machine"
+        ],
+        [
+          "Bessemer process",
+          "Mass-produced steel"
+        ],
+        [
+          "Canals",
+          "Factories to towns and ports"
+        ],
+        [
+          "Cottage industries",
+          "Cloth and lace made at home"
+        ]
+      ],
+      "order": [
+        "Agriculture is the biggest employer",
+        "The Industrial Revolution",
+        "Manufacturing is the main employer"
+      ],
+      "orderWhen": {
+        "Agriculture is the biggest employer": "pre-18th c.",
+        "The Industrial Revolution": "18th–19th c."
+      }
+    },
+    {
+      "id": "global-power-colonies-trade",
+      "title": "Colonies and trade",
+      "story": [
+        {
+          "text": "Colonisation overseas grows. **Captain James Cook** maps the coast of **Australia**, and a few colonies are set up there. Britain gains control over Canada.",
+          "cards": [
+            "h-cook"
+          ]
+        },
+        {
+          "text": "The **East India Company**, first set up to **trade**, gains control of **large parts of India**. Colonies also begin in southern Africa.",
+          "cards": [
+            "h-east-india-company"
+          ]
+        },
+        {
+          "text": "Britain imports more and more: **sugar and tobacco** out of **North America and the West Indies**, and **textiles, tea and spices** out of **India** and the area now called **Indonesia**.",
+          "cards": [
+            "h-trade-sugar",
+            "h-trade-tea"
+          ]
+        },
+        {
+          "text": "Trade and settlement sometimes bring conflict, especially with **France**, which is expanding and trading in the same way in many of the same places.",
+          "cards": [
+            "h-trade-rival"
+          ]
+        },
+        {
+          "text": "**Sake Dean Mahomet**, who grew up in Bengal, opens the Hindoostane Coffee House in George Street, London, in **1810**: Britain's **first curry house**. He and his wife also bring **'shampooing'**, the Indian art of head massage, to Britain.",
+          "cards": [
+            "h-dean-mahomet",
+            "h-curry-house",
+            "h-shampooing"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Captain Cook",
+          "Mapped Australia's coast"
+        ],
+        [
+          "East India Company",
+          "Took control of much of India"
+        ],
+        [
+          "Sugar and tobacco",
+          "N America and West Indies"
+        ],
+        [
+          "Textiles, tea and spices",
+          "India and today's Indonesia"
+        ],
+        [
+          "Sake Dean Mahomet",
+          "First curry house"
+        ]
+      ]
+    },
+    {
+      "id": "global-power-slave-trade",
+      "title": "The slave trade",
+      "story": [
+        {
+          "text": "This wealth rests partly on the booming **slave trade**. Slavery is **illegal within Britain**, yet by the 18th century it is a **fully established overseas industry**, led by Britain and the American colonies.",
+          "cards": [
+            "h-slavery-in-britain"
+          ]
+        },
+        {
+          "text": "Slaves come mainly from **West Africa**. On British ships, in horrible conditions, they are carried to **America and the Caribbean** to work on **tobacco and sugar plantations** — the same crops Britain imports.",
+          "cards": [
+            "h-slaves-origin",
+            "h-slaves-destination"
+          ]
+        },
+        {
+          "text": "Some in Britain oppose it. In the late 1700s the **Quakers** set up the first formal anti-slavery groups and petition Parliament. **William Wilberforce**, an **evangelical Christian** and **MP**, helps turn public opinion against the trade.",
+          "cards": [
+            "h-quakers",
+            "h-wilberforce"
+          ]
+        },
+        {
+          "when": "1807",
+          "text": "Trading slaves in British ships or from British ports becomes **illegal** in **1807**.",
+          "cards": [
+            "h-slave-trade"
+          ]
+        },
+        {
+          "when": "1833",
+          "text": "The **Emancipation Act** of **1833** abolishes slavery throughout the **British Empire**.",
+          "cards": [
+            "h-emancipation"
+          ]
+        },
+        {
+          "text": "The **Royal Navy** stops slave ships from **other countries**, **frees the slaves** on board and **punishes the traders**.",
+          "cards": [
+            "h-royal-navy-slavers"
+          ]
+        },
+        {
+          "when": "After 1833",
+          "text": "**2 million** Indian and Chinese workers are employed to replace the freed slaves: on Caribbean sugar plantations, in South African mines, on East African railways and in the army in Kenya.",
+          "cards": [
+            "h-indentured"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "1807",
+          "Slave trade made illegal"
+        ],
+        [
+          "1833",
+          "Emancipation Act"
+        ],
+        [
+          "Quakers",
+          "First anti-slavery groups"
+        ],
+        [
+          "William Wilberforce",
+          "Evangelical Christian MP"
+        ],
+        [
+          "West Africa",
+          "Where most slaves came from"
+        ]
+      ],
+      "order": [
+        "Quakers' first anti-slavery groups",
+        "Slave trade made illegal",
+        "Emancipation Act abolishes slavery"
+      ],
+      "orderWhen": {
+        "Quakers' first anti-slavery groups": "late 1700s",
+        "Slave trade made illegal": "1807",
+        "Emancipation Act abolishes slavery": "1833"
+      }
+    },
+    {
+      "id": "global-power-american-independence",
+      "title": "American independence",
+      "story": [
+        {
+          "when": "By the 1760s",
+          "text": "Britain has large, wealthy colonies in **North America**. Many colonist families first went there for **religious freedom**; they are well educated and drawn to ideas of liberty.",
+          "cards": [
+            "h-colonists-religion"
+          ]
+        },
+        {
+          "text": "The British government wants to **tax** the colonies. The colonists see an attack on their freedom: **'no taxation without representation'** in the British Parliament.",
+          "cards": [
+            "h-no-taxation"
+          ]
+        },
+        {
+          "text": "Fighting breaks out, and in **1776** **13 colonies** declare their **independence**.",
+          "cards": [
+            "h-american-independence"
+          ]
+        },
+        {
+          "text": "The colonists defeat the British army, and in **1783** Britain **recognises** their independence.",
+          "cards": [
+            "h-american-recognised"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "1776",
+          "Independence declared"
+        ],
+        [
+          "1783",
+          "Independence recognised"
+        ],
+        [
+          "The colonists' slogan",
+          "No taxation without representation"
+        ],
+        [
+          "Religious freedom",
+          "Why many colonists came"
+        ]
+      ],
+      "order": [
+        "Battle of Culloden",
+        "13 colonies declare independence",
+        "Britain recognises the colonies' independence",
+        "Slave trade made illegal"
+      ],
+      "orderWhen": {
+        "Battle of Culloden": "1746",
+        "13 colonies declare independence": "1776",
+        "Britain recognises the colonies' independence": "1783",
+        "Slave trade made illegal": "1807"
+      }
+    },
+    {
+      "id": "global-power-french-wars",
+      "title": "Trafalgar and Waterloo",
+      "story": [
+        {
+          "text": "Britain fights France several times in the 18th century. Then, in **1789**, comes a **revolution in France**; soon its new government declares **war on Britain**. **Napoleon**, who becomes Emperor of France, carries it on.",
+          "cards": [
+            "h-french-revolution"
+          ]
+        },
+        {
+          "when": "1805",
+          "text": "At sea, Britain's navy takes on the combined **French and Spanish fleets** and wins the **Battle of Trafalgar** in **1805**.",
+          "cards": [
+            "h-trafalgar",
+            "h-trafalgar-enemy"
+          ]
+        },
+        {
+          "text": "The British fleet is commanded by **Admiral Nelson**, who is **killed** in the battle. **Nelson's Column** in **Trafalgar Square**, London, is his monument; his ship, **HMS Victory**, can be visited in **Portsmouth**.",
+          "cards": [
+            "h-nelson",
+            "h-nelsons-column",
+            "h-hms-victory"
+          ]
+        },
+        {
+          "when": "1815",
+          "text": "The British army fights the French too. In **1815** the **Duke of Wellington** defeats Emperor **Napoleon** of **France** at the **Battle of Waterloo**, and the **French Wars** are over.",
+          "cards": [
+            "h-waterloo",
+            "h-waterloo-enemy",
+            "h-waterloo-end"
+          ]
+        },
+        {
+          "text": "Wellington is known as the **Iron Duke**, and he later becomes **Prime Minister**.",
+          "cards": [
+            "h-wellington"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Admiral Nelson",
+          "Commanded the fleet, killed"
+        ],
+        [
+          "Duke of Wellington",
+          "Defeated Napoleon"
+        ],
+        [
+          "HMS Victory",
+          "Can be visited in Portsmouth"
+        ],
+        [
+          "Battle of Trafalgar",
+          "1805"
+        ],
+        [
+          "Battle of Waterloo",
+          "1815"
+        ]
+      ],
+      "order": [
+        "13 colonies declare independence",
+        "Revolution in France",
+        "Battle of Trafalgar",
+        "Battle of Waterloo"
+      ],
+      "orderWhen": {
+        "13 colonies declare independence": "1776",
+        "Revolution in France": "1789",
+        "Battle of Trafalgar": "1805",
+        "Battle of Waterloo": "1815"
+      }
+    },
+    {
+      "id": "global-power-union-flag",
+      "title": "The Union Flag",
+      "story": [
+        {
+          "when": "1606",
+          "text": "The **first Union Flag** is made in **1606**, from the flags of **Scotland and England**.",
+          "cards": [
+            "h-first-union-flag"
+          ]
+        },
+        {
+          "text": "There is nothing for Wales on it, because the Principality of Wales is **already united with England** by then. Wales has its own official flag, showing a **Welsh dragon**.",
+          "cards": [
+            "h-welsh-dragon",
+            "h-welsh-flag"
+          ]
+        },
+        {
+          "when": "1801",
+          "text": "1707 brought Scotland in; now Ireland follows. After the Act of Union of 1800, Ireland is unified with England, Scotland and Wales in **1801**, creating the **United Kingdom of Great Britain and Ireland**.",
+          "cards": [
+            "h-act-of-union-1801"
+          ]
+        },
+        {
+          "text": "A new version of the official flag marks the union: the **Union Flag**, often called the **Union Jack**. It is still the UK's official flag.",
+          "cards": [
+            "h-union-jack"
+          ]
+        },
+        {
+          "text": "It combines three crosses. **St George** (England): a **red cross on white**. **St Andrew** (Scotland): a **diagonal white cross on blue**. **St Patrick** (Ireland): a **diagonal red cross on white**.",
+          "cards": [
+            "h-union-flag-crosses",
+            "h-st-george-cross",
+            "h-st-andrew-cross",
+            "h-st-patrick-cross"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "St George",
+          "Straight red cross on white"
+        ],
+        [
+          "St Andrew",
+          "Diagonal white cross on blue"
+        ],
+        [
+          "St Patrick",
+          "Diagonal red cross on white"
+        ],
+        [
+          "1801",
+          "Ireland unified with Britain"
+        ],
+        [
+          "First Union Flag",
+          "1606"
+        ]
+      ],
+      "order": [
+        "First Union Flag",
+        "Act of Union creates Great Britain",
+        "Ireland joins: the United Kingdom"
+      ],
+      "orderWhen": {
+        "First Union Flag": "1606",
+        "Act of Union creates Great Britain": "1707",
+        "Ireland joins: the United Kingdom": "1801"
+      }
+    },
+    {
+      "id": "global-power-victoria-empire",
+      "title": "Victoria and the Empire",
+      "story": [
+        {
+          "when": "1837–1901",
+          "text": "**Victoria** becomes queen in **1837**, aged **18**, and reigns until 1901: **almost 64 years**. In the Victorian Age Britain's power and influence abroad grow.",
+          "cards": [
+            "h-victoria",
+            "h-victoria-reign"
+          ]
+        },
+        {
+          "text": "The **British Empire** grows until it takes in **all of India**, **Australia** and **large parts of Africa** — the largest empire the world has ever seen. Its people are estimated at **more than 400 million**.",
+          "cards": [
+            "h-empire-covered",
+            "h-empire-size",
+            "h-empire-largest"
+          ]
+        },
+        {
+          "when": "1853–1913",
+          "text": "Many people are encouraged to settle overseas: as many as **13 million** British citizens leave the country.",
+          "cards": [
+            "h-emigration-13m"
+          ]
+        },
+        {
+          "when": "1870–1914",
+          "text": "Others arrive. Around **120,000 Russian and Polish Jews** come to escape persecution, and many settle in London's East End, Manchester and Leeds.",
+          "cards": [
+            "h-jewish-migration"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "1837",
+          "Victoria becomes queen, at 18"
+        ],
+        [
+          "Empire's population",
+          "Over 400 million"
+        ],
+        [
+          "Britons who left, 1853–1913",
+          "Up to 13 million"
+        ],
+        [
+          "Jews arriving, 1870–1914",
+          "About 120,000"
+        ]
+      ],
+      "order": [
+        "Battle of Waterloo",
+        "Victoria becomes queen",
+        "Victoria's reign ends"
+      ],
+      "orderWhen": {
+        "Battle of Waterloo": "1815",
+        "Victoria becomes queen": "1837",
+        "Victoria's reign ends": "1901"
+      }
+    },
+    {
+      "id": "global-power-victorian-industry",
+      "title": "Free trade and railways",
+      "story": [
+        {
+          "text": "Britain stays a great trading nation. The government promotes **free trade** by **abolishing a number of taxes on imported goods**.",
+          "cards": [
+            "h-free-trade"
+          ]
+        },
+        {
+          "when": "1846",
+          "text": "One example: the **Corn Laws**, which blocked cheap imported grain, are **repealed** in **1846**. Raw materials get cheaper to import, which helps British industry.",
+          "cards": [
+            "h-corn-laws"
+          ]
+        },
+        {
+          "when": "1847",
+          "text": "Factory conditions slowly improve. In **1847** the law limits **women and children** to **10 hours** of work a day.",
+          "cards": [
+            "h-ten-hours"
+          ]
+        },
+        {
+          "text": "**Transport links improve**, so goods and people move more easily. Just before Victoria takes the throne, father and son **George and Robert Stephenson** pioneer the **railway engine**; railways then expand greatly.",
+          "cards": [
+            "h-stephenson",
+            "h-victorian-transport"
+          ]
+        },
+        {
+          "text": "Engineer **Isambard Kingdom Brunel**, from Portsmouth, builds tunnels, bridges, railway lines and ships, among them the **Great Western Railway**. Its trains leave **Paddington Station** in London for Wales, the West Midlands and the south west of England.",
+          "cards": [
+            "h-brunel",
+            "h-great-western"
+          ]
+        },
+        {
+          "text": "British industry leads the world: the UK produces **more than half** of the world's **iron, coal and cotton cloth**, and becomes a centre for banking and insurance.",
+          "cards": [
+            "h-world-producer"
+          ]
+        },
+        {
+          "when": "1851",
+          "text": "The **Great Exhibition** opens in **1851** in the **Crystal Palace** in **Hyde Park**, a vast steel-and-glass building. Most of the objects on show are made in Britain.",
+          "cards": [
+            "h-great-exhibition",
+            "h-crystal-palace"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "1846",
+          "Corn Laws repealed"
+        ],
+        [
+          "Ten-hour day by law",
+          "1847"
+        ],
+        [
+          "Great Exhibition",
+          "1851"
+        ],
+        [
+          "Great Western Railway",
+          "Runs from Paddington"
+        ],
+        [
+          "George and Robert Stephenson",
+          "Pioneered the railway engine"
+        ]
+      ],
+      "order": [
+        "Victoria becomes queen",
+        "Corn Laws repealed",
+        "Ten-hour day for women and children",
+        "Great Exhibition opens"
+      ],
+      "orderWhen": {
+        "Victoria becomes queen": "1837",
+        "Corn Laws repealed": "1846",
+        "Ten-hour day for women and children": "1847",
+        "Great Exhibition opens": "1851"
+      }
+    },
+    {
+      "id": "global-power-crimean-war",
+      "title": "The Crimean War",
+      "story": [
+        {
+          "when": "1853–56",
+          "text": "Britain fights alongside **Turkey and France** against **Russia** in the **Crimean War**, from **1853 to 1856**.",
+          "cards": [
+            "h-crimean-war",
+            "h-crimean-sides"
+          ]
+        },
+        {
+          "text": "It is the first war to be **extensively covered by the media**, through **news stories and photographs**. Conditions are very poor, and many soldiers die of illnesses caught in hospital rather than of wounds.",
+          "cards": [
+            "h-crimean-media"
+          ]
+        },
+        {
+          "text": "During the war **Queen Victoria** introduces a new medal, the **Victoria Cross**, for soldiers' **acts of valour**.",
+          "cards": [
+            "h-victoria-cross"
+          ]
+        },
+        {
+          "text": "**Florence Nightingale**, born in Italy to English parents and trained as a nurse in Germany, goes to Turkey in 1854 to work in military hospitals. She and her nurses improve conditions and bring down the death rate.",
+          "cards": [
+            "h-nightingale",
+            "h-nightingale-nurse"
+          ]
+        },
+        {
+          "when": "1860",
+          "text": "In **1860** she sets up the **Nightingale Training School** for nurses at **St Thomas' Hospital**, London — the first of its kind, and it still exists. She is often called the **founder of modern nursing**.",
+          "cards": [
+            "h-nightingale-school"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Crimean War enemy",
+          "Russia"
+        ],
+        [
+          "Crimean War allies",
+          "Turkey and France"
+        ],
+        [
+          "Victoria Cross",
+          "Acts of valour"
+        ],
+        [
+          "Nightingale Training School",
+          "1860"
+        ]
+      ],
+      "order": [
+        "Great Exhibition opens",
+        "Crimean War begins",
+        "Nightingale goes to Turkey",
+        "Nightingale Training School opens"
+      ],
+      "orderWhen": {
+        "Great Exhibition opens": "1851",
+        "Crimean War begins": "1853",
+        "Nightingale goes to Turkey": "1854",
+        "Nightingale Training School opens": "1860"
+      }
+    },
+    {
+      "id": "global-power-ireland",
+      "title": "Ireland in the 19th century",
+      "story": [
+        {
+          "text": "Conditions in Ireland are worse than elsewhere in the UK: two-thirds of the people live by farming, often on very small plots, and many rely on **potatoes** for much of their food.",
+          "cards": []
+        },
+        {
+          "when": "Mid-19th century",
+          "text": "The potato crop fails, and famine follows. **A million** people die of disease and starvation, and **another million and a half** leave Ireland — some for the **United States**, others for **England**.",
+          "cards": [
+            "h-irish-famine",
+            "h-irish-emigration"
+          ]
+        },
+        {
+          "text": "Irish nationalism grows strongly. Some, like the **Fenians**, want **complete independence**.",
+          "cards": [
+            "h-fenians"
+          ]
+        },
+        {
+          "text": "Others, like **Charles Stuart Parnell**, argue for **Home Rule**: Ireland **stays in the UK** but has **its own parliament**.",
+          "cards": [
+            "h-parnell",
+            "h-home-rule"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Fenians",
+          "Complete independence"
+        ],
+        [
+          "Parnell",
+          "Home Rule"
+        ],
+        [
+          "Famine deaths",
+          "A million"
+        ],
+        [
+          "Famine emigrants",
+          "A million and a half"
+        ],
+        [
+          "Britons who left, 1853–1913",
+          "Up to 13 million"
+        ]
+      ]
+    },
+    {
+      "id": "global-power-right-to-vote",
+      "title": "Who gets the vote",
+      "story": [
+        {
+          "text": "Before the 1832 reform, only men owning property of a certain value can vote, and no women at all. Some seats are **pocket boroughs**, controlled by **one wealthy family**; others are **rotten boroughs**, with **hardly any voters**.",
+          "cards": [
+            "h-pocket-boroughs",
+            "h-rotten-boroughs"
+          ]
+        },
+        {
+          "when": "1832",
+          "text": "The growing middle classes of the industrial towns demand more power. The **Reform Act** of **1832** greatly widens the vote, **abolishes pocket and rotten boroughs** and gives more seats to towns. But the vote still depends on property, so the working class is left out.",
+          "cards": [
+            "h-reform-act-1832"
+          ]
+        },
+        {
+          "text": "The **Chartists** campaign for votes for the **working classes** and others without property, and present **petitions** to Parliament. At first they seem to fail.",
+          "cards": [
+            "h-chartists"
+          ]
+        },
+        {
+          "when": "1867",
+          "text": "Another **Reform Act** comes in **1867**. It creates many more urban seats and **lowers the property requirement**. Still, most men cannot vote, and no women can.",
+          "cards": [
+            "h-reform-act-1867"
+          ]
+        },
+        {
+          "text": "**Universal suffrage** follows in the next century: **every adult, male or female**, has the right to vote.",
+          "cards": [
+            "h-universal-suffrage"
+          ]
+        },
+        {
+          "text": "Women have fewer rights than men. Until 1870 a wife's earnings and property become her husband's on marriage. Then Acts of Parliament in **1870 and 1882** let wives **keep their own earnings and property**.",
+          "cards": [
+            "h-wives-property"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Pocket borough",
+          "Run by one wealthy family"
+        ],
+        [
+          "Rotten borough",
+          "Hardly any voters"
+        ],
+        [
+          "Chartists",
+          "Votes for the working class"
+        ],
+        [
+          "Universal suffrage",
+          "Every adult may vote"
+        ],
+        [
+          "Acts of 1870 and 1882",
+          "Wives keep their earnings"
+        ]
+      ],
+      "order": [
+        "Reform Act abolishes rotten boroughs",
+        "Corn Laws repealed",
+        "Second Reform Act",
+        "Wives may keep their own earnings"
+      ],
+      "orderWhen": {
+        "Reform Act abolishes rotten boroughs": "1832",
+        "Corn Laws repealed": "1846",
+        "Second Reform Act": "1867",
+        "Wives may keep their own earnings": "1870, 1882"
+      }
+    },
+    {
+      "id": "global-power-suffragettes",
+      "title": "Votes for women",
+      "story": [
+        {
+          "text": "In the late 19th and early 20th centuries more and more women campaign for the **vote**. They form the women's suffrage movement and become known as **suffragettes**.",
+          "cards": [
+            "h-suffragettes",
+            "h-suffragettes-name"
+          ]
+        },
+        {
+          "when": "1889",
+          "text": "Emmeline Pankhurst, born in Manchester in 1858, sets up the **Women's Franchise League** in **1889**. It fights for **married women** to vote in **local elections**.",
+          "cards": [
+            "h-franchise-league",
+            "h-franchise-league-aim"
+          ]
+        },
+        {
+          "when": "1903",
+          "text": "In **1903** **Emmeline Pankhurst** helps found the **Women's Social and Political Union (WSPU)**, the first group whose members are called suffragettes.",
+          "cards": [
+            "h-pankhurst",
+            "h-wspu"
+          ]
+        },
+        {
+          "text": "They use **civil disobedience**: **chaining themselves to railings**, **smashing windows**, **arson**. Many, Emmeline among them, go on **hunger strike**.",
+          "cards": [
+            "h-suffragette-tactics"
+          ]
+        },
+        {
+          "when": "1918",
+          "text": "Women **over 30** win **the vote**, and may stand for Parliament, partly in recognition of their work for the **First World War** effort.",
+          "cards": [
+            "h-1918-reason"
+          ]
+        },
+        {
+          "when": "1928",
+          "text": "In **1928** women get the vote at **21**, the same age as men. Emmeline Pankhurst **dies** that same year.",
+          "cards": [
+            "h-pankhurst-death"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Women's Franchise League",
+          "Local votes for married women"
+        ],
+        [
+          "1889",
+          "Pankhurst founds a league"
+        ],
+        [
+          "1903",
+          "WSPU founded"
+        ],
+        [
+          "1918",
+          "Vote for women over 30"
+        ],
+        [
+          "1928",
+          "Women vote at 21, as men"
+        ]
+      ],
+      "order": [
+        "Women's Franchise League",
+        "WSPU founded",
+        "Women over 30 get the vote",
+        "Women get the vote at 21"
+      ],
+      "orderWhen": {
+        "Women's Franchise League": "1889",
+        "WSPU founded": "1903",
+        "Women over 30 get the vote": "1918",
+        "Women get the vote at 21": "1928"
+      }
+    },
+    {
+      "id": "global-power-future-of-empire",
+      "title": "The future of the Empire",
+      "story": [
+        {
+          "text": "The Empire keeps growing until the 1920s, yet by the late 19th century its future is already debated. Still, most British people see it as a **force for good** in the world.",
+          "cards": []
+        },
+        {
+          "when": "1899–1902",
+          "text": "In the **Boer War** Britain fights the **Boers**, **settlers from the Netherlands** in **South Africa**. The war lasts over three years; many die in the fighting and many more from disease.",
+          "cards": [
+            "h-boer-war",
+            "h-boers",
+            "h-boer-war-where"
+          ]
+        },
+        {
+          "text": "Some people sympathise with the Boers and start to ask whether the Empire can go on. Its parts win more freedom as they develop, and by the second half of the 20th century there is, mostly, an **orderly transition to the Commonwealth**, with countries granted **independence**.",
+          "cards": [
+            "h-boer-war-effect",
+            "h-empire-commonwealth"
+          ]
+        },
+        {
+          "text": "**Rudyard Kipling**, born in India in 1865, writes poems and novels that reflect the idea of the Empire as a force for good. His books include **The Jungle Book** and the **Just So Stories**; his poem **If** is often voted among the UK's favourites.",
+          "cards": [
+            "h-kipling",
+            "h-kipling-force-for-good",
+            "h-kipling-born"
+          ]
+        },
+        {
+          "when": "1907",
+          "text": "Kipling is awarded the **Nobel Prize in Literature** in **1907**.",
+          "cards": [
+            "h-kipling-nobel"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Boers",
+          "Settlers from the Netherlands"
+        ],
+        [
+          "Boer War",
+          "1899–1902"
+        ],
+        [
+          "Crimean War",
+          "1853–1856"
+        ],
+        [
+          "The Jungle Book",
+          "Rudyard Kipling"
+        ]
+      ],
+      "order": [
+        "Crimean War begins",
+        "Boer War begins",
+        "Kipling wins the Nobel Prize",
+        "Women over 30 get the vote"
+      ],
+      "orderWhen": {
+        "Crimean War begins": "1853",
+        "Boer War begins": "1899",
+        "Kipling wins the Nobel Prize": "1907",
+        "Women over 30 get the vote": "1918"
+      }
+    }
+  ]
+}

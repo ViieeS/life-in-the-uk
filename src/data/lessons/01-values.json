@@ -1,0 +1,307 @@
+{
+  "id": "values",
+  "title": "Values and principles",
+  "lessons": [
+    {
+      "id": "values-principles",
+      "title": "Five principles",
+      "story": [
+        {
+          "text": "The UK's fundamental rights and responsibilities cover **everyone who lives in the UK**, whether a citizen or not. Applying to settle means agreeing to take on the **responsibilities of permanent residence** and to respect the UK's **laws, values and traditions**.",
+          "cards": [
+            "v-who-applies",
+            "v-apply-agree"
+          ]
+        },
+        {
+          "text": "British values grow out of **history and traditions**, and are guarded by **law, customs and expectations**. **Extremism or intolerance** has no place in British society.",
+          "cards": [
+            "v-values-basis",
+            "v-no-place"
+          ]
+        },
+        {
+          "text": "Five fundamental principles shape British life: **democracy** and **the rule of law**; **individual liberty**; **tolerance** of people with different faiths and beliefs; and **participation in community life**.",
+          "cards": [
+            "v-principles-list",
+            "v-principle-pick",
+            "v-principle-tolerance",
+            "v-principle-participation"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "History and traditions",
+          "Source of British values"
+        ],
+        [
+          "Law, customs, expectations",
+          "Protect British values"
+        ],
+        [
+          "Tolerance",
+          "Of other faiths and beliefs"
+        ],
+        [
+          "Participation",
+          "In community life"
+        ],
+        [
+          "Fundamental principles",
+          "Five shape British life"
+        ]
+      ]
+    },
+    {
+      "id": "values-pledge",
+      "title": "The citizenship pledge",
+      "story": [
+        {
+          "text": "New citizens promise to uphold these values **at the citizenship ceremony**, by making a pledge.",
+          "cards": [
+            "v-pledge-when"
+          ]
+        },
+        {
+          "text": "The pledge opens with the country: **loyalty to the United Kingdom**, and respect for its rights and freedoms.",
+          "cards": [
+            "v-pledge-line"
+          ]
+        },
+        {
+          "text": "Next, to uphold its **democratic values** — democracy is one of the five principles you just met.",
+          "cards": [
+            "v-pledge-democratic"
+          ]
+        },
+        {
+          "text": "It closes with you: to **observe its laws faithfully** and **fulfil your duties and obligations** as a British citizen.",
+          "cards": [
+            "v-pledge-laws"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Citizenship ceremony",
+          "Where the pledge is made"
+        ],
+        [
+          "Loyalty to the UK",
+          "How the pledge opens"
+        ],
+        [
+          "Democratic values",
+          "The pledge's middle line"
+        ],
+        [
+          "Laws, duties, obligations",
+          "How the pledge ends"
+        ]
+      ]
+    },
+    {
+      "id": "values-give-receive",
+      "title": "Duties and freedoms",
+      "story": [
+        {
+          "text": "If you want to be a permanent resident or citizen, you should **respect and obey the law**, respect others' rights — including their right to **their own opinions** — and **treat others with fairness**.",
+          "cards": [
+            "v-responsibilities-list",
+            "v-resp-opinions"
+          ]
+        },
+        {
+          "text": "You should also look after yourself and your family, and **the area in which you live and the environment**.",
+          "cards": [
+            "v-resp-area"
+          ]
+        },
+        {
+          "text": "In return the UK offers three freedoms — of **belief and religion**, of **speech**, from **unfair discrimination** — and two rights: to **a fair trial** and to **join in the election of a government**.",
+          "cards": [
+            "v-offers-list",
+            "v-offer-belief"
+          ]
+        },
+        {
+          "text": "Keep the lists apart: responsibilities are what you give, like **treating others with fairness**; offers are what you receive, like **the right to join in electing a government**.",
+          "cards": [
+            "v-resp-not-offer",
+            "v-offer-not-resp"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Fairness",
+          "How residents treat others"
+        ],
+        [
+          "The environment",
+          "Residents look after it"
+        ],
+        [
+          "Unfair discrimination",
+          "The UK offers freedom from it"
+        ],
+        [
+          "Fair trial",
+          "The UK offers a right to one"
+        ],
+        [
+          "Belief and religion",
+          "The UK offers freedom of both"
+        ]
+      ]
+    },
+    {
+      "id": "values-applying",
+      "title": "Applying to settle",
+      "story": [
+        {
+          "text": "To settle or become a citizen you need two things: to **speak and read English**, and **a good understanding of life in the UK**.",
+          "cards": [
+            "v-apply-needs"
+          ]
+        },
+        {
+          "text": "So applicants **pass the Life in the UK test** and also give evidence of English **speaking and listening at B1**.",
+          "cards": [
+            "v-oct-2013"
+          ]
+        },
+        {
+          "text": "**B1** is a level of the Common European Framework, **equivalent to ESOL Entry Level 3**. A recognised English qualification must be obtained at **an approved test centre**.",
+          "cards": [
+            "v-b1",
+            "v-esol-course"
+          ]
+        },
+        {
+          "text": "The handbook itself is written for readers at **ESOL Entry Level 3** or above — the same level as B1.",
+          "cards": [
+            "v-esol-level"
+          ]
+        },
+        {
+          "text": "Applying costs money: there is **a fee**, and it **differs between types of application**. Which form and evidence you need depends on your circumstances.",
+          "cards": [
+            "v-fee"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "CEFR B1",
+          "ESOL Entry Level 3"
+        ],
+        [
+          "Approved test centre",
+          "Where English tests are taken"
+        ],
+        [
+          "Application fee",
+          "Differs by type"
+        ],
+        [
+          "English evidence needed",
+          "Speaking and listening"
+        ]
+      ]
+    },
+    {
+      "id": "values-the-test",
+      "title": "The test itself",
+      "story": [
+        {
+          "text": "The test has **24 questions**, drawn from **all parts of the handbook** — the introduction included.",
+          "cards": [
+            "v-test-questions",
+            "v-test-scope"
+          ]
+        },
+        {
+          "text": "Two people at the same session don't get the same set: the questions are **different for each person**.",
+          "cards": [
+            "v-test-different"
+          ]
+        },
+        {
+          "text": "The 'Check that you understand' boxes are only guidance. Knowing just them **is not enough** — you need to understand **everything in the book**.",
+          "cards": [
+            "v-check-boxes"
+          ]
+        },
+        {
+          "text": "The test is usually taken in English, but special arrangements can be made for **Welsh or Scottish Gaelic**.",
+          "cards": [
+            "v-test-languages"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Number of questions",
+          "24"
+        ],
+        [
+          "All parts of the handbook",
+          "Source of the test questions"
+        ],
+        [
+          "Other test languages",
+          "Welsh or Scottish Gaelic"
+        ],
+        [
+          "'Check that you understand'",
+          "Guidance only"
+        ]
+      ]
+    },
+    {
+      "id": "values-booking",
+      "title": "Booking the test",
+      "story": [
+        {
+          "text": "You can sit the test **only at a registered and approved Life in the UK test centre**.",
+          "cards": [
+            "v-test-centre-only"
+          ]
+        },
+        {
+          "text": "Booking is **only online**. On the day, bring **the same original ID you booked with** — a copy or screenshot is not accepted.",
+          "cards": [
+            "v-test-booking",
+            "v-test-id"
+          ]
+        },
+        {
+          "text": "For people living in **the Channel Islands** or on **the Isle of Man**, different arrangements apply for taking the test.",
+          "cards": [
+            "v-test-islands"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Approved test centre",
+          "Only place to sit the test"
+        ],
+        [
+          "Booking the test",
+          "Only online"
+        ],
+        [
+          "ID to bring",
+          "The original used to book"
+        ],
+        [
+          "Different test arrangements",
+          "Isle of Man, Channel Islands"
+        ]
+      ]
+    }
+  ]
+}

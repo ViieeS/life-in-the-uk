@@ -1,0 +1,674 @@
+{
+  "id": "twentieth-century",
+  "title": "The 20th century",
+  "lessons": [
+    {
+      "id": "twentieth-century-road-to-war",
+      "title": "Optimism, then war",
+      "story": [
+        {
+          "when": "Early 20th century",
+          "text": "Britain is confident and reforming. New measures bring **financial help for the unemployed**, **old-age pensions** and **free school meals**.",
+          "cards": [
+            "h-early-20c-reforms"
+          ]
+        },
+        {
+          "text": "Public life opens up too: local government grows more democratic, and **MPs are paid a salary** for the first time, so more people can take part.",
+          "cards": [
+            "h-mps-salary"
+          ]
+        },
+        {
+          "when": "28 June 1914",
+          "text": "**Archduke Franz Ferdinand of Austria** is assassinated, and a chain of events leads to the **First World War (1914–18)**.",
+          "cards": [
+            "h-ww1-trigger",
+            "h-ww1"
+          ]
+        },
+        {
+          "text": "The killing is only the trigger. The ground was prepared by **nationalism**, **militarism**, **imperialism** and the split of Europe's great powers into **two camps**.",
+          "cards": [
+            "h-ww1-causes"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "28 June 1914",
+          "Franz Ferdinand assassinated"
+        ],
+        [
+          "First World War",
+          "1914–18"
+        ],
+        [
+          "MPs",
+          "Paid a salary"
+        ],
+        [
+          "The unemployed",
+          "Financial help"
+        ],
+        [
+          "Schoolchildren",
+          "Free school meals"
+        ]
+      ],
+      "order": [
+        "Old-age pensions introduced",
+        "Franz Ferdinand assassinated",
+        "The First World War ends"
+      ],
+      "orderWhen": {
+        "Franz Ferdinand assassinated": "1914",
+        "The First World War ends": "1918"
+      }
+    },
+    {
+      "id": "twentieth-century-great-war",
+      "title": "The First World War",
+      "story": [
+        {
+          "text": "Centred in Europe, the war is still global. Britain fights with the **Allied Powers**: France, Russia, Japan, Belgium and Serbia, later joined by Greece, Italy, Romania and the **United States**.",
+          "cards": [
+            "h-ww1-allies"
+          ]
+        },
+        {
+          "text": "Their enemies, the **Central Powers**, are mainly **Germany**, the **Austro-Hungarian Empire** and the **Ottoman Empire**, with **Bulgaria** joining later.",
+          "cards": [
+            "h-central-powers"
+          ]
+        },
+        {
+          "text": "The whole Empire takes part: **more than a million Indians** fight for Britain and around 40,000 are killed. Britain itself suffers **more than 2 million** casualties.",
+          "cards": [
+            "h-ww1-indians",
+            "h-ww1-casualties"
+          ]
+        },
+        {
+          "when": "July 1916",
+          "text": "The British attack on the **Somme** costs about **60,000** British casualties on its first day alone.",
+          "cards": [
+            "h-somme"
+          ]
+        },
+        {
+          "when": "11 November 1918",
+          "text": "The war ends in victory for Britain and its allies at **11 am on 11 November 1918**.",
+          "cards": [
+            "h-armistice"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Bulgaria",
+          "Central Powers"
+        ],
+        [
+          "Serbia",
+          "Allied Powers"
+        ],
+        [
+          "Somme, first day",
+          "About 60,000 casualties"
+        ],
+        [
+          "Indians killed",
+          "Around 40,000"
+        ],
+        [
+          "11 am, 11 November 1918",
+          "First World War ends"
+        ]
+      ],
+      "order": [
+        "Franz Ferdinand assassinated",
+        "Battle of the Somme",
+        "The war ends"
+      ],
+      "orderWhen": {
+        "Franz Ferdinand assassinated": "1914",
+        "Battle of the Somme": "1916",
+        "The war ends": "1918"
+      }
+    },
+    {
+      "id": "twentieth-century-ireland",
+      "title": "Ireland splits in two",
+      "story": [
+        {
+          "when": "1913",
+          "text": "The government promises **Home Rule**: Ireland would run itself with its own parliament while staying in the UK.",
+          "cards": [
+            "h-home-rule-1913"
+          ]
+        },
+        {
+          "text": "The **Protestants in the north of Ireland** oppose the Home Rule Bill and threaten to resist it **by force**.",
+          "cards": [
+            "h-home-rule-opposed"
+          ]
+        },
+        {
+          "when": "1914",
+          "text": "Then the **First World War** breaks out, and the government **postpones** any change in Ireland.",
+          "cards": [
+            "h-home-rule-postponed"
+          ]
+        },
+        {
+          "text": "Irish Nationalists will not wait. In **1916**, the year of the Somme, they rise against the British in Dublin: the **Easter Rising**. Its leaders are executed and a guerrilla war follows.",
+          "cards": [
+            "h-easter-rising"
+          ]
+        },
+        {
+          "when": "1921–22",
+          "text": "A **peace treaty** is signed in **1921**, and in **1922** Ireland becomes **two countries**.",
+          "cards": [
+            "h-irish-treaty",
+            "h-ireland-split"
+          ]
+        },
+        {
+          "when": "1922",
+          "text": "The **six mainly Protestant counties** in the north stay in the UK as **Northern Ireland**; the rest becomes the **Irish Free State**, with its own government.",
+          "cards": [
+            "h-northern-ireland-counties"
+          ]
+        },
+        {
+          "when": "1949",
+          "text": "The Irish Free State becomes a **republic** in **1949**.",
+          "cards": [
+            "h-irish-republic"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "1913",
+          "Home Rule promised"
+        ],
+        [
+          "Easter Rising",
+          "1916"
+        ],
+        [
+          "1921",
+          "Peace treaty signed"
+        ],
+        [
+          "1922",
+          "Ireland becomes two countries"
+        ],
+        [
+          "1949",
+          "Free State becomes a republic"
+        ]
+      ],
+      "order": [
+        "Home Rule promised",
+        "Easter Rising in Dublin",
+        "Peace treaty signed",
+        "Ireland becomes two countries",
+        "The Free State becomes a republic"
+      ],
+      "orderWhen": {
+        "Home Rule promised": "1913",
+        "Easter Rising in Dublin": "1916",
+        "Peace treaty signed": "1921",
+        "Ireland becomes two countries": "1922",
+        "The Free State becomes a republic": "1949"
+      }
+    },
+    {
+      "id": "twentieth-century-between-wars",
+      "title": "Between the wars",
+      "story": [
+        {
+          "when": "1922, 1936",
+          "text": "The **BBC** starts **radio** broadcasts in **1922**, the year Ireland splits, and in **1936** launches the world's first regular **television** service.",
+          "cards": [
+            "h-bbc-radio",
+            "h-bbc-tv"
+          ]
+        },
+        {
+          "when": "1929",
+          "text": "Many people live better in the 1920s, but in **1929** the world enters the **Great Depression**, and parts of the UK suffer mass unemployment.",
+          "cards": [
+            "h-great-depression"
+          ]
+        },
+        {
+          "when": "1930s",
+          "text": "Old heavy industries such as **shipbuilding** are hit hard, while new **automobile** and **aviation** industries grow.",
+          "cards": [
+            "h-depression-industries"
+          ]
+        },
+        {
+          "when": "1930–1939",
+          "text": "Prices fall, so people in work have more to spend. **Car ownership doubles**, from **1 million to 2 million**.",
+          "cards": [
+            "h-car-ownership"
+          ]
+        },
+        {
+          "text": "Culture blossoms too: the writers **Graham Greene** and **Evelyn Waugh** are prominent, and the economist **John Maynard Keynes** publishes influential new theories.",
+          "cards": [
+            "h-greene-waugh",
+            "h-keynes"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "1922",
+          "BBC radio begins"
+        ],
+        [
+          "1936",
+          "BBC TV service begins"
+        ],
+        [
+          "Great Depression",
+          "1929"
+        ],
+        [
+          "Shipbuilding",
+          "Hit hard in the 1930s"
+        ],
+        [
+          "John Maynard Keynes",
+          "New economic theories"
+        ]
+      ],
+      "order": [
+        "BBC radio broadcasts begin",
+        "Great Depression begins",
+        "BBC television service begins"
+      ],
+      "orderWhen": {
+        "BBC radio broadcasts begin": "1922",
+        "Great Depression begins": "1929",
+        "BBC television service begins": "1936"
+      }
+    },
+    {
+      "id": "twentieth-century-war-again",
+      "title": "War again, 1939–40",
+      "story": [
+        {
+          "text": "**Adolf Hitler** takes power in Germany in **1933**. He thinks the terms the Allies imposed after the First World War are unfair, wants more land for Germans, and builds up arms.",
+          "cards": [
+            "h-hitler-1933"
+          ]
+        },
+        {
+          "when": "1939",
+          "text": "Britain tries to avoid another war, but when Hitler **invades Poland** in **1939**, Britain and France declare war.",
+          "cards": [
+            "h-ww2",
+            "h-ww2-poland"
+          ]
+        },
+        {
+          "text": "At first the **Axis** (fascist **Germany** and **Italy** and the **Empire of Japan**) faces the Allies, chiefly the UK, France, **Poland**, Australia, New Zealand, Canada and the **Union of South Africa**.",
+          "cards": [
+            "h-axis",
+            "h-ww2-allies"
+          ]
+        },
+        {
+          "when": "1940",
+          "text": "As German forces sweep through France, **Winston Churchill** becomes **Prime Minister**. His first speech to the Commons offers only **'blood, toil, tears and sweat'**.",
+          "cards": [
+            "h-churchill-pm",
+            "h-churchill-war-leader",
+            "h-quote-blood"
+          ]
+        },
+        {
+          "when": "1940",
+          "text": "France falls. Civilians in small fishing and pleasure boats help the Navy bring **more than 300,000** soldiers off the beaches around **Dunkirk**. The rescue gives rise to **'the Dunkirk spirit'**.",
+          "cards": [
+            "h-dunkirk",
+            "h-dunkirk-spirit"
+          ]
+        },
+        {
+          "when": "1940",
+          "text": "After Dunkirk, Churchill tells the Commons: **'We shall fight on the beaches'** … **'we shall never surrender'**.",
+          "cards": [
+            "h-quote-beaches"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "'Blood, toil, tears and sweat'",
+          "First speech as PM"
+        ],
+        [
+          "'We shall fight on the beaches'",
+          "After Dunkirk"
+        ],
+        [
+          "1933",
+          "Hitler takes power"
+        ],
+        [
+          "1939",
+          "Britain declares war"
+        ],
+        [
+          "Empire of Japan",
+          "Axis"
+        ]
+      ],
+      "order": [
+        "Hitler comes to power in Germany",
+        "Hitler invades Poland",
+        "Churchill becomes Prime Minister",
+        "Evacuation of Dunkirk"
+      ],
+      "orderWhen": {
+        "Hitler comes to power in Germany": "1933",
+        "Hitler invades Poland": "1939",
+        "Churchill becomes Prime Minister": "1940",
+        "Evacuation of Dunkirk": "1940"
+      }
+    },
+    {
+      "id": "twentieth-century-alone",
+      "title": "Standing almost alone",
+      "story": [
+        {
+          "when": "June 1940–June 1941",
+          "text": "**Britain and the Empire** stand **almost alone** against Nazi Germany from the end of June 1940 until Germany invades the **Soviet Union** in June 1941.",
+          "cards": [
+            "h-stood-alone"
+          ]
+        },
+        {
+          "when": "Summer 1940",
+          "text": "Hitler must control the air before he can invade. In the **Battle of Britain** the **RAF** wins the air battle with its fighter planes, above all the British-built **Spitfire** and **Hurricane**.",
+          "cards": [
+            "h-battle-of-britain",
+            "h-battle-of-britain-name",
+            "h-spitfire"
+          ]
+        },
+        {
+          "when": "1940",
+          "text": "During the battle Churchill tells the Commons: **'Never in the field of human conflict was so much owed by so many to so few'**.",
+          "cards": [
+            "h-quote-so-few"
+          ]
+        },
+        {
+          "text": "Even so, the German air force keeps bombing London and other cities **at night**: **the Blitz**. **Coventry** is almost totally destroyed, and London's East End is badly damaged.",
+          "cards": [
+            "h-blitz",
+            "h-coventry"
+          ]
+        },
+        {
+          "text": "People resist with a strong national spirit. **'The Blitz spirit'** still describes **Britons pulling together in the face of adversity**.",
+          "cards": [
+            "h-blitz-spirit"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Spitfire",
+          "RAF fighter plane"
+        ],
+        [
+          "Coventry",
+          "Almost totally destroyed"
+        ],
+        [
+          "'So much owed by so many'",
+          "Battle of Britain"
+        ],
+        [
+          "June 1940 to June 1941",
+          "Britain almost alone"
+        ],
+        [
+          "Blitz spirit",
+          "Pulling together"
+        ]
+      ],
+      "order": [
+        "Evacuation of Dunkirk",
+        "Battle of Britain",
+        "Germany invades the Soviet Union"
+      ],
+      "orderWhen": {
+        "Evacuation of Dunkirk": "1940",
+        "Battle of Britain": "1940",
+        "Germany invades the Soviet Union": "1941"
+      }
+    },
+    {
+      "id": "twentieth-century-churchill",
+      "title": "Winston Churchill",
+      "story": [
+        {
+          "text": "Churchill is the **son of a politician**. He is a **soldier and journalist** before he becomes a **Conservative MP** in 1900.",
+          "cards": [
+            "h-churchill-father",
+            "h-churchill-early"
+          ]
+        },
+        {
+          "text": "As **Prime Minister** from May 1940 he refuses to surrender to the Nazis and inspires the British people through hard times.",
+          "cards": []
+        },
+        {
+          "when": "1945, 1951",
+          "text": "Victory does not keep him in office: he **loses the 1945 General Election**, then **returns as Prime Minister in 1951**.",
+          "cards": [
+            "h-churchill-1945"
+          ]
+        },
+        {
+          "when": "1965",
+          "text": "He remains an MP until the 1964 General Election and dies in **1965**, honoured with a **state funeral**.",
+          "cards": [
+            "h-churchill-death"
+          ]
+        },
+        {
+          "when": "2002",
+          "text": "In 2002 the public votes him the **greatest Briton of all time**.",
+          "cards": [
+            "h-churchill"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Churchill's father",
+          "A politician"
+        ],
+        [
+          "1900",
+          "Churchill becomes an MP"
+        ],
+        [
+          "1945",
+          "Churchill loses the election"
+        ],
+        [
+          "1951",
+          "Churchill PM again"
+        ],
+        [
+          "2002",
+          "Voted greatest Briton"
+        ]
+      ],
+      "order": [
+        "Becomes a Conservative MP",
+        "Becomes Prime Minister",
+        "Loses the General Election",
+        "Returns as Prime Minister",
+        "State funeral",
+        "Voted greatest Briton"
+      ],
+      "orderWhen": {
+        "Becomes a Conservative MP": "1900",
+        "Becomes Prime Minister": "1940",
+        "Loses the General Election": "1945",
+        "Returns as Prime Minister": "1951",
+        "State funeral": "1965",
+        "Voted greatest Briton": "2002"
+      }
+    },
+    {
+      "id": "twentieth-century-victory",
+      "title": "From Singapore to victory",
+      "story": [
+        {
+          "text": "Britain is fighting on many other fronts too. The Japanese defeat the British in **Singapore**, then occupy **Burma** and threaten **India**.",
+          "cards": [
+            "h-singapore"
+          ]
+        },
+        {
+          "when": "December 1941",
+          "text": "Japan bombs the US naval base at **Pearl Harbour**, and the **United States** enters the war.",
+          "cards": [
+            "h-pearl-harbor"
+          ]
+        },
+        {
+          "text": "Gaining the upper hand, allied forces land in **Normandy** on **6 June 1944**: **D-Day**. They push on through France and into Germany.",
+          "cards": [
+            "h-d-day",
+            "h-d-day-name"
+          ]
+        },
+        {
+          "when": "1945",
+          "text": "Germany is defeated in **May 1945**. The war against Japan ends in **August 1945**, after the US drops atom bombs on **Hiroshima and Nagasaki**.",
+          "cards": [
+            "h-ww2-end"
+          ]
+        },
+        {
+          "text": "The bomb came from the **Manhattan Project** in the United States. Scientists led by **Ernest Rutherford**, who were the first to **'split the atom'**, took part in it.",
+          "cards": [
+            "h-manhattan",
+            "h-rutherford"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Singapore",
+          "Japan defeats the British"
+        ],
+        [
+          "Pearl Harbour",
+          "USA enters the war"
+        ],
+        [
+          "D-Day",
+          "6 June 1944"
+        ],
+        [
+          "May 1945",
+          "Germany defeated"
+        ],
+        [
+          "Ernest Rutherford",
+          "Split the atom"
+        ]
+      ],
+      "order": [
+        "Japan bombs Pearl Harbour",
+        "D-Day landings in Normandy",
+        "Germany is defeated",
+        "The war against Japan ends"
+      ],
+      "orderWhen": {
+        "Japan bombs Pearl Harbour": "1941",
+        "D-Day landings in Normandy": "1944",
+        "Germany is defeated": "1945",
+        "The war against Japan ends": "1945"
+      }
+    },
+    {
+      "id": "twentieth-century-penicillin",
+      "title": "Fleming and penicillin",
+      "story": [
+        {
+          "when": "1928",
+          "text": "**Alexander Fleming**, a Scottish-born doctor, is researching **influenza (flu)** in **1928** when he discovers **penicillin**.",
+          "cards": [
+            "h-fleming",
+            "h-fleming-flu",
+            "h-penicillin"
+          ]
+        },
+        {
+          "text": "The scientists **Howard Florey** and **Ernst Chain** develop it into a **usable drug**, and by the 1940s it is mass-produced.",
+          "cards": [
+            "h-florey-chain"
+          ]
+        },
+        {
+          "when": "1945",
+          "text": "Fleming wins the **Nobel Prize in Medicine** in **1945**, the year the war ends. Penicillin is still used against bacterial infections.",
+          "cards": [
+            "h-fleming-nobel"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Fleming",
+          "Researching flu"
+        ],
+        [
+          "Florey and Chain",
+          "Made it a usable drug"
+        ],
+        [
+          "Rutherford",
+          "Split the atom"
+        ],
+        [
+          "1928",
+          "Penicillin discovered"
+        ],
+        [
+          "Fleming's Nobel Prize",
+          "1945"
+        ]
+      ],
+      "order": [
+        "Penicillin discovered",
+        "Hitler comes to power",
+        "Fleming wins the Nobel Prize"
+      ],
+      "orderWhen": {
+        "Penicillin discovered": "1928",
+        "Hitler comes to power": "1933",
+        "Fleming wins the Nobel Prize": "1945"
+      }
+    }
+  ]
+}

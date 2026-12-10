@@ -1,0 +1,619 @@
+{
+  "id": "religion-customs",
+  "title": "Religion and customs",
+  "lessons": [
+    {
+      "id": "religion-customs-christmas-new-year",
+      "title": "Christmas to New Year",
+      "story": [
+        {
+          "when": "24 December",
+          "text": "**Christmas Eve** is **24 December**. Many Christians go to church then, or on Christmas Day itself.",
+          "cards": [
+            "s-christmas-eve"
+          ]
+        },
+        {
+          "when": "25 December",
+          "text": "**Christmas Day**, **25 December**, marks the birth of Jesus Christ and is a public holiday. People usually stay at home for a special meal: often **roast turkey, Christmas pudding and mince pies**.",
+          "cards": [
+            "s-christmas",
+            "s-christmas-meal"
+          ]
+        },
+        {
+          "text": "Very young children believe that **Father Christmas**, also called **Santa Claus**, brings their presents in the night before Christmas Day.",
+          "cards": [
+            "s-father-christmas"
+          ]
+        },
+        {
+          "when": "26 December",
+          "text": "**Boxing Day**, **26 December**, the day after Christmas Day, is another public holiday.",
+          "cards": [
+            "s-boxing-day"
+          ]
+        },
+        {
+          "when": "31 December",
+          "text": "People celebrate the New Year on the night of 31 December. In Scotland that night is **Hogmanay** (**31 December**), and for some Scottish people it is **a bigger holiday than Christmas**.",
+          "cards": [
+            "s-hogmanay",
+            "s-hogmanay-date",
+            "s-hogmanay-bigger"
+          ]
+        },
+        {
+          "when": "1–2 January",
+          "text": "**New Year's Day**, **1 January**, is a public holiday. In Scotland **2 January** is a public holiday too.",
+          "cards": [
+            "s-new-year",
+            "s-scotland-2-jan"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "24 December",
+          "Christmas Eve"
+        ],
+        [
+          "25 December",
+          "Christmas Day"
+        ],
+        [
+          "26 December",
+          "Boxing Day"
+        ],
+        [
+          "31 December in Scotland",
+          "Hogmanay"
+        ],
+        [
+          "2 January",
+          "Extra holiday in Scotland"
+        ]
+      ]
+    },
+    {
+      "id": "religion-customs-lent-easter",
+      "title": "Lent to Easter",
+      "story": [
+        {
+          "text": "**Easter** falls in **March or April**. Before it come **the 40 days** of **Lent**, when Christians reflect and prepare. People used to fast; today many give something up, such as a favourite food.",
+          "cards": [
+            "s-easter-when",
+            "s-lent"
+          ]
+        },
+        {
+          "text": "The day before Lent is **Shrove Tuesday**, or **Pancake Day**. Pancakes were made **to use up eggs, fat and milk before the fast**.",
+          "cards": [
+            "s-shrove-tuesday",
+            "s-pancakes-why"
+          ]
+        },
+        {
+          "text": "Lent starts on **Ash Wednesday**. At church services Christians are marked with an ash cross on the forehead, a symbol of death and sorrow for sin.",
+          "cards": [
+            "s-ash-wednesday"
+          ]
+        },
+        {
+          "text": "**Good Friday** marks **the death of Jesus Christ**, and **Easter Sunday** his **rising from the dead**. **Good Friday and Easter Monday** are public holidays.",
+          "cards": [
+            "s-good-friday",
+            "s-easter-sunday",
+            "s-easter-holidays"
+          ]
+        },
+        {
+          "text": "Easter is celebrated by people who are not religious too. Chocolate **Easter eggs**, given as presents, are a symbol of **new life**.",
+          "cards": [
+            "s-easter-eggs"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Shrove Tuesday",
+          "Pancake Day"
+        ],
+        [
+          "Ash Wednesday",
+          "Lent begins"
+        ],
+        [
+          "Good Friday",
+          "Death of Jesus"
+        ],
+        [
+          "Easter Sunday",
+          "Rising from the dead"
+        ],
+        [
+          "Easter eggs",
+          "New life"
+        ]
+      ]
+    },
+    {
+      "id": "religion-customs-diwali-hannukah",
+      "title": "Diwali and Hannukah",
+      "story": [
+        {
+          "when": "October–November",
+          "text": "**Diwali** normally falls in **October or November** and lasts **five days**. **Hindus and Sikhs** celebrate it, and it is often called **the Festival of Lights**.",
+          "cards": [
+            "s-diwali-when",
+            "s-diwali-length",
+            "s-diwali-who",
+            "s-diwali-name"
+          ]
+        },
+        {
+          "text": "Its theme: **the victory of good over evil and the gaining of knowledge**. One famous Diwali celebration is held in **Leicester**.",
+          "cards": [
+            "s-diwali-meaning",
+            "s-leicester"
+          ]
+        },
+        {
+          "when": "November–December",
+          "text": "**Hannukah** comes in **November or December** and lasts **eight days**. It remembers **the Jews' struggle for religious freedom**.",
+          "cards": [
+            "s-hannukah-when",
+            "s-hannukah-length",
+            "s-hannukah-meaning"
+          ]
+        },
+        {
+          "text": "On each of the eight days a candle is lit on an eight-candle stand, the **menorah**, recalling the story of oil meant for one day that lasted eight.",
+          "cards": [
+            "s-menorah"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Diwali",
+          "Lasts five days"
+        ],
+        [
+          "Hannukah",
+          "Lasts eight days"
+        ],
+        [
+          "Menorah",
+          "Stand of eight candles"
+        ],
+        [
+          "Leicester",
+          "Famous for Diwali"
+        ]
+      ]
+    },
+    {
+      "id": "religion-customs-eid-vaisakhi",
+      "title": "Two Eids and Vaisakhi",
+      "story": [
+        {
+          "text": "In **Ramadan** Muslims fast for **a month** (not the 40 days of Lent). **Eid al-Fitr** celebrates **the end of Ramadan**: Muslims thank Allah for the strength to finish the fast and go to special services and meals. Its date moves each year.",
+          "cards": [
+            "s-ramadan",
+            "s-eid-fitr",
+            "s-eid-fitr-thanks"
+          ]
+        },
+        {
+          "text": "**Eid ul Adha** recalls how, at God's order, **the prophet Ibrahim was willing to sacrifice his son**, and reminds Muslims of **their own commitment to God**.",
+          "cards": [
+            "s-eid-adha",
+            "s-eid-adha-commitment"
+          ]
+        },
+        {
+          "text": "During **Eid ul Adha** many Muslims sacrifice an animal to eat; in Britain this must be done **in a slaughterhouse**.",
+          "cards": [
+            "s-eid-adha-sacrifice",
+            "s-eid-slaughterhouse"
+          ]
+        },
+        {
+          "when": "14 April",
+          "text": "**Vaisakhi**, also spelled Baisakhi, is a Sikh festival held on **14 April** every year with parades, dancing and singing. It marks **the founding of the Khalsa**, a Sikh community.",
+          "cards": [
+            "s-vaisakhi",
+            "s-vaisakhi-date"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Ramadan",
+          "A month of fasting"
+        ],
+        [
+          "Eid al-Fitr",
+          "End of Ramadan"
+        ],
+        [
+          "Eid ul Adha",
+          "Animal sacrifice"
+        ],
+        [
+          "Vaisakhi",
+          "Founding of the Khalsa"
+        ],
+        [
+          "Lent",
+          "40 days before Easter"
+        ]
+      ]
+    },
+    {
+      "id": "religion-customs-through-the-year",
+      "title": "Days through the year",
+      "story": [
+        {
+          "when": "14 February",
+          "text": "**Valentine's Day**, **14 February**: lovers exchange cards and gifts, and some people send an **anonymous card** to someone they **secretly admire**.",
+          "cards": [
+            "s-valentine",
+            "s-valentine-anonymous"
+          ]
+        },
+        {
+          "when": "3 weeks before Easter",
+          "text": "**Mothering Sunday**, or Mother's Day, is **the Sunday three weeks before Easter**, with cards or gifts from children to their mothers.",
+          "cards": [
+            "s-mothering-sunday"
+          ]
+        },
+        {
+          "when": "1 April",
+          "text": "**April Fool's Day**, **1 April**: people play jokes on each other, but only **until midday**. TV and newspapers often run April Fool stories.",
+          "cards": [
+            "s-april-fool",
+            "s-april-fool-noon"
+          ]
+        },
+        {
+          "when": "June",
+          "text": "**Father's Day** is **the third Sunday in June**, with cards or gifts for fathers.",
+          "cards": [
+            "s-fathers-day"
+          ]
+        },
+        {
+          "text": "Besides these come other **bank holidays**, public holidays with no religious significance, when **banks and many other businesses close**. Their dates: **early May**, **late May or early June**, and **August**.",
+          "cards": [
+            "s-bank-holiday",
+            "s-bank-holiday-when"
+          ]
+        },
+        {
+          "when": "July",
+          "text": "**Northern Ireland** adds one more each July: **the anniversary of the Battle of the Boyne**.",
+          "cards": [
+            "s-boyne-holiday"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "14 February",
+          "Valentine's Day"
+        ],
+        [
+          "Jokes until midday",
+          "April Fool's Day"
+        ],
+        [
+          "Third Sunday in June",
+          "Father's Day"
+        ],
+        [
+          "3 weeks before Easter",
+          "Mothering Sunday"
+        ],
+        [
+          "July holiday in NI",
+          "Battle of the Boyne"
+        ]
+      ]
+    },
+    {
+      "id": "religion-customs-autumn",
+      "title": "Halloween to Remembrance",
+      "story": [
+        {
+          "when": "31 October",
+          "text": "**Halloween**, **31 October**, is an ancient festival with roots in **a pagan festival marking the beginning of winter**.",
+          "cards": [
+            "s-halloween",
+            "s-halloween-roots"
+          ]
+        },
+        {
+          "text": "Young people often **dress up in frightening costumes** to play **'trick or treat'**, and many people **carve lanterns out of pumpkins** with a candle inside.",
+          "cards": [
+            "s-halloween-customs"
+          ]
+        },
+        {
+          "when": "5 November",
+          "text": "Five days later, on **5 November**, comes **Bonfire Night**, when people across Great Britain set off fireworks at home or at special displays.",
+          "cards": [
+            "s-bonfire"
+          ]
+        },
+        {
+          "when": "1605",
+          "text": "It goes back to **1605**: a group of Catholics, **Guy Fawkes** among them, plotted **to blow up the Protestant king in Parliament with a bomb**, and **failed**. James I had come to the throne two years earlier, in 1603.",
+          "cards": [
+            "s-guy-fawkes",
+            "s-gunpowder-1605",
+            "s-bonfire-origin"
+          ]
+        },
+        {
+          "when": "11 November",
+          "text": "On **11 November**, **Remembrance Day**, people remember **those who died fighting for the UK and its allies**. It began as a day for those killed in the First World War; that war ended on 11 November 1918.",
+          "cards": [
+            "s-remembrance",
+            "s-remembrance-what"
+          ]
+        },
+        {
+          "text": "People wear **poppies**, the red flower of the First World War battlefields. **A two-minute silence** is held at 11.00 am. On Remembrance Sunday, wreaths are placed at the Cenotaph in Whitehall, London.",
+          "cards": [
+            "s-poppies",
+            "s-silence"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "31 October",
+          "Halloween"
+        ],
+        [
+          "5 November",
+          "Bonfire Night"
+        ],
+        [
+          "11 November",
+          "Remembrance Day"
+        ]
+      ]
+    },
+    {
+      "id": "religion-customs-faiths",
+      "title": "Faiths in the census",
+      "story": [
+        {
+          "when": "2011",
+          "text": "The UK is historically a Christian country. In the **2011 Census of England and Wales** about **59%** described themselves as Christian.",
+          "cards": [
+            "s-christian-70"
+          ]
+        },
+        {
+          "when": "2011",
+          "text": "Far smaller shares were **Muslim (4.8%)**, **Hindu (1.5%)** and **Sikh (0.8%)**; **Jewish and Buddhist** were **less than 0.5% each**.",
+          "cards": [
+            "s-muslim-4",
+            "s-hindu-2",
+            "s-sikh-1",
+            "s-jewish-buddhist"
+          ]
+        },
+        {
+          "text": "About **25%** reported **no religion**. By law, everyone in the UK may **choose their religion, or choose not to practise one**.",
+          "cards": [
+            "s-no-religion",
+            "s-choose-religion"
+          ]
+        },
+        {
+          "text": "Buildings of other faiths stand all over the UK: **mosques**, **Hindu and Buddhist temples**, **synagogues**, and the Sikh place of worship, the **gurdwara**.",
+          "cards": [
+            "s-religious-buildings",
+            "s-gurdwara"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Christian (2011)",
+          "59%"
+        ],
+        [
+          "Muslim (2011)",
+          "4.8%"
+        ],
+        [
+          "Hindu (2011)",
+          "1.5%"
+        ],
+        [
+          "Sikh (2011)",
+          "0.8%"
+        ],
+        [
+          "No religion (2011)",
+          "25%"
+        ]
+      ]
+    },
+    {
+      "id": "religion-customs-church-of-england",
+      "title": "The Church of England",
+      "story": [
+        {
+          "text": "In England, Church and state have a constitutional link: the state's official Church is the **Church of England**, a Protestant Church that has existed since **the Reformation in the 1530s**.",
+          "cards": [
+            "s-coe-official",
+            "s-coe-since"
+          ]
+        },
+        {
+          "text": "In other countries it is called the **Anglican Church**; in Scotland and the United States, the **Episcopal Church**.",
+          "cards": [
+            "s-coe-names"
+          ]
+        },
+        {
+          "text": "Its head is **the monarch**. Its spiritual leader is **the Archbishop of Canterbury**.",
+          "cards": [
+            "s-coe-head",
+            "s-coe-spiritual"
+          ]
+        },
+        {
+          "text": "Choosing the Archbishop and other senior officials is formally the monarch's right, but in practice it usually falls to **the Prime Minister and a committee appointed by the Church**. In Parliament, several of its bishops sit in **the House of Lords**.",
+          "cards": [
+            "s-archbishop-choice",
+            "s-bishops-lords"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Head of the Church of England",
+          "The monarch"
+        ],
+        [
+          "The Church's spiritual leader",
+          "Archbishop of Canterbury"
+        ],
+        [
+          "Anglican Church, in Scotland",
+          "Episcopal Church"
+        ],
+        [
+          "House of Lords",
+          "Where several bishops sit"
+        ]
+      ]
+    },
+    {
+      "id": "religion-customs-other-churches",
+      "title": "Other Churches",
+      "story": [
+        {
+          "text": "Scotland's national Church is the **Church of Scotland**, a **Presbyterian** Church governed by **ministers and elders**.",
+          "cards": [
+            "s-cos-type",
+            "s-cos-governed"
+          ]
+        },
+        {
+          "text": "Its General Assembly is chaired by **the Moderator**, who serves just **one year** and often speaks for that Church. Not to be confused with the Archbishop of Canterbury.",
+          "cards": [
+            "s-moderator",
+            "s-moderator-term"
+          ]
+        },
+        {
+          "text": "**Wales and Northern Ireland** have **no established Church**.",
+          "cards": [
+            "s-no-established"
+          ]
+        },
+        {
+          "text": "Other Protestant groups include **Baptists, Methodists, Presbyterians and Quakers**. Of the other Christian denominations, the biggest is **Roman Catholic**.",
+          "cards": [
+            "s-roman-catholic",
+            "s-protestant-groups"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Church of Scotland",
+          "Presbyterian"
+        ],
+        [
+          "General Assembly",
+          "Chaired by the Moderator"
+        ],
+        [
+          "Moderator's term",
+          "One year"
+        ],
+        [
+          "Biggest non-Protestant Church",
+          "Roman Catholic"
+        ]
+      ]
+    },
+    {
+      "id": "religion-customs-patron-saints",
+      "title": "Patron saints and their days",
+      "story": [
+        {
+          "when": "1 March",
+          "text": "Each of the four nations has a patron saint with a special day. In date order, Wales comes first: **St David**, **1 March**.",
+          "cards": [
+            "s-st-david",
+            "s-st-david-day"
+          ]
+        },
+        {
+          "when": "17 March",
+          "text": "Later the same month, Northern Ireland: **St Patrick**, **17 March**.",
+          "cards": [
+            "s-st-patrick",
+            "s-st-patrick-day"
+          ]
+        },
+        {
+          "when": "23 April",
+          "text": "England: **St George**, **23 April**. Do not mix it up with Vaisakhi, on 14 April.",
+          "cards": [
+            "s-st-george",
+            "s-st-george-day"
+          ]
+        },
+        {
+          "when": "30 November",
+          "text": "Scotland: **St Andrew**, **30 November**, a month before Hogmanay.",
+          "cards": [
+            "s-st-andrew",
+            "s-st-andrew-day"
+          ]
+        },
+        {
+          "text": "Only **Scotland and Northern Ireland** have their saint's day as an official holiday (in Scotland not every business closes): the same pair that has its own banknotes. England and Wales still mark the days with parades and small festivals.",
+          "cards": [
+            "s-saints-holiday"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "1 March",
+          "St David"
+        ],
+        [
+          "17 March",
+          "St Patrick"
+        ],
+        [
+          "23 April",
+          "St George"
+        ],
+        [
+          "30 November",
+          "St Andrew"
+        ],
+        [
+          "Scotland and Northern Ireland",
+          "Saint's day is a holiday"
+        ]
+      ]
+    }
+  ]
+}

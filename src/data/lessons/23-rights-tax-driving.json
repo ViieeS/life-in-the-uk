@@ -1,0 +1,539 @@
+{
+  "id": "rights-tax-driving",
+  "title": "Rights, tax and driving",
+  "lessons": [
+    {
+      "id": "rights-tax-driving-rights",
+      "title": "Where rights come from",
+      "story": [
+        {
+          "text": "Britain's rights and freedoms grew over a long time. Their roots lie in three documents: **Magna Carta**, the **Habeas Corpus Act** and the **Bill of Rights of 1689**.",
+          "cards": [
+            "g-rights-roots"
+          ]
+        },
+        {
+          "text": "**British diplomats and lawyers** play an important part in drafting the European Convention on Human Rights. In **1950** the UK is one of the first countries to sign it.",
+          "cards": [
+            "g-echr-drafting",
+            "g-echr-sign"
+          ]
+        },
+        {
+          "text": "What the Convention protects: life; liberty and security; **a fair trial**; freedom of expression; and freedom of **thought, conscience and religion**.",
+          "cards": [
+            "g-echr-fair-trial",
+            "g-echr-freedom"
+          ]
+        },
+        {
+          "text": "What it forbids: **torture**, and **slavery and forced labour**. Note what is missing from the handbook's list: **a right to a job** is not on it.",
+          "cards": [
+            "g-echr-prohibition",
+            "g-echr-not"
+          ]
+        },
+        {
+          "when": "1998",
+          "text": "In **1998** the **Human Rights Act** writes the Convention **into UK law**. From now on the government, public bodies and the courts must follow its principles.",
+          "cards": [
+            "g-hra-date",
+            "g-hra-what"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "1950",
+          "UK signs the Convention"
+        ],
+        [
+          "Human Rights Act",
+          "1998"
+        ],
+        [
+          "Bill of Rights",
+          "1689"
+        ],
+        [
+          "Torture",
+          "Forbidden by the Convention"
+        ],
+        [
+          "Fair trial",
+          "Protected by the Convention"
+        ]
+      ],
+      "order": [
+        "Magna Carta",
+        "Habeas Corpus Act",
+        "Bill of Rights",
+        "UK signs the Convention",
+        "Human Rights Act"
+      ],
+      "orderWhen": {
+        "Magna Carta": "1215",
+        "Habeas Corpus Act": "1679",
+        "Bill of Rights": "1689",
+        "UK signs the Convention": "1950",
+        "Human Rights Act": "1998"
+      }
+    },
+    {
+      "id": "rights-tax-driving-equality",
+      "title": "Equal treatment",
+      "story": [
+        {
+          "text": "UK law protects people from unfair treatment, at work or anywhere else, because of age, disability, sex, race, religion or belief, sexuality, **marital status**, or **pregnancy and maternity**.",
+          "cards": [
+            "g-equal-grounds",
+            "g-equal-grounds2"
+          ]
+        },
+        {
+          "text": "Facing discrimination? The Citizens Advice can tell you more, and so can these bodies. **England and Wales**: the **Equality and Human Rights Commission**.",
+          "cards": [
+            "g-ehrc"
+          ]
+        },
+        {
+          "text": "**Scotland** has two: the **Equality and Human Rights Commission in Scotland** and the **Scottish Human Rights Commission**.",
+          "cards": [
+            "g-ehrc-scot"
+          ]
+        },
+        {
+          "text": "**Northern Ireland** has two as well: the **Equality Commission for Northern Ireland** and the **Northern Ireland Human Rights Commission**.",
+          "cards": [
+            "g-ehrc-ni"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "England and Wales",
+          "One help body"
+        ],
+        [
+          "Scotland and Northern Ireland",
+          "Two bodies each"
+        ],
+        [
+          "A ground the law protects",
+          "Marital status"
+        ],
+        [
+          "Human Rights Act",
+          "1998"
+        ]
+      ]
+    },
+    {
+      "id": "rights-tax-driving-violence",
+      "title": "Violence in the home",
+      "story": [
+        {
+          "text": "In the UK, violence in the home is a **serious crime**. A violent partner can be prosecuted, whether a man or a woman, and whether the couple are **married or living together**.",
+          "cards": [
+            "g-dv-crime"
+          ]
+        },
+        {
+          "text": "Being married changes nothing here: any man who forces a woman to have sex, **her husband included**, can be **charged with rape**.",
+          "cards": [
+            "g-marital-rape"
+          ]
+        },
+        {
+          "text": "Get help as early as you can. A **solicitor or the Citizens Advice** can explain the options open to you.",
+          "cards": [
+            "g-dv-advice"
+          ]
+        },
+        {
+          "text": "Some areas have safe places to stay, called **refuges or shelters**. The 24-hour National Domestic Violence Freephone Helpline, **0808 2000 247**, answers at any time, and **the police** can also help you find somewhere safe.",
+          "cards": [
+            "g-refuges",
+            "g-dv-helpline",
+            "g-dv-police-safe"
+          ]
+        },
+        {
+          "text": "**FGM** (female genital mutilation; other names are cutting and female circumcision) is **illegal** in the UK. It is a criminal offence to practise it or to **take a girl or woman abroad** for it.",
+          "cards": [
+            "g-fgm"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Freephone helpline",
+          "0808 2000 247"
+        ],
+        [
+          "Safe places to stay",
+          "Refuges or shelters"
+        ],
+        [
+          "Solicitor or Citizens Advice",
+          "Explain your options"
+        ],
+        [
+          "A husband who forces sex",
+          "Can be charged with rape"
+        ]
+      ]
+    },
+    {
+      "id": "rights-tax-driving-forced-marriage",
+      "title": "Forced marriage",
+      "story": [
+        {
+          "text": "A marriage needs the full, free **consent** of both people. An **arranged marriage**, where both agree, is acceptable; **forcing** someone to marry is a **criminal offence**.",
+          "cards": [
+            "g-arranged-forced"
+          ]
+        },
+        {
+          "when": "2008",
+          "text": "Under the **Forced Marriage (Civil Protection) Act 2007**, Forced Marriage Protection Orders arrive in **2008** for **England, Wales and Northern Ireland**.",
+          "cards": [
+            "g-fmpo-act",
+            "g-fmpo-date"
+          ]
+        },
+        {
+          "when": "November 2011",
+          "text": "**Scotland** brings in similar orders in **November 2011**.",
+          "cards": [
+            "g-fmpo-scotland"
+          ]
+        },
+        {
+          "text": "Each one is a **court order**: it shields a person from being forced into a marriage, or protects someone already in one. The **potential victim**, or **someone acting for them**, can apply.",
+          "cards": [
+            "g-fmpo-purpose",
+            "g-fmpo-who"
+          ]
+        },
+        {
+          "text": "For breaching an order, the jail term for **contempt of court** can be **up to two years**.",
+          "cards": [
+            "g-fmpo-breach"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Forced marriage Act",
+          "2007"
+        ],
+        [
+          "Orders for E, W and NI",
+          "2008"
+        ],
+        [
+          "Orders in Scotland",
+          "2011"
+        ],
+        [
+          "Breaching an order",
+          "Up to two years"
+        ],
+        [
+          "Arranged marriage",
+          "Both people agree"
+        ]
+      ],
+      "order": [
+        "Forced Marriage (Civil Protection) Act",
+        "Orders for England, Wales and NI",
+        "Similar orders in Scotland"
+      ],
+      "orderWhen": {
+        "Forced Marriage (Civil Protection) Act": "2007",
+        "Orders for England, Wales and NI": "2008",
+        "Similar orders in Scotland": "2011"
+      }
+    },
+    {
+      "id": "rights-tax-driving-income-tax",
+      "title": "Income tax",
+      "story": [
+        {
+          "text": "Income tax is due on wages, self-employment profits, taxable benefits, pensions, and **income from property, savings and dividends**. It funds government services: **roads, education, police and the armed forces**.",
+          "cards": [
+            "g-income-tax-on",
+            "g-income-tax-use"
+          ]
+        },
+        {
+          "text": "The department that collects taxes is **HM Revenue & Customs (HMRC)**. For most people it is automatic: the **employer** takes the tax from their pay and sends it to HMRC. This is **Pay As You Earn (PAYE)**.",
+          "cards": [
+            "g-hmrc",
+            "g-paye"
+          ]
+        },
+        {
+          "text": "The **self-employed** pay their own tax through **self-assessment**, which includes a tax return. Others may need one too: if HMRC sends you a return, complete it and send it back **as soon as you have all the information**.",
+          "cards": [
+            "g-self-assessment",
+            "g-tax-return"
+          ]
+        },
+        {
+          "text": "Questions about self-assessment go to the HMRC helpline: **0300 200 3310**.",
+          "cards": [
+            "g-hmrc-helpline"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "HMRC",
+          "Collects taxes"
+        ],
+        [
+          "PAYE",
+          "Employer deducts the tax"
+        ],
+        [
+          "Self-assessment",
+          "Includes a tax return"
+        ],
+        [
+          "HMRC self-assessment line",
+          "0300 200 3310"
+        ],
+        [
+          "Roads and the police",
+          "Funded by income tax"
+        ]
+      ]
+    },
+    {
+      "id": "rights-tax-driving-national-insurance",
+      "title": "National Insurance",
+      "story": [
+        {
+          "text": "Almost **everybody in paid work**, **self-employed** people included, must pay National Insurance Contributions.",
+          "cards": [
+            "g-ni-who"
+          ]
+        },
+        {
+          "text": "Just as with income tax under PAYE, **employees** have their contributions **deducted from their pay by their employer**. The self-employed pay their own.",
+          "cards": [
+            "g-ni-employees"
+          ]
+        },
+        {
+          "text": "Income tax funds roads, education, police and the armed forces. National Insurance funds **state benefits and services** such as the **state retirement pension** and the **NHS**.",
+          "cards": [
+            "g-ni-use"
+          ]
+        },
+        {
+          "text": "Pay too little and you may miss out on certain **contributory benefits**, such as **Jobseeker's Allowance** or a **full state pension**.",
+          "cards": [
+            "g-ni-shortfall"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "The NHS",
+          "Funded by NI"
+        ],
+        [
+          "Armed forces",
+          "Funded by income tax"
+        ],
+        [
+          "Employees' NI",
+          "Deducted by employer"
+        ],
+        [
+          "Full state pension",
+          "At risk if NI too low"
+        ]
+      ]
+    },
+    {
+      "id": "rights-tax-driving-ni-number",
+      "title": "Your NI number",
+      "story": [
+        {
+          "text": "A **National Insurance number** is your own **unique personal account number**. It keeps the contributions and tax you pay recorded against your name.",
+          "cards": [
+            "g-ni-number-def"
+          ]
+        },
+        {
+          "text": "Young people in the UK are sent one just before their **16th birthday**.",
+          "cards": [
+            "g-ni-number-age"
+          ]
+        },
+        {
+          "text": "A non-UK national looking for or starting work needs one, but **can start work without it**. If you have permission to work, phone the **Department for Work and Pensions (DWP)** to arrange one.",
+          "cards": [
+            "g-ni-start-work",
+            "g-ni-number-dwp"
+          ]
+        },
+        {
+          "text": "You may have an interview. The documents you bring usually have to prove **your identity** and **your permission to work** in the UK. The number on its own **does not prove** to an employer that you may work here.",
+          "cards": [
+            "g-ni-number-docs",
+            "g-ni-not-proof"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "16th birthday",
+          "NI number arrives just before"
+        ],
+        [
+          "DWP",
+          "Arranges NI numbers"
+        ],
+        [
+          "HMRC",
+          "Collects taxes"
+        ],
+        [
+          "Identity and right to work",
+          "What documents prove"
+        ]
+      ]
+    },
+    {
+      "id": "rights-tax-driving-learning-to-drive",
+      "title": "Getting a licence",
+      "story": [
+        {
+          "text": "Age comes first: at least **16** to ride a **moped**, at least **17** to drive a **car or motor cycle**. On public roads you need a licence.",
+          "cards": [
+            "g-moped-age",
+            "g-drive-age"
+          ]
+        },
+        {
+          "text": "Step one is a **provisional driving licence** and a driving instructor. Then you must pass two tests: a **theory test** and a **practical driving test**.",
+          "cards": [
+            "g-first-step",
+            "g-licence-steps"
+          ]
+        },
+        {
+          "text": "In Great Britain the car theory test has two parts: a **multiple-choice** test and a **hazard perception** test.",
+          "cards": [
+            "g-theory-parts"
+          ]
+        },
+        {
+          "text": "Passed in **Northern Ireland**? A newly qualified driver there displays an **'R' plate** (restricted driver) for **one year**.",
+          "cards": [
+            "g-r-plate"
+          ]
+        },
+        {
+          "text": "Bringing a licence with you? One from the **EU, Iceland, Liechtenstein or Norway** works **as long as it is valid**. From any other country, **up to 12 months** — after that you need a full UK licence.",
+          "cards": [
+            "g-eu-licence",
+            "g-other-licence"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Moped",
+          "16"
+        ],
+        [
+          "Car or motor cycle",
+          "17"
+        ],
+        [
+          "New driver in NI",
+          "'R' plate"
+        ],
+        [
+          "EU, Iceland, Liechtenstein, Norway",
+          "As long as it is valid"
+        ],
+        [
+          "Any other foreign licence",
+          "Up to 12 months"
+        ]
+      ],
+      "order": [
+        "Get a provisional licence",
+        "Pass the theory test",
+        "Pass the practical test"
+      ]
+    },
+    {
+      "id": "rights-tax-driving-vehicle",
+      "title": "Your licence and car",
+      "story": [
+        {
+          "text": "A driving licence lasts until you are **70**. After that it is valid for **three years** at a time.",
+          "cards": [
+            "g-licence-70",
+            "g-licence-renew"
+          ]
+        },
+        {
+          "text": "UK residents must register their car or motor cycle with the **Driver and Vehicle Licensing Agency (DVLA)**.",
+          "cards": [
+            "g-dvla"
+          ]
+        },
+        {
+          "text": "You pay vehicle tax on it, and when the vehicle changes hands that tax **cannot be transferred** to the new owner.",
+          "cards": [
+            "g-tax-disc"
+          ]
+        },
+        {
+          "text": "You also need valid motor insurance: driving without it is a **serious criminal offence**.",
+          "cards": [
+            "g-insurance"
+          ]
+        },
+        {
+          "text": "Once a vehicle is over **three** years old it needs an MOT (Ministry of Transport) test **every year**. Don't mix up the threes: three years old for the MOT, three-year licences after 70.",
+          "cards": [
+            "g-mot-age",
+            "g-mot-frequency"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Age 70",
+          "Licence valid until this age"
+        ],
+        [
+          "Three years",
+          "Licence term after 70"
+        ],
+        [
+          "Car over three years old",
+          "MOT every year"
+        ],
+        [
+          "DVLA",
+          "Registers vehicles"
+        ],
+        [
+          "Driving uninsured",
+          "Serious criminal offence"
+        ]
+      ]
+    }
+  ]
+}

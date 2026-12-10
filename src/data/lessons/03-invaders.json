@@ -1,0 +1,426 @@
+{
+  "id": "invaders",
+  "title": "Invaders: Stone Age to 1066",
+  "lessons": [
+    {
+      "id": "stone-age",
+      "title": "The Stone Age",
+      "story": [
+        {
+          "when": "Stone Age",
+          "text": "The first people are **hunter-gatherers**. For much of this time Britain is joined to the continent by a **land bridge**, and people come and go, following the herds they hunt.",
+          "cards": [
+            "h-hunter-gatherers",
+            "h-stone-age-bridge"
+          ]
+        },
+        {
+          "when": "~10,000 years ago",
+          "text": "The **Channel** cuts Britain off from the continent for good.",
+          "cards": [
+            "h-land-bridge"
+          ]
+        },
+        {
+          "when": "Stone Age",
+          "text": "The **first farmers** arrive; their ancestors probably came from **south-east Europe**. They build houses, tombs and monuments.",
+          "cards": [
+            "h-first-farmers",
+            "h-farmers-origin"
+          ]
+        },
+        {
+          "text": "Two Stone Age sites to know: **Stonehenge** in **Wiltshire**, probably a gathering place for seasonal ceremonies, and **Skara Brae** on **Orkney**, the best-preserved prehistoric village in northern Europe.",
+          "cards": [
+            "h-stonehenge",
+            "h-stonehenge-purpose",
+            "h-skara-brae",
+            "h-skara-brae-name"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Stonehenge",
+          "Wiltshire"
+        ],
+        [
+          "Skara Brae",
+          "Orkney"
+        ],
+        [
+          "~10,000 years ago",
+          "Channel cuts Britain off"
+        ],
+        [
+          "~6,000 years ago",
+          "First farmers arrive"
+        ]
+      ],
+      "order": [
+        "Hunter-gatherers cross the land bridge",
+        "The Channel cuts Britain off",
+        "The first farmers arrive"
+      ],
+      "orderWhen": {
+        "The Channel cuts Britain off": "10,000 years ago",
+        "The first farmers arrive": "6,000 years ago"
+      }
+    },
+    {
+      "id": "bronze-iron",
+      "title": "Bronze and Iron",
+      "story": [
+        {
+          "when": "Bronze Age",
+          "text": "People learn to make bronze: the **Bronze Age**. They live in **roundhouses**, bury their dead in tombs called **round barrows**, and are skilled **metalworkers** in bronze and gold.",
+          "cards": [
+            "h-bronze-age",
+            "h-bronze-age-life",
+            "h-round-barrows",
+            "h-bronze-metalworkers"
+          ]
+        },
+        {
+          "when": "Iron Age",
+          "text": "Tools and weapons are now made of iron. People still live in roundhouses, in bigger settlements, some of them defended: **hill forts**. An impressive one can still be seen at **Maiden Castle**, **Dorset**.",
+          "cards": [
+            "h-iron-age-hill-forts",
+            "h-maiden-castle"
+          ]
+        },
+        {
+          "text": "Most people are **farmers, craft workers or warriors**. Their language belongs to the **Celtic** family; related languages are still spoken in parts of Wales, Scotland and Ireland.",
+          "cards": [
+            "h-iron-age-occupations",
+            "h-iron-age-language"
+          ]
+        },
+        {
+          "text": "They mint Britain's **first coins**, and some carry the **names of Iron Age kings**. With them, British history begins.",
+          "cards": [
+            "h-iron-age-coins",
+            "h-iron-age-coin-kings"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Round barrows",
+          "Bronze Age tombs"
+        ],
+        [
+          "Iron Age language",
+          "Celtic family"
+        ],
+        [
+          "Maiden Castle",
+          "Dorset"
+        ],
+        [
+          "Stonehenge",
+          "Wiltshire"
+        ]
+      ],
+      "order": [
+        "Hunter-gatherers",
+        "First farmers",
+        "Bronze Age",
+        "Iron Age"
+      ],
+      "orderWhen": {
+        "First farmers": "6,000 years ago",
+        "Bronze Age": "4,000 years ago"
+      }
+    },
+    {
+      "id": "romans",
+      "title": "The Romans",
+      "story": [
+        {
+          "when": "55 BC",
+          "text": "**Julius Caesar** invades, and fails. For nearly 100 years Britain stays outside the Roman Empire.",
+          "cards": [
+            "h-caesar",
+            "h-caesar-gap"
+          ]
+        },
+        {
+          "when": "AD 43",
+          "text": "Emperor **Claudius** invades again. This time the Romans occupy almost all of Britain.",
+          "cards": [
+            "h-claudius"
+          ]
+        },
+        {
+          "text": "Some tribes resist. **Boudicca**, queen of the **Iceni** in eastern England, fights the Romans; her statue stands on **Westminster Bridge**, near Parliament.",
+          "cards": [
+            "h-boudicca",
+            "h-boudicca-statue"
+          ]
+        },
+        {
+          "text": "The north holds out: areas of what is now Scotland are never conquered. Emperor **Hadrian** builds a wall to keep out the **Picts**, ancestors of the Scottish people. Its forts **Housesteads** and **Vindolanda** can still be seen, and the wall is a **UNESCO World Heritage Site**.",
+          "cards": [
+            "h-hadrian-wall",
+            "h-romans-scotland",
+            "h-hadrian-forts",
+            "h-hadrian-unesco"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Julius Caesar",
+          "55 BC, failed"
+        ],
+        [
+          "Claudius",
+          "AD 43, succeeded"
+        ],
+        [
+          "Boudicca",
+          "Queen of the Iceni"
+        ],
+        [
+          "Hadrian",
+          "Wall against the Picts"
+        ]
+      ],
+      "order": [
+        "Caesar invades and fails",
+        "Claudius invades and wins",
+        "Boudicca fights the Romans",
+        "Hadrian builds his wall"
+      ],
+      "orderWhen": {
+        "Caesar invades and fails": "55 BC",
+        "Claudius invades and wins": "AD 43"
+      }
+    },
+    {
+      "id": "invaders-roman-britain",
+      "title": "Roman Britain",
+      "story": [
+        {
+          "text": "The Romans stay **about 400 years**. They bring **roads, public buildings, a structure of law, new plants and animals**. In the **3rd and 4th centuries AD** the first Christian communities appear.",
+          "cards": [
+            "h-romans-duration",
+            "h-romans-legacy",
+            "h-first-christians"
+          ]
+        },
+        {
+          "when": "AD 410",
+          "text": "The Roman army **leaves** to defend other parts of the empire, and never returns.",
+          "cards": [
+            "h-romans-leave"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "About 400 years",
+          "How long the Romans stay"
+        ],
+        [
+          "First Christians",
+          "3rd–4th c AD"
+        ],
+        [
+          "AD 410",
+          "Roman army leaves"
+        ]
+      ]
+    },
+    {
+      "id": "anglo-saxons",
+      "title": "The Anglo-Saxons",
+      "story": [
+        {
+          "when": "After AD 410",
+          "text": "Tribes from northern Europe invade: the **Jutes, Angles and Saxons**. Their languages are the basis of modern **English**.",
+          "cards": [
+            "h-anglo-saxons",
+            "h-english-basis"
+          ]
+        },
+        {
+          "when": "By about AD 600",
+          "text": "**Anglo-Saxon kingdoms** are established, mainly in what is now England.",
+          "cards": [
+            "h-anglo-saxon-kingdoms"
+          ]
+        },
+        {
+          "text": "One of their kings is buried with treasure and armour in a **ship** under a mound at **Sutton Hoo, Suffolk**.",
+          "cards": [
+            "h-sutton-hoo"
+          ]
+        },
+        {
+          "text": "The west and north hold out again: much of **Wales** and **Scotland** stay free of Anglo-Saxon rule.",
+          "cards": [
+            "h-anglo-saxon-free"
+          ]
+        },
+        {
+          "text": "The Anglo-Saxons are not Christians at first. Missionaries arrive from two sides. From **Ireland**, to the north: **St Patrick**, who becomes patron saint of Ireland, and **St Columba**, who founds a monastery on **Iona**. From **Rome**, to the south: **St Augustine**, the first **Archbishop of Canterbury**.",
+          "cards": [
+            "h-anglo-saxons-not-christian",
+            "h-st-patrick",
+            "h-st-columba",
+            "h-st-augustine"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "St Patrick",
+          "Patron saint of Ireland"
+        ],
+        [
+          "St Columba",
+          "Monastery on Iona"
+        ],
+        [
+          "St Augustine",
+          "First Archbishop of Canterbury"
+        ],
+        [
+          "Sutton Hoo",
+          "Ship burial, Suffolk"
+        ]
+      ],
+      "order": [
+        "Claudius invades",
+        "The Roman army leaves",
+        "Anglo-Saxon kingdoms established"
+      ],
+      "orderWhen": {
+        "Claudius invades": "AD 43",
+        "The Roman army leaves": "AD 410",
+        "Anglo-Saxon kingdoms established": "about AD 600"
+      }
+    },
+    {
+      "id": "vikings",
+      "title": "The Vikings",
+      "story": [
+        {
+          "text": "Vikings from **Denmark and Norway** first raid coastal towns for goods and slaves. Later they stay, and form communities in the east of England and in Scotland.",
+          "cards": [
+            "h-vikings-arrive",
+            "h-vikings-origin"
+          ]
+        },
+        {
+          "text": "Kingdoms unite in England and the north. In England the Anglo-Saxon kingdoms unite under **Alfred the Great**, who defeats the Vikings. In the north the threat of Viking attack encourages people to unite under one king, **Kenneth MacAlpin**, and the term **Scotland** comes into use.",
+          "cards": [
+            "h-alfred",
+            "h-kenneth-macalpin"
+          ]
+        },
+        {
+          "text": "Many Vikings stay, especially in the east and north of England: the **Danelaw**. Viking languages live on in place names there, such as **Grimsby** and **Scunthorpe**.",
+          "cards": [
+            "h-danelaw",
+            "h-danelaw-name",
+            "h-viking-place-names"
+          ]
+        },
+        {
+          "text": "Anglo-Saxon kings go on ruling England, except for a short period of Danish kings. The first of them is **Cnut**, also called Canute.",
+          "cards": [
+            "h-cnut"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Alfred the Great",
+          "Unites the English kingdoms"
+        ],
+        [
+          "Kenneth MacAlpin",
+          "Unites the north: Scotland"
+        ],
+        [
+          "Cnut",
+          "First of the Danish kings"
+        ],
+        [
+          "Danelaw",
+          "Viking east and north of England"
+        ]
+      ]
+    },
+    {
+      "id": "normans",
+      "title": "1066 and the Normans",
+      "story": [
+        {
+          "when": "1066",
+          "text": "**William, Duke of Normandy**, invades. At the **Battle of Hastings** he beats **Harold**, England's **Saxon king**, who is killed. William takes the crown as **William the Conqueror**.",
+          "cards": [
+            "h-1066",
+            "h-harold",
+            "h-william-conqueror"
+          ]
+        },
+        {
+          "text": "A great embroidery, the **Bayeux Tapestry**, shows the battle. You can still see it in **France**.",
+          "cards": [
+            "h-bayeux",
+            "h-bayeux-where"
+          ]
+        },
+        {
+          "text": "It is the **last successful foreign invasion** of England. William has every town and village listed: its people, who owns the land, even their animals. That record is the **Domesday Book**.",
+          "cards": [
+            "h-last-invasion",
+            "h-domesday",
+            "h-domesday-picture"
+          ]
+        },
+        {
+          "text": "The Normans conquer **Wales** at first, but the Welsh gradually win territory back. They fight the Scots on the border and take some land there, but **do not invade Scotland**.",
+          "cards": [
+            "h-normans-wales",
+            "h-normans-scotland"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Harold",
+          "Saxon king killed at Hastings"
+        ],
+        [
+          "William",
+          "Duke of Normandy"
+        ],
+        [
+          "Bayeux Tapestry",
+          "Still in France"
+        ],
+        [
+          "Domesday Book",
+          "William's lists of England"
+        ]
+      ],
+      "order": [
+        "Claudius invades",
+        "Anglo-Saxon kingdoms established",
+        "First Viking raids",
+        "Battle of Hastings"
+      ],
+      "orderWhen": {
+        "Claudius invades": "AD 43",
+        "Anglo-Saxon kingdoms established": "about AD 600",
+        "First Viking raids": "AD 789",
+        "Battle of Hastings": "1066"
+      }
+    }
+  ]
+}

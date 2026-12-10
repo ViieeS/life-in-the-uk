@@ -1,0 +1,304 @@
+{
+  "id": "community",
+  "title": "Your role in the community",
+  "lessons": [
+    {
+      "id": "community-values",
+      "title": "Good citizen, good neighbour",
+      "story": [
+        {
+          "text": "The shared values and responsibilities include obeying the law, respecting other people's rights, treating others fairly, helping others and **voting in local and national government elections**.",
+          "cards": [
+            "g-responsibilities"
+          ]
+        },
+        {
+          "text": "Another is to treat everyone equally, whatever their **sex, race, religion, age, disability, class or sexual orientation**.",
+          "cards": [
+            "g-responsibilities-equal"
+          ]
+        },
+        {
+          "text": "Be a good neighbour: introduce yourself, respect their privacy, limit your noise, keep the garden tidy, and put bins and refuse bags out **only when they are due to be collected**.",
+          "cards": [
+            "g-neighbour-intro",
+            "g-neighbour-bins"
+          ]
+        },
+        {
+          "text": "**Volunteering** is **working for good causes without payment**. Helping your community lets you meet people and helps you fulfil duties such as behaving responsibly and helping others.",
+          "cards": [
+            "g-volunteering-def"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Bins and refuse bags",
+          "Out only when due"
+        ],
+        [
+          "Volunteering",
+          "Unpaid work for good causes"
+        ],
+        [
+          "Good neighbour",
+          "Respects others' privacy"
+        ],
+        [
+          "Equal treatment",
+          "Whatever someone's class"
+        ]
+      ]
+    },
+    {
+      "id": "community-school",
+      "title": "Helping at school",
+      "story": [
+        {
+          "text": "Many schools raise money for extra equipment or out-of-school activities with events such as **book sales, toy sales or bringing food to sell**. Some are run by the **parent-teacher association (PTA)**.",
+          "cards": [
+            "g-school-fundraising",
+            "g-pta"
+          ]
+        },
+        {
+          "text": "**School governors** — in Scotland, **members of the school board** — are people from the local community. They must be at least **18** when elected or appointed, and there is no upper age limit.",
+          "cards": [
+            "g-governor-age",
+            "g-school-board"
+          ]
+        },
+        {
+          "text": "They play an important part in raising school standards and have three key roles: **setting the strategic direction**, **ensuring accountability**, and **monitoring and evaluating school performance**.",
+          "cards": [
+            "g-governor-roles"
+          ]
+        },
+        {
+          "text": "In **England**, parents and community groups may apply to set up a **free school** locally.",
+          "cards": [
+            "g-free-school"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "PTA",
+          "Parent-teacher association"
+        ],
+        [
+          "Minimum age for a governor",
+          "18"
+        ],
+        [
+          "Governors in Scotland",
+          "School board members"
+        ],
+        [
+          "Free school",
+          "Parents apply, in England"
+        ],
+        [
+          "School fund-raiser",
+          "Book or toy sale"
+        ]
+      ]
+    },
+    {
+      "id": "community-parties",
+      "title": "Parties and local services",
+      "story": [
+        {
+          "text": "Political parties welcome new members. At election time members **canvass**: they **hand out leaflets** and **knock on doors** asking for support.",
+          "cards": [
+            "g-canvassing"
+          ]
+        },
+        {
+          "text": "If a canvasser asks how you will vote, you **don't have to tell them**.",
+          "cards": [
+            "g-canvasser"
+          ]
+        },
+        {
+          "text": "Some go further and stand for office. To stand as an **MP**, the nationality requirement is met by **British, Irish and eligible Commonwealth citizens**.",
+          "cards": [
+            "g-stand-eu"
+          ]
+        },
+        {
+          "text": "Local services want volunteers too. With the police you can become a **special constable** or a **lay (non-police) representative**; you can also apply to be a magistrate.",
+          "cards": [
+            "g-special-constable"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Knocking on doors for votes",
+          "Canvassing"
+        ],
+        [
+          "Political parties",
+          "Welcome new members"
+        ],
+        [
+          "Special constable",
+          "Police volunteer role"
+        ],
+        [
+          "Nationality to stand as MP",
+          "UK, Irish, eligible Commonwealth"
+        ]
+      ]
+    },
+    {
+      "id": "community-donation",
+      "title": "Blood and organs",
+      "story": [
+        {
+          "text": "Hospitals use **donated blood** to help people with a **wide range of injuries and illnesses**. Giving blood takes **about an hour**.",
+          "cards": [
+            "g-blood-use",
+            "g-blood-time"
+          ]
+        },
+        {
+          "text": "You register to give blood through a website; for **North Wales** it is **www.welsh-blood.org.uk**.",
+          "cards": [
+            "g-blood-north-wales"
+          ]
+        },
+        {
+          "text": "Many people are waiting for **organ transplants**. Registering as an organ donor can make it easier for your family to decide when you die, and living people can donate **a kidney**.",
+          "cards": [
+            "g-organ-donation"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "About an hour",
+          "Time to give blood"
+        ],
+        [
+          "Blood donors in North Wales",
+          "welsh-blood.org.uk"
+        ],
+        [
+          "Kidney",
+          "Living people can donate one"
+        ],
+        [
+          "Injuries and illnesses",
+          "Treated with donated blood"
+        ]
+      ]
+    },
+    {
+      "id": "community-charities",
+      "title": "Charities",
+      "story": [
+        {
+          "text": "The UK has thousands of charities and voluntary organisations, from British branches of international organisations, like the **British Red Cross**, down to small local charities.",
+          "cards": [
+            "g-red-cross"
+          ]
+        },
+        {
+          "text": "Some work with people: **Age UK** with older people, the **NSPCC** (National Society for the Prevention of Cruelty to Children) with children, and **Crisis and Shelter** with the homeless.",
+          "cards": [
+            "g-age-uk",
+            "g-nspcc",
+            "g-shelter"
+          ]
+        },
+        {
+          "text": "Others are medical research charities, like **Cancer Research UK**, or environmental charities, like the **National Trust** and **Friends of the Earth**.",
+          "cards": [
+            "g-cancer-research",
+            "g-environment-charities"
+          ]
+        },
+        {
+          "text": "And some work with animals, like the **PDSA** (People's Dispensary for **Sick Animals**). Charities need volunteers to help with their activities and to raise money.",
+          "cards": [
+            "g-pdsa"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Age UK",
+          "Older people"
+        ],
+        [
+          "NSPCC",
+          "Children"
+        ],
+        [
+          "Crisis",
+          "The homeless"
+        ],
+        [
+          "PDSA",
+          "Sick animals"
+        ],
+        [
+          "Friends of the Earth",
+          "The environment"
+        ]
+      ]
+    },
+    {
+      "id": "community-young-green",
+      "title": "Youth and the environment",
+      "story": [
+        {
+          "text": "Young people can volunteer and gain accreditation. The **National Citizen Service** was for **16- and 17-year-olds**: outdoor activities, new skills and a community project.",
+          "cards": [
+            "g-ncs",
+            "g-ncs-what"
+          ]
+        },
+        {
+          "text": "Taking part was **voluntary**, not compulsory. The programme ended on 31 March 2025.",
+          "cards": [
+            "g-ncs-voluntary"
+          ]
+        },
+        {
+          "text": "Recycle as much as you can. Making new things from recycled materials **uses less energy**, needs **fewer raw materials** and means **less rubbish goes to landfill**.",
+          "cards": [
+            "g-recycling"
+          ]
+        },
+        {
+          "text": "**Shop locally** where you can: it helps **local businesses and farmers**, and it cuts your **carbon footprint** because the goods have not travelled as far. Walking and public transport pollute less than a car.",
+          "cards": [
+            "g-shop-local"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "National Citizen Service",
+          "16- and 17-year-olds"
+        ],
+        [
+          "Recycling",
+          "Less rubbish to landfill"
+        ],
+        [
+          "Shopping locally",
+          "Supports farmers, businesses"
+        ],
+        [
+          "Walking",
+          "Pollutes less than a car"
+        ]
+      ]
+    }
+  ]
+}

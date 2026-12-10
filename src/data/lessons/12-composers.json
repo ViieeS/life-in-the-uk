@@ -1,0 +1,172 @@
+{
+  "id": "composers",
+  "title": "Composers: three centuries",
+  "lessons": [
+    {
+      "id": "purcell-handel",
+      "title": "Purcell and Handel",
+      "story": [
+        {
+          "when": "1659–95",
+          "text": "**Henry Purcell**, organist at **Westminster Abbey**, writes church music and operas, and develops a **British style** distinct from the rest of Europe.",
+          "cards": [
+            "s-purcell",
+            "s-purcell-who"
+          ]
+        },
+        {
+          "when": "1727",
+          "text": "**George Frederick Handel**, born in Germany, spends many years in the UK and becomes a British citizen in **1727**.",
+          "cards": [
+            "s-handel-citizen"
+          ]
+        },
+        {
+          "text": "For **King George I** he writes the **Water Music**; for his son **George II**, **Music for the Royal Fireworks**. A link to history: George I was German too, chosen king in 1714 as Queen Anne's nearest Protestant relative.",
+          "cards": [
+            "s-handel-water",
+            "s-handel-fireworks"
+          ]
+        },
+        {
+          "text": "His oratorio **Messiah** is sung regularly by choirs, often at **Easter**.",
+          "cards": [
+            "s-messiah"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Purcell",
+          "Organist, Westminster Abbey"
+        ],
+        [
+          "Water Music",
+          "For George I"
+        ],
+        [
+          "Royal Fireworks",
+          "For George II"
+        ],
+        [
+          "Messiah",
+          "Sung at Easter"
+        ]
+      ]
+    },
+    {
+      "id": "elgar-holst",
+      "title": "Elgar, Vaughan Williams, Holst",
+      "story": [
+        {
+          "when": "1857–1934",
+          "text": "**Sir Edward Elgar**, born in **Worcester**. Probably his best-known work: the **Pomp and Circumstance Marches**. The first, **Land of Hope and Glory**, is usually heard at the **Last Night of the Proms**.",
+          "cards": [
+            "s-elgar-born",
+            "s-elgar-pomp",
+            "s-elgar-land"
+          ]
+        },
+        {
+          "when": "1872–1958",
+          "text": "**Ralph Vaughan Williams** writes for orchestras and choirs, strongly influenced by traditional **English folk music**.",
+          "cards": [
+            "s-vaughan-williams"
+          ]
+        },
+        {
+          "when": "1874–1934",
+          "text": "**Gustav Holst** writes **The Planets**. He adapts its **Jupiter** as the tune for the hymn **I vow to thee my country**.",
+          "cards": [
+            "s-holst-planets",
+            "s-holst-hymn"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Elgar",
+          "Born in Worcester"
+        ],
+        [
+          "Holst",
+          "The Planets"
+        ],
+        [
+          "Vaughan Williams",
+          "English folk music"
+        ],
+        [
+          "Land of Hope and Glory",
+          "Last Night of the Proms"
+        ]
+      ]
+    },
+    {
+      "id": "walton-britten",
+      "title": "Walton and Britten",
+      "story": [
+        {
+          "when": "1902–83",
+          "text": "**Sir William Walton** writes marches for the coronations of **George VI** and **Elizabeth II**. His best-known works: **Façade** and **Belshazzar’s Feast**.",
+          "cards": [
+            "s-walton-coronation",
+            "s-walton-works"
+          ]
+        },
+        {
+          "when": "1913–76",
+          "text": "**Benjamin Britten** is best known for his operas: among them **Peter Grimes** and **Billy Budd**.",
+          "cards": [
+            "s-britten-operas"
+          ]
+        },
+        {
+          "text": "Back to the start: his **Young Person's Guide to the Orchestra** is based on music by **Purcell**, the first composer of this unit, and introduces the sections of an orchestra.",
+          "cards": [
+            "s-britten-young"
+          ]
+        },
+        {
+          "text": "He founds the **Aldeburgh** festival in **Suffolk**, still a music event of international importance.",
+          "cards": [
+            "s-aldeburgh",
+            "s-aldeburgh-where"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Walton",
+          "Coronation marches"
+        ],
+        [
+          "Britten",
+          "Peter Grimes"
+        ],
+        [
+          "Aldeburgh",
+          "Suffolk"
+        ],
+        [
+          "Young Person's Guide",
+          "Based on Purcell"
+        ]
+      ],
+      "order": [
+        "Purcell",
+        "Handel",
+        "Elgar",
+        "Walton",
+        "Britten"
+      ],
+      "orderWhen": {
+        "Purcell": "1659–95",
+        "Handel": "1685–1759",
+        "Elgar": "1857–1934",
+        "Walton": "1902–83",
+        "Britten": "1913–76"
+      }
+    }
+  ]
+}

@@ -1,0 +1,934 @@
+{
+  "id": "since-1945",
+  "title": "Britain since 1945",
+  "lessons": [
+    {
+      "id": "since-1945-labour-wins",
+      "title": "Labour wins in 1945",
+      "story": [
+        {
+          "text": "Britain has won the war, but the country is **exhausted economically** and its people **want change**.",
+          "cards": [
+            "h-postwar-exhausted"
+          ]
+        },
+        {
+          "when": "1945",
+          "text": "In 1945 voters elect a **Labour** government. **Clement Attlee**, Churchill's **Deputy Prime Minister** in the wartime coalition, becomes Prime Minister and holds the post until 1951.",
+          "cards": [
+            "h-labour-1945",
+            "h-attlee",
+            "h-attlee-deputy"
+          ]
+        },
+        {
+          "text": "Attlee promises the welfare state set out in the Beveridge Report. His government **nationalises** the **railways**, the **coal mines**, and **gas, water and electricity** supplies.",
+          "cards": [
+            "h-nationalised"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Attlee in the war",
+          "Deputy Prime Minister"
+        ],
+        [
+          "Attlee from 1945",
+          "Prime Minister"
+        ],
+        [
+          "Party elected in 1945",
+          "Labour"
+        ],
+        [
+          "Railways and coal mines",
+          "Nationalised"
+        ]
+      ]
+    },
+    {
+      "id": "since-1945-welfare-state",
+      "title": "Beveridge, Butler, Bevan",
+      "story": [
+        {
+          "when": "1942",
+          "text": "**William Beveridge**'s **1942 report** urges the government to fight five **'Giant Evils'**: **Want, Disease, Ignorance, Squalor and Idleness**. It becomes the basis of the modern welfare state.",
+          "cards": [
+            "h-beveridge",
+            "h-giant-evils"
+          ]
+        },
+        {
+          "when": "1944",
+          "text": "Education is reformed during the war: the Conservative **R A Butler** oversees the **Education Act 1944**, the 'Butler Act', which brings **free secondary education** to **England and Wales**.",
+          "cards": [
+            "h-butler",
+            "h-education-act"
+          ]
+        },
+        {
+          "when": "1948",
+          "text": "**Aneurin (Nye) Bevan**, Minister for Health, leads the founding of the **NHS** in **1948**. It guarantees **a minimum standard of health care for all, free at the point of use**.",
+          "cards": [
+            "h-bevan",
+            "h-nhs",
+            "h-nhs-free"
+          ]
+        },
+        {
+          "text": "A national system of benefits, 'social security', is also set up to protect people **from the 'cradle to the grave'**.",
+          "cards": [
+            "h-cradle-grave"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Beveridge",
+          "Five Giant Evils"
+        ],
+        [
+          "Butler",
+          "Free secondary education"
+        ],
+        [
+          "Bevan",
+          "The NHS"
+        ],
+        [
+          "Social security",
+          "Cradle to the grave"
+        ]
+      ],
+      "order": [
+        "Beveridge Report",
+        "Education Act",
+        "NHS founded"
+      ],
+      "orderWhen": {
+        "Beveridge Report": "1942",
+        "Education Act": "1944",
+        "NHS founded": "1948"
+      }
+    },
+    {
+      "id": "since-1945-empire-nato",
+      "title": "Empire, NATO and the 1950s",
+      "story": [
+        {
+          "when": "1947",
+          "text": "Former colonies begin to govern themselves. The handbook counts **nine** countries granted independence in **1947**, among them **India** and **Pakistan**; **Ceylon** (now **Sri Lanka**) follows in **1948**. Colonies in Africa, the Caribbean and the Pacific become independent over the next 20 years.",
+          "cards": [
+            "h-india-independence",
+            "h-1947-nine",
+            "h-ceylon"
+          ]
+        },
+        {
+          "text": "The UK builds its own atomic bomb and joins **NATO**, an alliance formed against the perceived threat of **invasion by the Soviet Union** and its allies.",
+          "cards": [
+            "h-nato"
+          ]
+        },
+        {
+          "when": "1951–64",
+          "text": "The **Conservatives** govern from 1951 to 1964, with Churchill back as Prime Minister in 1951. The 1950s bring recovery and growing prosperity for working people.",
+          "cards": [
+            "h-conservatives-1951"
+          ]
+        },
+        {
+          "text": "Prime Minister **Harold Macmillan** is famous for his **'wind of change'** speech on decolonisation and independence for the countries of the Empire.",
+          "cards": [
+            "h-macmillan"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "India and Pakistan",
+          "Independent in 1947"
+        ],
+        [
+          "NATO",
+          "Alliance against Soviet threat"
+        ],
+        [
+          "Harold Macmillan",
+          "'Wind of change'"
+        ],
+        [
+          "Conservative government",
+          "1951–64"
+        ],
+        [
+          "Attlee's Labour government",
+          "1945–51"
+        ]
+      ],
+      "order": [
+        "Labour wins the election",
+        "India and Pakistan independent",
+        "NHS founded",
+        "Conservatives take over"
+      ],
+      "orderWhen": {
+        "Labour wins the election": "1945",
+        "India and Pakistan independent": "1947",
+        "NHS founded": "1948",
+        "Conservatives take over": "1951"
+      }
+    },
+    {
+      "id": "since-1945-migration",
+      "title": "Coming to work in Britain",
+      "story": [
+        {
+          "text": "Rebuilding after the war needs workers. With labour short, the government encourages people from **Ireland** and the rest of Europe to come and help.",
+          "cards": [
+            "h-postwar-labour"
+          ]
+        },
+        {
+          "when": "1948",
+          "text": "In **1948**, the year the NHS is founded, people from the **West Indies** are invited to come and work too.",
+          "cards": [
+            "h-west-indies-1948"
+          ]
+        },
+        {
+          "when": "1950s",
+          "text": "Labour is still short, so industries advertise overseas. Centres in the **West Indies** recruit **bus drivers**; textile and engineering firms in northern England and the Midlands send agents to **India and Pakistan**.",
+          "cards": [
+            "h-1950s-recruitment"
+          ]
+        },
+        {
+          "when": "Late 1960s",
+          "text": "New laws restrict immigration: migrants must now have **a strong connection to Britain through birth or ancestry**, and numbers from the West Indies, India, Pakistan and what is now Bangladesh fall.",
+          "cards": [
+            "h-immigration-restricted"
+          ]
+        },
+        {
+          "when": "Early 1970s",
+          "text": "Even so, Britain admits **28,000** people of **Indian origin** who were forced to leave **Uganda**.",
+          "cards": [
+            "h-uganda"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "1948",
+          "West Indians invited to work"
+        ],
+        [
+          "West Indies",
+          "Recruited bus drivers"
+        ],
+        [
+          "Textile firms' agents",
+          "India and Pakistan"
+        ],
+        [
+          "People forced out of Uganda",
+          "28,000"
+        ]
+      ],
+      "order": [
+        "West Indians invited to work",
+        "Immigration laws tightened",
+        "28,000 arrive from Uganda"
+      ],
+      "orderWhen": {
+        "West Indians invited to work": "1948",
+        "Immigration laws tightened": "late 1960s",
+        "28,000 arrive from Uganda": "early 1970s"
+      }
+    },
+    {
+      "id": "since-1945-sixties",
+      "title": "The Swinging Sixties",
+      "story": [
+        {
+          "when": "1960s",
+          "text": "The decade is known as **'the Swinging Sixties'**. British **fashion, cinema and popular music** grow, with groups such as **The Beatles** and **The Rolling Stones**, and many people can afford cars.",
+          "cards": [
+            "h-swinging-sixties",
+            "h-sixties-growth",
+            "h-sixties-bands"
+          ]
+        },
+        {
+          "when": "1960s",
+          "text": "Social laws are liberalised, for example on **divorce** and **abortion** in **England, Wales and Scotland**.",
+          "cards": [
+            "h-sixties-laws"
+          ]
+        },
+        {
+          "text": "Women's position at work improves as well. Employers often asked women to leave when they married; Parliament passes laws giving women **equal pay** and making **gender discrimination by employers illegal**.",
+          "cards": [
+            "h-sixties-women"
+          ]
+        },
+        {
+          "when": "1960s",
+          "text": "Technology moves on too: **Britain and France** develop **Concorde**, a **supersonic passenger aircraft**.",
+          "cards": [
+            "h-inv-concorde"
+          ]
+        },
+        {
+          "when": "1969–2003",
+          "text": "Concorde **first flies in 1969**, **carries passengers from 1976** and is **retired in 2003**.",
+          "cards": [
+            "h-concorde-first-flight",
+            "h-concorde-passengers",
+            "h-concorde-retired"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "1969",
+          "Concorde's first flight"
+        ],
+        [
+          "Concorde's first passengers",
+          "1976"
+        ],
+        [
+          "2003",
+          "Concorde retired"
+        ],
+        [
+          "The Beatles",
+          "Pop group"
+        ],
+        [
+          "Divorce and abortion laws",
+          "Liberalised"
+        ]
+      ],
+      "order": [
+        "Concorde's first flight",
+        "Concorde's first passengers",
+        "Concorde retired"
+      ],
+      "orderWhen": {
+        "Concorde's first flight": "1969",
+        "Concorde's first passengers": "1976",
+        "Concorde retired": "2003"
+      }
+    },
+    {
+      "id": "since-1945-inventors",
+      "title": "Television, radar, jets",
+      "story": [
+        {
+          "when": "1920s",
+          "text": "Scotsman **John Logie Baird** develops **television** in the 1920s.",
+          "cards": [
+            "h-inv-tv"
+          ]
+        },
+        {
+          "when": "1930s",
+          "text": "Mathematician **Alan Turing** invents the **Turing machine**, a theory that shapes computer science. **Sir Frank Whittle**, an RAF engineer, develops the **jet engine**.",
+          "cards": [
+            "h-inv-turing",
+            "h-inv-jet"
+          ]
+        },
+        {
+          "when": "1932",
+          "text": "In **1932** Baird makes the first television broadcast between **London and Glasgow**, four years before the BBC's regular TV service.",
+          "cards": [
+            "h-tv-broadcast"
+          ]
+        },
+        {
+          "text": "Another Scot, **Sir Robert Watson-Watt**, develops **radar**, proposing that radio waves could detect enemy aircraft.",
+          "cards": [
+            "h-inv-radar"
+          ]
+        },
+        {
+          "when": "1935",
+          "text": "The **first successful radar test** takes place in **1935**.",
+          "cards": [
+            "h-radar-test"
+          ]
+        },
+        {
+          "text": "Radar work leads **Sir Bernard Lovell** into astronomy. His radio telescope in **Cheshire**, at **Jodrell Bank**, was the world's biggest for many years.",
+          "cards": [
+            "h-lovell"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Television",
+          "John Logie Baird"
+        ],
+        [
+          "Radar",
+          "Robert Watson-Watt"
+        ],
+        [
+          "Jet engine",
+          "Frank Whittle"
+        ],
+        [
+          "First radar test",
+          "1935"
+        ],
+        [
+          "Jodrell Bank telescope",
+          "Bernard Lovell"
+        ]
+      ],
+      "order": [
+        "Baird's London–Glasgow broadcast",
+        "First successful radar test",
+        "BBC regular TV service begins"
+      ],
+      "orderWhen": {
+        "Baird's London–Glasgow broadcast": "1932",
+        "First successful radar test": "1935",
+        "BBC regular TV service begins": "1936"
+      }
+    },
+    {
+      "id": "since-1945-machines-web",
+      "title": "Hovercraft, cash and web",
+      "story": [
+        {
+          "when": "1950s",
+          "text": "**Sir Christopher Cockerell** invents the **hovercraft**.",
+          "cards": [
+            "h-inv-hovercraft"
+          ]
+        },
+        {
+          "text": "The **Harrier jump jet**, designed and developed in the UK, can **take off vertically**.",
+          "cards": [
+            "h-inv-harrier"
+          ]
+        },
+        {
+          "when": "1960s",
+          "text": "**James Goodfellow** invents the cash machine, the **ATM**, in the 1960s. **Barclays** puts the first one into use in **Enfield**, north London, in **1967**.",
+          "cards": [
+            "h-inv-atm",
+            "h-atm-first"
+          ]
+        },
+        {
+          "text": "The **World Wide Web** is invented by a Briton, **Sir Tim Berners-Lee**.",
+          "cards": [
+            "h-inv-www"
+          ]
+        },
+        {
+          "when": "25 December 1990",
+          "text": "Information first travels successfully over the web on **25 December 1990**.",
+          "cards": [
+            "h-www-first"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Hovercraft",
+          "Christopher Cockerell"
+        ],
+        [
+          "Cash machine (ATM) inventor",
+          "James Goodfellow"
+        ],
+        [
+          "World Wide Web",
+          "Tim Berners-Lee"
+        ],
+        [
+          "Harrier jump jet",
+          "Takes off vertically"
+        ],
+        [
+          "First ATM in use",
+          "Enfield, 1967"
+        ]
+      ],
+      "order": [
+        "Hovercraft invented",
+        "First ATM in use",
+        "First transfer via the web"
+      ],
+      "orderWhen": {
+        "Hovercraft invented": "1950s",
+        "First ATM in use": "1967",
+        "First transfer via the web": "1990"
+      }
+    },
+    {
+      "id": "since-1945-medicine",
+      "title": "From insulin to Dolly",
+      "story": [
+        {
+          "text": "Scottish physician **John MacLeod** co-discovers **insulin**, used to treat **diabetes**.",
+          "cards": [
+            "h-macleod"
+          ]
+        },
+        {
+          "when": "1953",
+          "text": "Work at universities in **London and Cambridge** uncovers the **structure of DNA** in 1953. **Francis Crick**, one of the Nobel Prize winners for it, is British.",
+          "cards": [
+            "h-inv-dna",
+            "h-dna-universities"
+          ]
+        },
+        {
+          "text": "**Sir Robert Edwards** and **Patrick Steptoe** pioneer **IVF** therapy for infertility in Britain.",
+          "cards": [
+            "h-ivf-pioneers"
+          ]
+        },
+        {
+          "when": "1978",
+          "text": "The world's first **'test-tube baby'** is born in **Oldham, Lancashire**, in **1978**.",
+          "cards": [
+            "h-inv-ivf",
+            "h-test-tube-oldham"
+          ]
+        },
+        {
+          "when": "1996",
+          "text": "Two British scientists, **Sir Ian Wilmut** and **Keith Campbell**, lead the team that clones **Dolly the sheep**.",
+          "cards": [
+            "h-inv-dolly",
+            "h-dolly-scientists"
+          ]
+        },
+        {
+          "text": "**Sir Peter Mansfield** co-invents the **MRI scanner**, which gives doctors exact, non-invasive images of internal organs.",
+          "cards": [
+            "h-inv-mri"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "IVF pioneers",
+          "Edwards and Steptoe"
+        ],
+        [
+          "Dolly the sheep",
+          "Wilmut and Campbell"
+        ],
+        [
+          "MRI scanner",
+          "Peter Mansfield"
+        ],
+        [
+          "Insulin",
+          "John MacLeod"
+        ],
+        [
+          "First test-tube baby",
+          "Born in Oldham, 1978"
+        ]
+      ],
+      "order": [
+        "Structure of DNA discovered",
+        "First test-tube baby born",
+        "Dolly the sheep cloned"
+      ],
+      "orderWhen": {
+        "Structure of DNA discovered": "1953",
+        "First test-tube baby born": "1978",
+        "Dolly the sheep cloned": "1996"
+      }
+    },
+    {
+      "id": "since-1945-seventies",
+      "title": "The 1970s and Europe",
+      "story": [
+        {
+          "when": "1957",
+          "text": "**West Germany, France, Belgium, Italy, Luxembourg and the Netherlands** form the **European Economic Community (EEC)** in **1957**, without the UK.",
+          "cards": [
+            "h-eec-founded",
+            "h-eec-six"
+          ]
+        },
+        {
+          "when": "1970s",
+          "text": "Strikes hit many industries and services, and people begin to argue that the **trade unions** are **too powerful** and are harming the UK.",
+          "cards": [
+            "h-unions-1970s"
+          ]
+        },
+        {
+          "when": "1972",
+          "text": "Northern Ireland sees serious unrest. In **1972** its **Parliament is suspended** and the **UK government rules it directly**.",
+          "cards": [
+            "h-ni-parliament-1972"
+          ]
+        },
+        {
+          "text": "In the decades after 1969, **some 3,000** people lose their lives in the violence in Northern Ireland, known as **'the Troubles'**.",
+          "cards": [
+            "h-troubles",
+            "h-troubles-name"
+          ]
+        },
+        {
+          "when": "1973",
+          "text": "At first the UK does not want to join the EEC, but it does so in **1973**.",
+          "cards": [
+            "h-eec"
+          ]
+        },
+        {
+          "text": "While in the European Union, the UK is **a full member** but **does not use the euro**.",
+          "cards": [
+            "h-eu-no-euro"
+          ]
+        },
+        {
+          "when": "Late 1970s",
+          "text": "The **post-war boom ends in the late 1970s**. Prices rise sharply and the pound is unstable, causing **'balance of payments'** problems: **imports** are worth more than **exports**.",
+          "cards": [
+            "h-boom-end",
+            "h-balance-payments"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "1957",
+          "EEC founded"
+        ],
+        [
+          "1973",
+          "UK joins the EEC"
+        ],
+        [
+          "1972",
+          "NI Parliament suspended"
+        ],
+        [
+          "Deaths in the Troubles",
+          "About 3,000"
+        ],
+        [
+          "Balance of payments problem",
+          "Imports worth more than exports"
+        ]
+      ],
+      "order": [
+        "EEC founded",
+        "NI Parliament suspended",
+        "UK joins the EEC"
+      ],
+      "orderWhen": {
+        "EEC founded": "1957",
+        "NI Parliament suspended": "1972",
+        "UK joins the EEC": "1973"
+      }
+    },
+    {
+      "id": "since-1945-thatcher",
+      "title": "Margaret Thatcher",
+      "story": [
+        {
+          "text": "**Margaret Thatcher**, a grocer's daughter from **Grantham, Lincolnshire**, trains as a chemist and lawyer. She becomes a **Conservative** MP in 1959 and the party's leader in 1975.",
+          "cards": [
+            "h-thatcher-grantham",
+            "h-thatcher-party"
+          ]
+        },
+        {
+          "when": "1979",
+          "text": "After the Conservatives win in **1979** she becomes the UK's **first woman Prime Minister**. Staying until 1990, she is the **longest-serving Prime Minister of the 20th century**.",
+          "cards": [
+            "h-thatcher-date",
+            "h-thatcher",
+            "h-thatcher-longest"
+          ]
+        },
+        {
+          "text": "Attlee's government nationalised; hers **privatises nationalised industries** and puts **legal controls on trade union powers**.",
+          "cards": [
+            "h-thatcher-reforms"
+          ]
+        },
+        {
+          "text": "Deregulation makes the **City of London** a much bigger international centre for finance, while traditional industries such as **shipbuilding** and **coal mining** decline.",
+          "cards": [
+            "h-thatcher-decline"
+          ]
+        },
+        {
+          "text": "She works closely with US President **Ronald Reagan** and is one of the first Western leaders to welcome the changes in Soviet leadership that eventually end the Cold War.",
+          "cards": [
+            "h-thatcher-reagan"
+          ]
+        },
+        {
+          "when": "1982",
+          "text": "In **1982** **Argentina** invades the **Falkland Islands** in the South Atlantic, a British overseas territory. A naval taskforce sent from the UK recovers them.",
+          "cards": [
+            "h-falklands",
+            "h-falklands-invader"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Thatcher's home town",
+          "Grantham, Lincolnshire"
+        ],
+        [
+          "1979",
+          "Thatcher becomes PM"
+        ],
+        [
+          "1982",
+          "Argentina invades Falklands"
+        ],
+        [
+          "Attlee's government",
+          "Nationalisation"
+        ],
+        [
+          "Thatcher's government",
+          "Privatisation"
+        ]
+      ],
+      "order": [
+        "Thatcher elected a Conservative MP",
+        "Thatcher becomes party leader",
+        "Thatcher becomes Prime Minister",
+        "Argentina invades the Falklands"
+      ],
+      "orderWhen": {
+        "Thatcher elected a Conservative MP": "1959",
+        "Thatcher becomes party leader": "1975",
+        "Thatcher becomes Prime Minister": "1979",
+        "Argentina invades the Falklands": "1982"
+      }
+    },
+    {
+      "id": "since-1945-portraits",
+      "title": "Three famous lives",
+      "story": [
+        {
+          "text": "**Dylan Thomas**, a **Welsh poet** born in Swansea, writes **Under Milk Wood**, a radio play, and, for his dying father, **Do Not Go Gentle into That Good Night**.",
+          "cards": [
+            "h-dylan-thomas"
+          ]
+        },
+        {
+          "when": "1972",
+          "text": "**Mary Peters**, born in Manchester and raised in Northern Ireland, wins an **Olympic gold medal** in the **pentathlon** in **1972**. In **2000** she is made a **Dame** for her work promoting sport and tourism in Northern Ireland.",
+          "cards": [
+            "h-mary-peters",
+            "h-mary-peters-medal",
+            "h-mary-peters-dame"
+          ]
+        },
+        {
+          "text": "**Roald Dahl** is also born in Wales, but to **Norwegian parents**. He serves in the RAF during the war and becomes best known for children's books such as **Charlie and the Chocolate Factory**.",
+          "cards": [
+            "h-roald-dahl"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Dylan Thomas",
+          "Under Milk Wood"
+        ],
+        [
+          "Roald Dahl",
+          "Charlie and the Chocolate Factory"
+        ],
+        [
+          "Mary Peters",
+          "Pentathlon gold"
+        ]
+      ]
+    },
+    {
+      "id": "since-1945-major-blair",
+      "title": "Major, Blair and Brown",
+      "story": [
+        {
+          "text": "**John Major**, Prime Minister after Thatcher, helps establish the **Northern Ireland peace process**.",
+          "cards": [
+            "h-major"
+          ]
+        },
+        {
+          "when": "1990s",
+          "text": "Abroad, Britain takes a leading role in coalition forces that free **Kuwait** after Iraq invades it in 1990, and in the conflict in the former **Yugoslavia**.",
+          "cards": [
+            "h-kuwait-yugoslavia"
+          ]
+        },
+        {
+          "when": "1997–1999",
+          "text": "In 1997 **Labour** under **Tony Blair** is elected. His government introduces devolution: a **Scottish Parliament** and a **Welsh Assembly**.",
+          "cards": [
+            "h-blair"
+          ]
+        },
+        {
+          "when": "1998",
+          "text": "Building on the peace process, Blair's government reaches the **Good Friday Agreement**, signed in **1998**.",
+          "cards": [
+            "h-good-friday"
+          ]
+        },
+        {
+          "when": "1999–2007",
+          "text": "The **Northern Ireland Assembly** begins work in 1999, is **suspended in 2002** and **not reinstated until 2007**.",
+          "cards": [
+            "h-ni-assembly"
+          ]
+        },
+        {
+          "when": "2007",
+          "text": "**Gordon Brown** takes over from Blair as Prime Minister in **2007**.",
+          "cards": [
+            "h-brown"
+          ]
+        },
+        {
+          "when": "2009",
+          "text": "Since 2000 British forces have fought in Afghanistan and Iraq. **British combat troops leave Iraq in 2009**.",
+          "cards": [
+            "h-iraq-2009"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Good Friday Agreement",
+          "1998"
+        ],
+        [
+          "2002",
+          "NI Assembly suspended"
+        ],
+        [
+          "2007",
+          "Brown takes over from Blair"
+        ],
+        [
+          "2009",
+          "Combat troops leave Iraq"
+        ]
+      ],
+      "order": [
+        "Labour wins under Tony Blair",
+        "Good Friday Agreement",
+        "Northern Ireland Assembly begins work",
+        "Gordon Brown becomes Prime Minister",
+        "Combat troops leave Iraq"
+      ],
+      "orderWhen": {
+        "Labour wins under Tony Blair": "1997",
+        "Good Friday Agreement": "1998",
+        "Northern Ireland Assembly begins work": "1999",
+        "Gordon Brown becomes Prime Minister": "2007",
+        "Combat troops leave Iraq": "2009"
+      }
+    },
+    {
+      "id": "since-1945-coalition",
+      "title": "From coalition to 2024",
+      "story": [
+        {
+          "when": "May 2010",
+          "text": "In May 2010, for the first time since **February 1974**, **no party wins an overall majority** in a UK general election.",
+          "cards": [
+            "h-hung-1974"
+          ]
+        },
+        {
+          "when": "2010",
+          "text": "The **Conservatives** and **Liberal Democrats** form a **coalition**, and the Conservative leader, **David Cameron**, becomes Prime Minister.",
+          "cards": [
+            "h-coalition",
+            "h-cameron",
+            "h-cameron-party"
+          ]
+        },
+        {
+          "when": "2015–2024",
+          "text": "A **Conservative** government follows from 2015 to 2024, with several Prime Ministers: **David Cameron, Theresa May, Boris Johnson, Liz Truss and Rishi Sunak**.",
+          "cards": [
+            "h-pms-2015-2024"
+          ]
+        },
+        {
+          "when": "2016",
+          "text": "Under that **Conservative** government the **EU membership referendum** (Brexit) is held in **2016**. The UK had joined the EEC in 1973.",
+          "cards": [
+            "h-eu-referendum",
+            "h-eu-referendum-party"
+          ]
+        },
+        {
+          "when": "2024",
+          "text": "**Labour**, led by **Keir Starmer**, wins a majority in the **2024** general election and forms the government.",
+          "cards": [
+            "h-starmer"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Conservative government",
+          "2015–2024"
+        ],
+        [
+          "Cameron's coalition partner",
+          "Liberal Democrats"
+        ],
+        [
+          "EU membership referendum",
+          "2016"
+        ],
+        [
+          "Keir Starmer",
+          "Wins the 2024 election"
+        ],
+        [
+          "PM of the 2010 coalition",
+          "David Cameron"
+        ]
+      ],
+      "order": [
+        "UK joins the EEC",
+        "Coalition government formed",
+        "EU membership referendum",
+        "Labour wins under Keir Starmer"
+      ],
+      "orderWhen": {
+        "UK joins the EEC": "1973",
+        "Coalition government formed": "2010",
+        "EU membership referendum": "2016",
+        "Labour wins under Keir Starmer": "2024"
+      }
+    }
+  ]
+}

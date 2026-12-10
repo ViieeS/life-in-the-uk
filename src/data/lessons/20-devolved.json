@@ -1,0 +1,355 @@
+{
+  "id": "devolved",
+  "title": "Devolved governments",
+  "lessons": [
+    {
+      "id": "devolved-begins",
+      "title": "Devolution begins",
+      "story": [
+        {
+          "when": "1997",
+          "text": "From **1997** the central government hands some powers to Wales, Scotland and Northern Ireland, so people there have more say over matters that affect them directly.",
+          "cards": [
+            "g-devolution-1997"
+          ]
+        },
+        {
+          "text": "Two years later, in **1999**, a Welsh Assembly and a Scottish Parliament start work. Northern Ireland has an Assembly too, though it has been suspended more than once.",
+          "cards": [
+            "g-devolved-1999"
+          ]
+        },
+        {
+          "text": "So there are **3** devolved administrations: the Welsh Assembly (now called the Senedd), the Scottish Parliament and the Northern Ireland Assembly. An **Irish Parliament** is not one of them.",
+          "cards": [
+            "g-devolved-count",
+            "g-not-devolved"
+          ]
+        },
+        {
+          "text": "Some matters stay with the UK: **defence, foreign affairs and immigration** are reserved. Many public services, **education** for one, are run by the devolved administrations, and each of them has **its own civil service**.",
+          "cards": [
+            "g-reserved",
+            "g-devolved-example",
+            "g-devolved-civil-service"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "1997",
+          "Powers devolved"
+        ],
+        [
+          "1999",
+          "Welsh, Scottish bodies begin"
+        ],
+        [
+          "Defence and immigration",
+          "Reserved to the UK"
+        ],
+        [
+          "Education",
+          "Run by the devolved bodies"
+        ]
+      ]
+    },
+    {
+      "id": "devolved-senedd",
+      "title": "Wales: the Senedd",
+      "story": [
+        {
+          "text": "The Welsh government and the Senedd are based in **Cardiff**, the capital of Wales. Members meet in a building also called **the Senedd**, in **Cardiff Bay**.",
+          "cards": [
+            "g-wales-cardiff",
+            "g-senedd"
+          ]
+        },
+        {
+          "text": "Until the 2026 election the Senedd has **60** members; from that election it has 96. The handbook's updated label for them is **SMs**, Senedd members.",
+          "cards": [
+            "g-wales-60",
+            "g-am-name"
+          ]
+        },
+        {
+          "text": "In the handbook, Senedd elections come **every four years** and use **a form of proportional representation**.",
+          "cards": [
+            "g-wales-elections",
+            "g-wales-pr"
+          ]
+        },
+        {
+          "text": "Members may speak **Welsh or English**, and everything the Senedd publishes appears in **both languages**.",
+          "cards": [
+            "g-wales-language"
+          ]
+        },
+        {
+          "text": "The Senedd is an open building: guided tours and public gallery seats are booked through the **Assembly Booking Service**.",
+          "cards": [
+            "g-senedd-visit"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "The Senedd building",
+          "Cardiff Bay"
+        ],
+        [
+          "60",
+          "Member count before 2026"
+        ],
+        [
+          "SMs",
+          "Title of Senedd members"
+        ],
+        [
+          "Welsh or English",
+          "Languages members may use"
+        ],
+        [
+          "Senedd elections",
+          "Every four years"
+        ]
+      ]
+    },
+    {
+      "id": "devolved-holyrood",
+      "title": "Scotland: Holyrood",
+      "story": [
+        {
+          "text": "The Scottish Parliament is formed in **1999**, the same year as the Welsh Assembly. It sits in **Edinburgh**, the capital of Scotland, in the **Holyrood** building.",
+          "cards": [
+            "g-scot-edinburgh",
+            "g-holyrood"
+          ]
+        },
+        {
+          "text": "It has **129** members, called **MSPs**. Like the Welsh members, they are elected by **a form of proportional representation**.",
+          "cards": [
+            "g-msp-129",
+            "g-msp-name",
+            "g-msp-pr"
+          ]
+        },
+        {
+          "text": "Want to see it? Scotland's Parliament has **visitor services**: they give information, book tickets and arrange tours. Contrast Wales, where you go through the Assembly Booking Service.",
+          "cards": [
+            "g-holyrood-visit"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Holyrood",
+          "Edinburgh"
+        ],
+        [
+          "The Senedd building",
+          "Cardiff Bay"
+        ],
+        [
+          "Scottish Parliament members",
+          "129"
+        ],
+        [
+          "Senedd members before 2026",
+          "60"
+        ],
+        [
+          "Visitor services",
+          "Arrange Holyrood tours"
+        ]
+      ]
+    },
+    {
+      "id": "devolved-ni-road",
+      "title": "Northern Ireland's road",
+      "story": [
+        {
+          "when": "1922",
+          "text": "When Ireland is divided in **1922**, a **Northern Ireland Parliament** is set up.",
+          "cards": [
+            "g-ni-parl-1922"
+          ]
+        },
+        {
+          "when": "1969–1972",
+          "text": "**The Troubles** break out in **1969**. Shortly afterwards, in **1972**, the Northern Ireland Parliament is abolished.",
+          "cards": [
+            "g-troubles-1969",
+            "g-ni-parl-1972"
+          ]
+        },
+        {
+          "text": "In **1998** comes the **Belfast Agreement**, also known as the **Good Friday Agreement**. Soon after it, the Northern Ireland Assembly is set up.",
+          "cards": [
+            "g-good-friday-name"
+          ]
+        },
+        {
+          "text": "In the Assembly, ministerial offices are shared out among the main parties under a **power-sharing** agreement.",
+          "cards": [
+            "g-power-sharing"
+          ]
+        },
+        {
+          "text": "**The UK government** can suspend all the devolved assemblies. It has done so **several times in Northern Ireland**, when local political leaders struggled to work together.",
+          "cards": [
+            "g-suspend",
+            "g-suspend-where"
+          ]
+        },
+        {
+          "when": "2007",
+          "text": "Suspended in 2002, the Assembly is reinstated in **2007**.",
+          "cards": [
+            "g-ni-2007"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "1922",
+          "NI Parliament set up"
+        ],
+        [
+          "1969",
+          "The Troubles break out"
+        ],
+        [
+          "1972",
+          "NI Parliament abolished"
+        ],
+        [
+          "Good Friday Agreement",
+          "1998"
+        ],
+        [
+          "UK government",
+          "Can suspend the assemblies"
+        ]
+      ],
+      "order": [
+        "Northern Ireland Parliament set up",
+        "The Troubles break out",
+        "Northern Ireland Parliament abolished",
+        "Belfast (Good Friday) Agreement",
+        "Assembly reinstated after suspension"
+      ],
+      "orderWhen": {
+        "Northern Ireland Parliament set up": "1922",
+        "The Troubles break out": "1969",
+        "Northern Ireland Parliament abolished": "1972",
+        "Belfast (Good Friday) Agreement": "1998",
+        "Assembly reinstated after suspension": "2007"
+      }
+    },
+    {
+      "id": "devolved-stormont",
+      "title": "Stormont and its MLAs",
+      "story": [
+        {
+          "text": "The Northern Ireland Assembly meets at **Stormont**, in **Belfast**. Three bodies, three buildings: the Senedd in Cardiff Bay, Holyrood in Edinburgh, Stormont in Belfast.",
+          "cards": [
+            "g-stormont"
+          ]
+        },
+        {
+          "text": "It has **90** elected members, called **MLAs**: members of the Legislative Assembly. They too are elected by **a form of proportional representation**.",
+          "cards": [
+            "g-mla-90",
+            "g-mla-name",
+            "g-ni-pr"
+          ]
+        },
+        {
+          "text": "To arrange a visit to Stormont there are two routes: contact the **Education Service**, or contact **an MLA**.",
+          "cards": [
+            "g-stormont-visit"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Stormont",
+          "Belfast"
+        ],
+        [
+          "90",
+          "Number of MLAs"
+        ],
+        [
+          "Proportional representation",
+          "How MLAs are elected"
+        ],
+        [
+          "Education Service",
+          "Contact it to visit"
+        ]
+      ]
+    },
+    {
+      "id": "devolved-powers",
+      "title": "What each one decides",
+      "story": [
+        {
+          "text": "The Welsh Assembly can make laws for Wales in **21** areas (the 2019 handbook's number). Examples: **education and training, health and social services, economic development, housing**.",
+          "cards": [
+            "g-wales-20",
+            "g-wales-areas",
+            "g-wales-list"
+          ]
+        },
+        {
+          "when": "2011",
+          "text": "Since **2011** it can make its own laws on these topics, with no need for the UK Parliament's agreement.",
+          "cards": [
+            "g-wales-2011"
+          ]
+        },
+        {
+          "text": "The Scottish Parliament can pass laws on **all matters not specifically reserved** to the UK Parliament. Examples: **civil and criminal law, health, education, planning, additional tax-raising powers**.",
+          "cards": [
+            "g-scot-powers",
+            "g-scot-can",
+            "g-scot-list"
+          ]
+        },
+        {
+          "text": "Reserved matters such as **immigration** are outside the Scottish Parliament's law-making.",
+          "cards": [
+            "g-scot-cannot"
+          ]
+        },
+        {
+          "text": "The Northern Ireland Assembly decides on issues such as **education, agriculture, the environment, health and social services**.",
+          "cards": [
+            "g-ni-powers",
+            "g-ni-list"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "21",
+          "Welsh law-making areas (2019)"
+        ],
+        [
+          "2011",
+          "Wales makes own laws"
+        ],
+        [
+          "Civil and criminal law",
+          "Scottish Parliament area"
+        ],
+        [
+          "Immigration",
+          "Reserved to the UK Parliament"
+        ]
+      ]
+    }
+  ]
+}

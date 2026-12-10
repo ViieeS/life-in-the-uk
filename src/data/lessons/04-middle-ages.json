@@ -1,0 +1,486 @@
+{
+  "id": "middle-ages",
+  "title": "The Middle Ages",
+  "lessons": [
+    {
+      "id": "middle-ages-wales-scotland",
+      "title": "Wales falls, Scotland holds",
+      "story": [
+        {
+          "when": "to about 1485",
+          "text": "The handbook calls the period after the Norman Conquest, up to about **1485**, the **Middle Ages** — **a time of almost constant war**. English kings fight Welsh, Scottish and Irish noblemen for their lands.",
+          "cards": [
+            "h-middle-ages-end",
+            "h-middle-ages-name",
+            "h-middle-ages-war"
+          ]
+        },
+        {
+          "text": "In Wales the English win. **Edward I**'s **Statute of Rhuddlan** (**1284**) annexes Wales to the English Crown, and huge castles such as **Conwy and Caernarvon** are built to hold that power.",
+          "cards": [
+            "h-wales-conquered",
+            "h-rhuddlan",
+            "h-welsh-castles"
+          ]
+        },
+        {
+          "text": "By the middle of the 15th century **the last Welsh rebellions have been defeated**. English laws and the English language are brought in.",
+          "cards": [
+            "h-welsh-rebellions"
+          ]
+        },
+        {
+          "when": "1314",
+          "text": "Scotland goes the other way: at **Bannockburn** in **1314** the Scots, led by **Robert the Bruce**, defeat the English, and Scotland stays unconquered by them.",
+          "cards": [
+            "h-bannockburn",
+            "h-robert-bruce"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Statute of Rhuddlan",
+          "1284"
+        ],
+        [
+          "Battle of Bannockburn",
+          "1314"
+        ],
+        [
+          "Conwy and Caernarvon",
+          "Castles in Wales"
+        ],
+        [
+          "Robert the Bruce",
+          "Led the Scots"
+        ],
+        [
+          "End of the Middle Ages",
+          "About 1485"
+        ]
+      ],
+      "order": [
+        "Statute of Rhuddlan annexes Wales",
+        "Battle of Bannockburn",
+        "Last Welsh rebellions defeated"
+      ],
+      "orderWhen": {
+        "Statute of Rhuddlan annexes Wales": "1284",
+        "Battle of Bannockburn": "1314",
+        "Last Welsh rebellions defeated": "mid-15th c."
+      }
+    },
+    {
+      "id": "middle-ages-ireland-abroad",
+      "title": "Ireland and wars abroad",
+      "story": [
+        {
+          "text": "At the start of the Middle Ages **Ireland is an independent country**. The English first come as troops to help the Irish king, then stay and build settlements.",
+          "cards": [
+            "h-ireland-independent"
+          ]
+        },
+        {
+          "when": "1200",
+          "text": "By **1200** the English rule **the Pale**, the area **around Dublin**.",
+          "cards": [
+            "h-the-pale"
+          ]
+        },
+        {
+          "text": "Abroad, many knights join the **Crusades**: European Christians fighting for control of **the Holy Land**.",
+          "cards": [
+            "h-crusades"
+          ]
+        },
+        {
+          "text": "Against France the English kings fight the **Hundred Years War** — which in fact lasts **116 years**.",
+          "cards": [
+            "h-hundred-years-war"
+          ]
+        },
+        {
+          "when": "1415",
+          "text": "One of its most famous battles is **Agincourt**, **1415**: **Henry V**'s vastly outnumbered English army defeats the French.",
+          "cards": [
+            "h-agincourt",
+            "h-agincourt-enemy",
+            "h-henry-v"
+          ]
+        },
+        {
+          "when": "1450s",
+          "text": "In the **1450s** the English **leave France**.",
+          "cards": [
+            "h-english-leave-france"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "The Pale",
+          "Area around Dublin"
+        ],
+        [
+          "Crusades",
+          "Fight for the Holy Land"
+        ],
+        [
+          "Hundred Years War",
+          "Lasted 116 years"
+        ],
+        [
+          "Agincourt",
+          "Henry V, 1415"
+        ],
+        [
+          "Bannockburn",
+          "Robert the Bruce, 1314"
+        ]
+      ],
+      "order": [
+        "The English rule the Pale",
+        "Battle of Bannockburn",
+        "Battle of Agincourt",
+        "The English leave France"
+      ],
+      "orderWhen": {
+        "The English rule the Pale": "by 1200",
+        "Battle of Bannockburn": "1314",
+        "Battle of Agincourt": "1415",
+        "The English leave France": "1450s"
+      }
+    },
+    {
+      "id": "middle-ages-land-plague",
+      "title": "Land and the Black Death",
+      "story": [
+        {
+          "text": "The Normans use a system of land ownership called **feudalism**: the king gives land to his lords, and in return they help him in war by **sending men to serve in the army**.",
+          "cards": [
+            "h-feudalism",
+            "h-feudal-deal"
+          ]
+        },
+        {
+          "text": "Some peasants have their own land, but most are **serfs**: they grow food on a small patch of their lord's land, must work for him and **cannot move away**.",
+          "cards": [
+            "h-serfs"
+          ]
+        },
+        {
+          "text": "Southern Scotland develops the same system. In the north of Scotland and in Ireland, land belongs to members of **the clans** — prominent families.",
+          "cards": [
+            "h-clans-land"
+          ]
+        },
+        {
+          "text": "In **1348** the **Black Death**, a disease that was probably a form of plague, reaches Britain. **About one third** of England's people die, and a similar share in Scotland and Wales.",
+          "cards": [
+            "h-black-death",
+            "h-black-death-name",
+            "h-black-death-toll"
+          ]
+        },
+        {
+          "text": "Afterwards there are **labour shortages** and peasants demand **higher wages**. New classes appear: people owning large areas of land — **the gentry**, as they are later called — and in the towns growing wealth builds **a strong middle class**.",
+          "cards": [
+            "h-black-death-effect",
+            "h-gentry",
+            "h-middle-class"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Serfs",
+          "Worked their lord's land"
+        ],
+        [
+          "North of Scotland, Ireland",
+          "Land owned by clans"
+        ],
+        [
+          "Black Death",
+          "1348"
+        ],
+        [
+          "New large landowners",
+          "The gentry"
+        ],
+        [
+          "Wealth in the towns",
+          "A strong middle class"
+        ]
+      ]
+    },
+    {
+      "id": "middle-ages-law",
+      "title": "Magna Carta and Parliament",
+      "story": [
+        {
+          "when": "1215",
+          "text": "Until **1215** the king's power has few formal limits. Then his noblemen force **King John** to agree to the **Magna Carta** — **the Great Charter**.",
+          "cards": [
+            "h-magna-carta",
+            "h-king-john",
+            "h-magna-carta-name"
+          ]
+        },
+        {
+          "text": "It sets the idea that **even the king is subject to the law**; from now on he must **consult his noblemen** in decisions.",
+          "cards": [
+            "h-magna-carta-meaning"
+          ]
+        },
+        {
+          "text": "Parliament grows from the king's council of advisers. In England it comes to have two Houses: **the nobility, great landowners and bishops** sit in the Lords; **knights and wealthy people from towns and cities** are elected to the Commons. In the Middle Ages Parliament begins to develop into the institution it is today.",
+          "cards": [
+            "h-medieval-parliament",
+            "h-medieval-commons",
+            "h-parliament-origins"
+          ]
+        },
+        {
+          "text": "Scotland's similar Parliament has three Houses, the Estates: **the lords, the commons and the clergy**.",
+          "cards": [
+            "h-three-estates"
+          ]
+        },
+        {
+          "text": "The legal system changes too. **Judges** begin to be **independent of the government**. In England they build **common law** from **precedent** and tradition; in Scotland laws are **codified** — written down.",
+          "cards": [
+            "h-judges-independent",
+            "h-common-law",
+            "h-scots-law-codified"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Magna Carta",
+          "1215"
+        ],
+        [
+          "House of Lords",
+          "Nobles, landowners, bishops"
+        ],
+        [
+          "House of Commons",
+          "Knights and wealthy townsfolk"
+        ],
+        [
+          "Scotland's Three Estates",
+          "Lords, commons, clergy"
+        ],
+        [
+          "Scottish laws",
+          "Codified"
+        ]
+      ]
+    },
+    {
+      "id": "middle-ages-english",
+      "title": "English and its first books",
+      "story": [
+        {
+          "text": "After the Conquest the king and his noblemen speak **Norman French**, while the peasants keep speaking **Anglo-Saxon**. Slowly the two combine into one English language.",
+          "cards": [
+            "h-english-language"
+          ]
+        },
+        {
+          "text": "Both are still heard: '**park**' and '**beauty**' are based on Norman French words, '**apple**', '**cow**' and '**summer**' on Anglo-Saxon ones. Near-twins survive too: 'demand' (French), 'ask' (Anglo-Saxon).",
+          "cards": [
+            "h-french-words",
+            "h-anglo-saxon-words"
+          ]
+        },
+        {
+          "when": "before 1400",
+          "text": "In the years before 1400 **Geoffrey Chaucer** writes **The Canterbury Tales**, **a series of poems in English**: **pilgrims on the way to Canterbury** tell each other stories.",
+          "cards": [
+            "h-chaucer",
+            "h-canterbury-tales",
+            "h-canterbury-poems",
+            "h-chaucer-date"
+          ]
+        },
+        {
+          "when": "1400",
+          "text": "By **1400** official documents in England are written in English, now the preferred language of the royal court and Parliament.",
+          "cards": [
+            "h-english-1400"
+          ]
+        },
+        {
+          "text": "The Canterbury Tales is one of the first books that **William Caxton** prints; he is the first person in England to print books with a printing press.",
+          "cards": [
+            "h-caxton"
+          ]
+        },
+        {
+          "text": "In Scotland many people keep speaking Gaelic and the Scots language develops. The poet **John Barbour** writes **The Bruce**, about Bannockburn.",
+          "cards": [
+            "h-john-barbour"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "'Park', 'beauty'",
+          "Norman French"
+        ],
+        [
+          "'Apple', 'cow', 'summer'",
+          "Anglo-Saxon"
+        ],
+        [
+          "The Canterbury Tales",
+          "Geoffrey Chaucer"
+        ],
+        [
+          "The Bruce",
+          "John Barbour"
+        ],
+        [
+          "William Caxton",
+          "First printer in England"
+        ]
+      ]
+    },
+    {
+      "id": "middle-ages-buildings-trade",
+      "title": "Castles, glass and wool",
+      "story": [
+        {
+          "text": "Castles are built in many places across Britain and Ireland, partly for defence. Many are ruins today, but **Windsor and Edinburgh** are still in use.",
+          "cards": [
+            "h-castles-in-use"
+          ]
+        },
+        {
+          "text": "Great cathedrals rise too — **Lincoln Cathedral** is one — and many are still used for worship. Stained-glass windows tell stories of **the Bible and Christian saints**. A famous example is the glass in **York Minster**.",
+          "cards": [
+            "h-cathedrals",
+            "h-stained-glass-stories",
+            "h-york-minster-glass"
+          ]
+        },
+        {
+          "text": "England is an important trading nation, and English **wool** becomes a very important export.",
+          "cards": [
+            "h-medieval-wool"
+          ]
+        },
+        {
+          "text": "People arrive from abroad to trade and to work, many with special skills: weavers from **France**, glass manufacturers from **Italy**, engineers from **Germany** and canal builders from **Holland**.",
+          "cards": [
+            "h-medieval-weavers",
+            "h-medieval-engineers",
+            "h-medieval-glass",
+            "h-medieval-canals"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Weavers",
+          "France"
+        ],
+        [
+          "Engineers",
+          "Germany"
+        ],
+        [
+          "Glass manufacturers",
+          "Italy"
+        ],
+        [
+          "Canal builders",
+          "Holland"
+        ],
+        [
+          "Very important export",
+          "English wool"
+        ]
+      ]
+    },
+    {
+      "id": "middle-ages-roses",
+      "title": "The Wars of the Roses",
+      "story": [
+        {
+          "when": "1455",
+          "text": "In **1455** a civil war begins over who should be king of England: the **Wars of the Roses**. Supporters of two families fight — **Lancaster**, whose symbol is a **red rose**, and **York**, with a **white rose**.",
+          "cards": [
+            "h-wars-of-roses",
+            "h-roses-houses"
+          ]
+        },
+        {
+          "when": "1485",
+          "text": "The war ends at **Bosworth Field** in **1485**. **Richard III**, of the House of York, is killed there, and Henry Tudor, leader of Lancaster, becomes **King Henry VII**, the first Tudor king.",
+          "cards": [
+            "h-bosworth",
+            "h-richard-iii",
+            "h-henry-tudor-house",
+            "h-henry-vii"
+          ]
+        },
+        {
+          "text": "Henry marries King Richard's niece, **Elizabeth of York**, and so unites the two families.",
+          "cards": [
+            "h-elizabeth-of-york"
+          ]
+        },
+        {
+          "text": "The Tudor symbol shows it: **a red rose with a white rose inside it**, a sign that **York and Lancaster are now allies**.",
+          "cards": [
+            "h-tudor-rose-design",
+            "h-tudor-rose"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "House of Lancaster",
+          "Red rose"
+        ],
+        [
+          "House of York",
+          "White rose"
+        ],
+        [
+          "Richard III",
+          "Killed at Bosworth"
+        ],
+        [
+          "Henry VII",
+          "Married Elizabeth of York"
+        ],
+        [
+          "1455",
+          "Wars of the Roses begin"
+        ]
+      ],
+      "order": [
+        "Magna Carta",
+        "Statute of Rhuddlan",
+        "The Black Death",
+        "Battle of Agincourt",
+        "Wars of the Roses begin",
+        "Battle of Bosworth Field"
+      ],
+      "orderWhen": {
+        "Magna Carta": "1215",
+        "Statute of Rhuddlan": "1284",
+        "The Black Death": "1348",
+        "Battle of Agincourt": "1415",
+        "Wars of the Roses begin": "1455",
+        "Battle of Bosworth Field": "1485"
+      }
+    }
+  ]
+}

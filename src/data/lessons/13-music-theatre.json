@@ -1,0 +1,269 @@
+{
+  "id": "music-theatre",
+  "title": "Music and theatre",
+  "lessons": [
+    {
+      "id": "music-theatre-proms",
+      "title": "The Proms",
+      "story": [
+        {
+          "text": "Every summer, **the Proms** fill **eight weeks** with orchestral classical music, played in several venues.",
+          "cards": [
+            "s-proms",
+            "s-proms-weeks"
+          ]
+        },
+        {
+          "when": "1927",
+          "text": "The **BBC** has organised the Proms since **1927**.",
+          "cards": [
+            "s-proms-bbc",
+            "s-proms-1927"
+          ]
+        },
+        {
+          "text": "The best-known concert is the **Last Night of the Proms**, televised from London's **Royal Albert Hall**. A link to the composers: Elgar's Land of Hope and Glory is usually played there.",
+          "cards": [
+            "s-proms-venue"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "The BBC",
+          "Organiser since 1927"
+        ],
+        [
+          "Royal Albert Hall",
+          "Hosts the Last Night"
+        ],
+        [
+          "Eight weeks",
+          "Length of the Proms season"
+        ],
+        [
+          "Orchestral classical music",
+          "What the Proms offer"
+        ]
+      ]
+    },
+    {
+      "id": "music-theatre-pop",
+      "title": "Pop and big venues",
+      "story": [
+        {
+          "when": "1960s",
+          "text": "**The Beatles** and **The Rolling Stones**, bands of the 1960s, still shape music in the UK and abroad.",
+          "cards": [
+            "s-pop-60s"
+          ]
+        },
+        {
+          "when": "late 1970s",
+          "text": "British pop keeps innovating. In the **late 1970s** comes the **Punk** movement…",
+          "cards": [
+            "s-punk"
+          ]
+        },
+        {
+          "when": "1990s",
+          "text": "…and in the **1990s**, the trend towards **boy and girl bands**.",
+          "cards": [
+            "s-boy-bands"
+          ]
+        },
+        {
+          "text": "Large venues host music all year round: Wembley Stadium; in south-east London, **The O2** at **Greenwich**; and in **Glasgow**, the **Scottish Exhibition and Conference Centre (SECC)**.",
+          "cards": [
+            "s-o2",
+            "s-secc",
+            "s-o2-greenwich",
+            "s-secc-glasgow"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "The O2",
+          "Greenwich"
+        ],
+        [
+          "SECC",
+          "Glasgow"
+        ],
+        [
+          "Punk",
+          "Late 1970s"
+        ],
+        [
+          "Boy and girl bands",
+          "1990s"
+        ]
+      ],
+      "order": [
+        "The Beatles and The Rolling Stones",
+        "The Punk movement",
+        "Boy and girl bands"
+      ],
+      "orderWhen": {
+        "The Beatles and The Rolling Stones": "1960s",
+        "The Punk movement": "late 1970s",
+        "Boy and girl bands": "1990s"
+      }
+    },
+    {
+      "id": "music-theatre-festivals",
+      "title": "Festivals and prizes",
+      "story": [
+        {
+          "text": "Every summer brings **festival season**: **Glastonbury**, the **Isle of Wight Festival** and the **V Festival**, where famous and up-and-coming bands and solo artists play.",
+          "cards": [
+            "s-music-festivals"
+          ]
+        },
+        {
+          "text": "Wales has the **National Eisteddfod**, a yearly cultural festival of music, dance, art and original performances, mostly in **Welsh**. Its competitions for **Welsh poetry** are important.",
+          "cards": [
+            "s-eisteddfod"
+          ]
+        },
+        {
+          "text": "Two music prizes. The **Brit Awards** is a yearly event with many categories, such as **best British group**. The **Mercury Music Prize**, every **September**, goes to the **best album** from the UK and Ireland.",
+          "cards": [
+            "s-mercury",
+            "s-mercury-when",
+            "s-brits"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Mercury Music Prize",
+          "Best album"
+        ],
+        [
+          "Brit Awards",
+          "Many award categories"
+        ],
+        [
+          "National Eisteddfod",
+          "Welsh poetry"
+        ],
+        [
+          "Glastonbury",
+          "Summer music festival"
+        ]
+      ]
+    },
+    {
+      "id": "music-theatre-west-end",
+      "title": "West End and musicals",
+      "story": [
+        {
+          "text": "Most towns and cities have theatres, but London's **West End** is well known: people call it **'Theatreland'**.",
+          "cards": [
+            "s-theatreland"
+          ]
+        },
+        {
+          "when": "19th century",
+          "text": "Musical theatre has a strong tradition too. In the 19th century **Gilbert and Sullivan** write comic operas that poke fun at popular culture and politics: **HMS Pinafore**, **The Pirates of Penzance**, **The Mikado**.",
+          "cards": [
+            "s-gilbert-sullivan",
+            "s-mikado"
+          ]
+        },
+        {
+          "when": "1952",
+          "text": "**The Mousetrap**, a murder mystery by **Dame Agatha Christie**, has played there since **1952**: the **longest initial run** of any show in history.",
+          "cards": [
+            "s-mousetrap-author",
+            "s-mousetrap-1952",
+            "s-mousetrap-record"
+          ]
+        },
+        {
+          "text": "More recently, **Baron (Andrew) Lloyd-Webber** writes the music for **Cats** and **The Phantom of the Opera**, and, with **Sir Tim Rice**, **Jesus Christ Superstar** and **Evita**.",
+          "cards": [
+            "s-lloyd-webber",
+            "s-lloyd-webber-rice"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Theatreland",
+          "The West End"
+        ],
+        [
+          "The Mousetrap",
+          "Agatha Christie"
+        ],
+        [
+          "The Mikado",
+          "Gilbert and Sullivan"
+        ],
+        [
+          "Evita",
+          "Lloyd-Webber and Rice"
+        ]
+      ]
+    },
+    {
+      "id": "music-theatre-panto-fringe",
+      "title": "Panto, Fringe, Oliviers",
+      "story": [
+        {
+          "text": "A British tradition: the **pantomime**, which many theatres put on at **Christmas**. It is a light-hearted play with music and comedy, built on **fairy stories**, for family audiences.",
+          "cards": [
+            "s-pantomime",
+            "s-pantomime-when"
+          ]
+        },
+        {
+          "text": "One traditional character is **the Dame**, a **woman played by a man**. Often there is also a pantomime horse or cow: two actors in one costume.",
+          "cards": [
+            "s-dame"
+          ]
+        },
+        {
+          "text": "Each **summer** Edinburgh hosts the **Edinburgh Festival**, a series of arts and cultural festivals. The biggest is **the Fringe**: mostly **theatre and comedy**, often **experimental**.",
+          "cards": [
+            "s-fringe",
+            "s-edinburgh-festival-when"
+          ]
+        },
+        {
+          "text": "The **Laurence Olivier Awards** for **theatre** are held each year at **different venues in London**, with categories such as best director, best actor and best actress. They bear the name of **Sir Laurence Olivier**, an actor best known for his **Shakespeare** roles.",
+          "cards": [
+            "s-olivier-awards",
+            "s-olivier",
+            "s-olivier-where"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "The Dame",
+          "Woman played by a man"
+        ],
+        [
+          "Pantomime season",
+          "Christmas"
+        ],
+        [
+          "The Fringe",
+          "Edinburgh"
+        ],
+        [
+          "Olivier Awards",
+          "Different London venues"
+        ],
+        [
+          "Mercury Music Prize",
+          "Best album"
+        ]
+      ]
+    }
+  ]
+}

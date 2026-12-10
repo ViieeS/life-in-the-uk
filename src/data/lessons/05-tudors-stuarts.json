@@ -1,0 +1,1000 @@
+{
+  "id": "tudors-stuarts",
+  "title": "Tudors and Stuarts",
+  "lessons": [
+    {
+      "id": "tudors-stuarts-six-wives",
+      "title": "Henry VIII's six wives",
+      "story": [
+        {
+          "text": "After his win in the Wars of the Roses, Henry VII wants peace and a safe throne. He **strengthens the central administration** and **cuts the power of the nobles**. His son Henry VIII carries on centralising power.",
+          "cards": [
+            "h-henry-vii-policy"
+          ]
+        },
+        {
+          "text": "Henry VIII is best known for breaking with the Church of Rome and for marrying **six** times. The wives' fates, in order: **divorced, executed, died, divorced, executed, survived**. Three of them are called **Catherine** and two **Anne**.",
+          "cards": [
+            "h-six-wives",
+            "h-wives-names"
+          ]
+        },
+        {
+          "text": "Wife one, **Catherine of Aragon**, is a **Spanish princess**. They have several children, but only **Mary** survives.",
+          "cards": [
+            "h-catherine-aragon"
+          ]
+        },
+        {
+          "text": "Wife two, **Anne Boleyn**, is English and the mother of **Elizabeth**. Unpopular and accused of taking lovers, she is **executed at the Tower of London**.",
+          "cards": [
+            "h-anne-boleyn"
+          ]
+        },
+        {
+          "text": "Wife three, **Jane Seymour**, gives Henry the son he wants, **Edward**, but dies soon after the birth.",
+          "cards": [
+            "h-jane-seymour"
+          ]
+        },
+        {
+          "text": "Wife four, **Anne of Cleves**, is a **German princess**. Henry marries her for political reasons and soon divorces her.",
+          "cards": [
+            "h-anne-of-cleves"
+          ]
+        },
+        {
+          "text": "Wife five, **Catherine Howard**, is Anne Boleyn's **cousin**; she too is accused of taking lovers and executed. Wife six, **Catherine Parr**, a **widow**, marries Henry late in his life and **outlives him**.",
+          "cards": [
+            "h-catherine-howard",
+            "h-catherine-parr"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Catherine of Aragon",
+          "Spanish princess"
+        ],
+        [
+          "Anne of Cleves",
+          "German princess"
+        ],
+        [
+          "Anne Boleyn",
+          "Mother of Elizabeth"
+        ],
+        [
+          "Jane Seymour",
+          "Mother of Edward"
+        ],
+        [
+          "Catherine Parr",
+          "Widow who outlived Henry"
+        ]
+      ],
+      "order": [
+        "Catherine of Aragon",
+        "Anne Boleyn",
+        "Jane Seymour",
+        "Anne of Cleves",
+        "Catherine Howard",
+        "Catherine Parr"
+      ]
+    },
+    {
+      "id": "tudors-stuarts-break-with-rome",
+      "title": "The break with Rome",
+      "story": [
+        {
+          "text": "Henry wants a **son as his heir**. When Catherine of Aragon is **too old to give him another child**, he decides to divorce her.",
+          "cards": [
+            "h-catherine-divorce-why"
+          ]
+        },
+        {
+          "text": "For a divorce he needs the Pope's approval. **The Pope refuses**, so **Henry VIII** sets up the **Church of England**. In it **the king**, not the Pope, appoints bishops and decides how people worship.",
+          "cards": [
+            "h-henry-viii",
+            "h-henry-viii-divorce",
+            "h-church-england-king"
+          ]
+        },
+        {
+          "when": "16th century",
+          "text": "At the same time the **Reformation** sweeps across Europe: a movement against the Pope's authority and against Roman Catholic ideas and practices. In the **16th century** Protestant ideas slowly grow stronger in England, Wales and Scotland.",
+          "cards": [
+            "h-reformation",
+            "h-protestant-century"
+          ]
+        },
+        {
+          "text": "The **Protestants** found separate churches. They read the **Bible in their own language** instead of Latin, **don't pray to saints or at shrines**, and rank a person's **own relationship with God** above obeying the Church.",
+          "cards": [
+            "h-protestant-beliefs"
+          ]
+        },
+        {
+          "text": "Also under Henry VIII, the **Act for the Government of Wales** formally **unites Wales with England**. Wales now sends representatives to the House of Commons, and its legal system is reformed.",
+          "cards": [
+            "h-wales-act"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Church of England",
+          "The king appoints bishops"
+        ],
+        [
+          "Reformation",
+          "A movement across Europe"
+        ],
+        [
+          "Catherine of Aragon",
+          "Divorce the Pope refused"
+        ],
+        [
+          "Act for the Government of Wales",
+          "Wales united with England"
+        ]
+      ],
+      "order": [
+        "Henry decides to divorce Catherine",
+        "The Pope refuses his approval",
+        "Henry sets up the Church of England"
+      ],
+      "orderWhen": {
+        "Henry sets up the Church of England": "1530s"
+      }
+    },
+    {
+      "id": "tudors-stuarts-henrys-heirs",
+      "title": "Edward, Mary, Elizabeth",
+      "story": [
+        {
+          "text": "Henry VIII is followed by his son **Edward VI**, a strong Protestant. In Edward's reign the **Book of Common Prayer** is written for the Church of England; a version is still used in some churches.",
+          "cards": [
+            "h-after-henry-viii",
+            "h-edward-vi"
+          ]
+        },
+        {
+          "text": "Edward reigns for just over six years and dies at **15**. His half-sister **Mary I** becomes queen.",
+          "cards": [
+            "h-edward-vi-age",
+            "h-after-edward-vi"
+          ]
+        },
+        {
+          "text": "Mary is a devout **Catholic** who persecutes Protestants, which earns her the name **'Bloody Mary'**. Her reign is short.",
+          "cards": [
+            "h-mary-i"
+          ]
+        },
+        {
+          "text": "Next comes another half-sister, **Elizabeth I**, a **Protestant** and the daughter of Henry VIII and **Anne Boleyn**. In her reign the English defeat the Spanish Armada.",
+          "cards": [
+            "h-elizabeth-i"
+          ]
+        },
+        {
+          "text": "Elizabeth **re-establishes the Church of England**. Everyone must attend church, but she doesn't ask what people really believe. She **balances Catholics and the more extreme Protestants**, and England avoids serious religious conflict. She becomes **one of the most popular monarchs** in English history, especially after **1588**.",
+          "cards": [
+            "h-elizabeth-religion",
+            "h-elizabeth-popular"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Edward VI",
+          "Book of Common Prayer"
+        ],
+        [
+          "Mary I",
+          "Persecuted Protestants"
+        ],
+        [
+          "Elizabeth I",
+          "Daughter of Anne Boleyn"
+        ],
+        [
+          "Jane Seymour",
+          "Mother of Edward VI"
+        ]
+      ],
+      "order": [
+        "Henry VIII",
+        "Edward VI",
+        "Mary I",
+        "Elizabeth I"
+      ]
+    },
+    {
+      "id": "tudors-stuarts-armada",
+      "title": "Armada and explorers",
+      "story": [
+        {
+          "text": "Elizabeth becomes one of the most popular monarchs in English history, above all after **1588**, when the English defeat the **Spanish Armada**: **a large fleet sent by Spain to conquer England** and bring back Catholicism.",
+          "cards": [
+            "h-armada",
+            "h-armada-what"
+          ]
+        },
+        {
+          "text": "The Elizabethan period sees **patriotism** grow: people feel **pride in being English**.",
+          "cards": [
+            "h-elizabethan-patriotism"
+          ]
+        },
+        {
+          "text": "English explorers look for **new trade routes** and try to push trade into **Spain's colonies in the Americas**.",
+          "cards": [
+            "h-elizabethan-explorers"
+          ]
+        },
+        {
+          "text": "**Sir Francis Drake**, one of the commanders against the Armada, is one of the founders of England's **naval tradition**. His ship, the **Golden Hind**, is one of the first to sail all the way round the world.",
+          "cards": [
+            "h-drake",
+            "h-drake-armada",
+            "h-golden-hind"
+          ]
+        },
+        {
+          "text": "**In Elizabeth I's time** English settlers first start to colonise the **eastern coast of America**. In the next century this grows greatly, especially among people who disagree with the religious views of the next two kings.",
+          "cards": [
+            "h-america-colonised"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Spanish Armada",
+          "Defeated in 1588"
+        ],
+        [
+          "Golden Hind",
+          "Drake's ship"
+        ],
+        [
+          "Elizabethan period",
+          "Growing patriotism"
+        ],
+        [
+          "Sir Francis Drake",
+          "Naval tradition founder"
+        ]
+      ]
+    },
+    {
+      "id": "tudors-stuarts-mary-queen-of-scots",
+      "title": "Mary, Queen of Scots",
+      "story": [
+        {
+          "when": "1560",
+          "text": "Scotland has its own Reformation. In **1560** its mainly Protestant Parliament **ends the Pope's authority** there and Catholic services become illegal. The new Church of Scotland, unlike the Church in England, is not a state Church.",
+          "cards": [
+            "h-scotland-pope"
+          ]
+        },
+        {
+          "text": "Scotland's queen, **Mary Stuart** (**Mary, Queen of Scots**), is a **Catholic**. Her father dies when she is **a week old**, so she becomes queen as a baby, and she spends much of her childhood in **France**.",
+          "cards": [
+            "h-mary-queen-of-scots",
+            "h-mary-qos-baby",
+            "h-mary-qos-france"
+          ]
+        },
+        {
+          "text": "Back in Scotland she is at the centre of a power struggle. Suspected of a part in her husband's murder, she flees to England and hands her throne to her **Protestant son, James VI**.",
+          "cards": [
+            "h-mary-qos-husband",
+            "h-mary-qos-son"
+          ]
+        },
+        {
+          "text": "She hopes Elizabeth I, her **cousin**, will help. Cousins, not sisters: Elizabeth's half-sister is Mary I.",
+          "cards": [
+            "h-mary-qos-cousin"
+          ]
+        },
+        {
+          "text": "But Elizabeth **suspects Mary of wanting the English throne** and keeps her prisoner for **20 years**. In the end Mary is **executed**, accused of plotting against Elizabeth.",
+          "cards": [
+            "h-mary-qos-prisoner"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Mary, Queen of Scots",
+          "Elizabeth I's Catholic cousin"
+        ],
+        [
+          "Mary I",
+          "Elizabeth I's half-sister"
+        ],
+        [
+          "James VI",
+          "Son of Mary Stuart"
+        ],
+        [
+          "1560",
+          "Pope's authority ends in Scotland"
+        ]
+      ],
+      "order": [
+        "Mary becomes queen as a baby",
+        "Mary's childhood in France",
+        "Mary flees to England",
+        "Mary is executed"
+      ]
+    },
+    {
+      "id": "tudors-stuarts-shakespeare",
+      "title": "Shakespeare",
+      "story": [
+        {
+          "when": "Elizabethan period",
+          "text": "The age is remembered for rich poetry and drama, above all the work of **William Shakespeare**. Born in **Stratford-upon-Avon**, he is a playwright and actor who writes many poems and plays.",
+          "cards": [
+            "h-shakespeare",
+            "h-shakespeare-born"
+          ]
+        },
+        {
+          "text": "His most famous plays include **A Midsummer Night's Dream**, **Hamlet**, **Macbeth** and **Romeo and Juliet**.",
+          "cards": [
+            "h-shakespeare-plays"
+          ]
+        },
+        {
+          "text": "He shapes the **English language** deeply and **invents many words** still in common use. Lines from his work are still quoted.",
+          "cards": [
+            "h-shakespeare-language"
+          ]
+        },
+        {
+          "text": "'To be or not to be' is from **Hamlet**. 'A rose by any other name' is from **Romeo and Juliet**.",
+          "cards": [
+            "h-quote-to-be",
+            "h-quote-rose"
+          ]
+        },
+        {
+          "text": "'All the world's a stage' is from **As You Like It**. 'Once more unto the breach' is from **Henry V**.",
+          "cards": [
+            "h-quote-stage",
+            "h-quote-breach"
+          ]
+        },
+        {
+          "text": "One of these lines comes not from a play but a poem: 'The darling buds of May' is in **Sonnet 18**, 'Shall I compare thee to a summer's day?'.",
+          "cards": [
+            "h-quote-buds"
+          ]
+        },
+        {
+          "text": "His plays are still performed today. London's **Globe Theatre** is a **modern copy** of the theatres where they were first staged.",
+          "cards": [
+            "h-globe-theatre"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "To be or not to be",
+          "Hamlet"
+        ],
+        [
+          "A rose by any other name",
+          "Romeo and Juliet"
+        ],
+        [
+          "All the world's a stage",
+          "As You Like It"
+        ],
+        [
+          "Once more unto the breach",
+          "Henry V"
+        ],
+        [
+          "The darling buds of May",
+          "Sonnet 18"
+        ]
+      ]
+    },
+    {
+      "id": "tudors-stuarts-james-ireland",
+      "title": "James I and Ireland",
+      "story": [
+        {
+          "when": "1603",
+          "text": "Elizabeth I never marries and has no children. When she dies in **1603**, her cousin **James VI of Scotland** inherits and becomes **King James I** of England, Wales and Ireland.",
+          "cards": [
+            "h-james-i"
+          ]
+        },
+        {
+          "text": "One king, but not one country: **Scotland remains a separate country**.",
+          "cards": [
+            "h-james-i-union"
+          ]
+        },
+        {
+          "text": "His reign produces a new English translation of the Bible, the **King James Version**, also called the **Authorised Version**. It isn't the first English Bible, but many Protestant churches still use it.",
+          "cards": [
+            "h-king-james-bible",
+            "h-james-bible-new"
+          ]
+        },
+        {
+          "text": "Ireland at this time is almost wholly Catholic. Henry VII and Henry VIII had pushed English control beyond **the Pale** to the whole country, and **Henry VIII** took the title **'King of Ireland'**.",
+          "cards": [
+            "h-king-of-ireland"
+          ]
+        },
+        {
+          "text": "English laws arrive, and local leaders must follow the orders of the **Lord Lieutenants in Dublin**.",
+          "cards": [
+            "h-lord-lieutenants"
+          ]
+        },
+        {
+          "text": "Under Elizabeth I and James I there are several rebellions. Protestants from England and Scotland are encouraged to settle in **Ulster** on **land taken from Catholic landholders**: the **plantations**. Their long-term consequences are serious.",
+          "cards": [
+            "h-plantations",
+            "h-ulster"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "1603",
+          "James VI becomes James I"
+        ],
+        [
+          "Scotland after 1603",
+          "Still a separate country"
+        ],
+        [
+          "Plantations",
+          "Settlers in Ulster"
+        ],
+        [
+          "Lord Lieutenants",
+          "Dublin"
+        ],
+        [
+          "'King of Ireland'",
+          "Henry VIII"
+        ]
+      ]
+    },
+    {
+      "id": "tudors-stuarts-road-to-war",
+      "title": "The road to civil war",
+      "story": [
+        {
+          "text": "Elizabeth handled Parliament skilfully. **James I and his son Charles I** are less skilled. Both believe in the **'Divine Right of Kings'**: the king is **appointed directly by God**, so he need not seek Parliament's approval.",
+          "cards": [
+            "h-divine-right",
+            "h-divine-right-kings"
+          ]
+        },
+        {
+          "text": "When Parliament won't back his religious and foreign policies, Charles tries to rule without it. For **11 years** he finds ways to raise money without Parliament's approval.",
+          "cards": [
+            "h-charles-i-no-parliament"
+          ]
+        },
+        {
+          "text": "Charles wants more ceremony in worship and tries to force a **revised Prayer Book** on the **Presbyterian Church in Scotland**. Serious unrest follows: a **Scottish army** is formed, and later it **invades England**.",
+          "cards": [
+            "h-prayer-book",
+            "h-scottish-army"
+          ]
+        },
+        {
+          "when": "1640",
+          "text": "Needing money for an army, Charles recalls Parliament in **1640**. Many members are **Puritans**, Protestants who want **strict and simple** doctrine and worship. They dislike his Church reforms, and Parliament refuses him the money.",
+          "cards": [
+            "h-parliament-1640",
+            "h-puritans"
+          ]
+        },
+        {
+          "text": "After a rebellion in Ireland, Parliament demands control of the army. Charles enters the House of Commons to arrest **five** leaders, but **they were warned and are gone**. **Since then no monarch has set foot in the Commons.**",
+          "cards": [
+            "h-five-members"
+          ]
+        },
+        {
+          "when": "1642",
+          "text": "Civil war begins in **1642**. The country splits: **Cavaliers** support the king, **Roundheads** support Parliament.",
+          "cards": [
+            "h-civil-war",
+            "h-cavaliers",
+            "h-civil-war-sides"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Cavaliers",
+          "Supported the king"
+        ],
+        [
+          "Roundheads",
+          "Supported Parliament"
+        ],
+        [
+          "Divine Right of Kings",
+          "King appointed by God"
+        ],
+        [
+          "1640",
+          "Parliament recalled"
+        ],
+        [
+          "1642",
+          "Civil war begins"
+        ]
+      ],
+      "order": [
+        "Charles rules 11 years without Parliament",
+        "Parliament is recalled",
+        "Charles tries to arrest five leaders",
+        "Civil war begins"
+      ],
+      "orderWhen": {
+        "Parliament is recalled": "1640",
+        "Civil war begins": "1642"
+      }
+    },
+    {
+      "id": "tudors-stuarts-commonwealth",
+      "title": "War and Commonwealth",
+      "story": [
+        {
+          "text": "The king's army is beaten at **Marston Moor and Naseby**. By **1646** Parliament has clearly won, and Charles is held prisoner by its army.",
+          "cards": [
+            "h-naseby",
+            "h-parliament-won"
+          ]
+        },
+        {
+          "when": "1649",
+          "text": "Charles still refuses to reach agreement with Parliament, and in **1649** he is **executed**.",
+          "cards": [
+            "h-charles-i-executed"
+          ]
+        },
+        {
+          "text": "England declares itself a **republic** with no monarch, called **the Commonwealth**. For the moment the army is in control.",
+          "cards": [
+            "h-commonwealth"
+          ]
+        },
+        {
+          "text": "An army general, **Oliver Cromwell**, is sent to Ireland, where the revolt that began in 1641 goes on. He imposes the English Parliament's authority **with great violence**, and he is **still controversial in Ireland** today.",
+          "cards": [
+            "h-cromwell-ireland"
+          ]
+        },
+        {
+          "text": "The Scots, who had not agreed to the execution, crown **Charles II**. Cromwell beats his Scottish army at **Dunbar and Worcester**. Charles escapes from Worcester, once famously **hiding in an oak tree**, and flees to Europe.",
+          "cards": [
+            "h-worcester",
+            "h-charles-ii-oak"
+          ]
+        },
+        {
+          "text": "After Ireland and Worcester, Cromwell is recognised as leader of the republic, with the title **Lord Protector**.",
+          "cards": [
+            "h-cromwell"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Marston Moor and Naseby",
+          "Charles I's army beaten"
+        ],
+        [
+          "Dunbar and Worcester",
+          "Charles II's army beaten"
+        ],
+        [
+          "1649",
+          "Charles I executed"
+        ],
+        [
+          "Commonwealth",
+          "England as a republic"
+        ],
+        [
+          "Lord Protector",
+          "Oliver Cromwell"
+        ]
+      ],
+      "order": [
+        "Civil war begins",
+        "Parliament has clearly won",
+        "Charles I is executed",
+        "Cromwell becomes Lord Protector"
+      ],
+      "orderWhen": {
+        "Civil war begins": "1642",
+        "Parliament has clearly won": "1646",
+        "Charles I is executed": "1649"
+      }
+    },
+    {
+      "id": "tudors-stuarts-restoration",
+      "title": "The Restoration",
+      "story": [
+        {
+          "when": "1656",
+          "text": "In **1656**, while England is a republic, the first Jewish people to come to Britain since the Middle Ages settle in London.",
+          "cards": [
+            "h-jewish-return"
+          ]
+        },
+        {
+          "when": "1658",
+          "text": "Oliver Cromwell rules as Lord Protector until he dies in **1658**. His son, **Richard Cromwell**, takes his place but **cannot control the army or the government**.",
+          "cards": [
+            "h-cromwell-death",
+            "h-richard-cromwell"
+          ]
+        },
+        {
+          "text": "The republic has lasted **11 years**, the same number as Charles I's years without Parliament. With no clear leader, people want stability and begin to talk of needing a king.",
+          "cards": [
+            "h-republic-years"
+          ]
+        },
+        {
+          "text": "In May **1660** Parliament invites **Charles II** back from **exile in the Netherlands**: the **Restoration**. He is crowned king of England, Wales, Scotland and Ireland.",
+          "cards": [
+            "h-charles-ii-exile",
+            "h-restoration"
+          ]
+        },
+        {
+          "text": "Charles II has **'no wish to go on his travels again'** and accepts that he must sometimes reach agreement with Parliament. The **Church of England** is again the official Church; Catholics and Puritans are kept out of power.",
+          "cards": []
+        }
+      ],
+      "match": [
+        [
+          "1656",
+          "Jews settle in London"
+        ],
+        [
+          "1658",
+          "Oliver Cromwell dies"
+        ],
+        [
+          "Richard Cromwell",
+          "Lord Protector after Oliver"
+        ],
+        [
+          "Netherlands",
+          "Charles II's exile"
+        ],
+        [
+          "1660",
+          "The Restoration"
+        ]
+      ],
+      "order": [
+        "Charles I is executed",
+        "Jews settle in London",
+        "Oliver Cromwell dies",
+        "Charles II returns"
+      ],
+      "orderWhen": {
+        "Charles I is executed": "1649",
+        "Jews settle in London": "1656",
+        "Oliver Cromwell dies": "1658",
+        "Charles II returns": "1660"
+      }
+    },
+    {
+      "id": "tudors-stuarts-plague-fire",
+      "title": "Plague, fire, Habeas Corpus",
+      "story": [
+        {
+          "when": "1665",
+          "text": "In **1665**, in Charles II's reign, plague breaks out in London. Thousands die, especially in the poorer areas.",
+          "cards": [
+            "h-great-plague"
+          ]
+        },
+        {
+          "when": "1666",
+          "text": "The very next year, **1666**, a great fire destroys much of the city, including many churches and St Paul's Cathedral.",
+          "cards": [
+            "h-great-fire"
+          ]
+        },
+        {
+          "text": "London is rebuilt with a new St Paul's, designed by the architect **Sir Christopher Wren**. **Samuel Pepys** writes about these events in a diary that is still read today.",
+          "cards": [
+            "h-wren",
+            "h-pepys"
+          ]
+        },
+        {
+          "when": "1679",
+          "text": "In **1679** the **Habeas Corpus Act** becomes law. It guarantees that **no one can be held prisoner unlawfully**: every prisoner has a **right to a court hearing**.",
+          "cards": [
+            "h-habeas-corpus",
+            "h-habeas-corpus-meaning"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "1665",
+          "Great Plague"
+        ],
+        [
+          "1666",
+          "Great Fire"
+        ],
+        [
+          "New St Paul's",
+          "Christopher Wren"
+        ],
+        [
+          "Famous diary",
+          "Samuel Pepys"
+        ],
+        [
+          "1679",
+          "Habeas Corpus Act"
+        ]
+      ],
+      "order": [
+        "The Restoration",
+        "The Great Plague",
+        "The Great Fire",
+        "The Habeas Corpus Act"
+      ],
+      "orderWhen": {
+        "The Restoration": "1660",
+        "The Great Plague": "1665",
+        "The Great Fire": "1666",
+        "The Habeas Corpus Act": "1679"
+      }
+    },
+    {
+      "id": "tudors-stuarts-science",
+      "title": "Charles II and science",
+      "story": [
+        {
+          "text": "Charles II is interested in science. In his reign the **Royal Society** is formed to promote 'natural knowledge'. It is the **oldest surviving scientific society in the world**.",
+          "cards": [
+            "h-royal-society"
+          ]
+        },
+        {
+          "text": "Its early members include **Edmond Halley**, who correctly predicts the **return of a comet**, now called Halley's Comet, and Isaac Newton.",
+          "cards": [
+            "h-halley",
+            "h-royal-society-members"
+          ]
+        },
+        {
+          "text": "**Isaac Newton** is born in **Lincolnshire** and first becomes interested in science while studying at **Cambridge University**.",
+          "cards": [
+            "h-newton",
+            "h-newton-cambridge"
+          ]
+        },
+        {
+          "text": "His most famous work, the **Principia Mathematica**, shows **how gravity applies to the whole universe**. He also discovers that **white light** is formed of the rainbow's colours. In English its title is **'Mathematical Principles of Natural Philosophy'**.",
+          "cards": [
+            "h-newton-principia",
+            "h-principia-title"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Halley",
+          "Predicted a comet's return"
+        ],
+        [
+          "Newton",
+          "Gravity across the universe"
+        ],
+        [
+          "Royal Society",
+          "Promotes 'natural knowledge'"
+        ],
+        [
+          "Lincolnshire",
+          "Newton's birthplace"
+        ]
+      ]
+    },
+    {
+      "id": "tudors-stuarts-glorious-revolution",
+      "title": "The Glorious Revolution",
+      "story": [
+        {
+          "text": "Charles II has no legitimate children. When he dies in **1685**, his Catholic brother becomes **James II**. James favours Catholics, does not seek agreement with Parliament and arrests some Church of England bishops.",
+          "cards": [
+            "h-james-ii"
+          ]
+        },
+        {
+          "text": "His heirs are two firmly Protestant daughters, until his wife has **a son**. Suddenly the next monarch looks likely to be Catholic.",
+          "cards": []
+        },
+        {
+          "when": "1688",
+          "text": "In **1688** leading English Protestants ask **William of Orange**, Protestant ruler of the Netherlands and husband of James's elder daughter Mary, to invade. Nobody resists; James flees to France and William becomes **William III**, ruling jointly with Mary.",
+          "cards": [
+            "h-glorious-revolution",
+            "h-william-orange",
+            "h-william-orange-netherlands",
+            "h-glorious-name"
+          ]
+        },
+        {
+          "text": "This is later called the **'Glorious Revolution'**: there is **no fighting in England**, and it **guarantees the power of Parliament**.",
+          "cards": [
+            "h-glorious-why"
+          ]
+        },
+        {
+          "text": "James tries to regain the throne by invading Ireland with a French army. William beats him at the **Battle of the Boyne** in **1690**, an event some in Northern Ireland still celebrate.",
+          "cards": [
+            "h-boyne"
+          ]
+        },
+        {
+          "text": "James has support in Scotland too: an armed rising for him is fought at **Killiecrankie**.",
+          "cards": [
+            "h-killiecrankie"
+          ]
+        },
+        {
+          "text": "Every Scottish clan must swear an oath accepting William as king. The **MacDonalds of Glencoe** are late to take it and are **massacred**. The memory leaves some Scots distrusting the new government.",
+          "cards": [
+            "h-glencoe",
+            "h-glencoe-clan"
+          ]
+        },
+        {
+          "text": "Some still see James as the rightful king, above all in Scotland; some join him in exile in France, others support him in secret. His supporters become known as **Jacobites**.",
+          "cards": [
+            "h-jacobites"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "1685",
+          "James II becomes king"
+        ],
+        [
+          "1688",
+          "Glorious Revolution"
+        ],
+        [
+          "1690",
+          "Battle of the Boyne"
+        ],
+        [
+          "MacDonalds",
+          "Massacred at Glencoe"
+        ],
+        [
+          "Jacobites",
+          "Supporters of James II"
+        ]
+      ],
+      "order": [
+        "James II becomes king",
+        "The Glorious Revolution",
+        "The Battle of the Boyne"
+      ],
+      "orderWhen": {
+        "James II becomes king": "1685",
+        "The Glorious Revolution": "1688",
+        "The Battle of the Boyne": "1690"
+      }
+    },
+    {
+      "id": "tudors-stuarts-bill-of-rights",
+      "title": "The Bill of Rights",
+      "story": [
+        {
+          "text": "At William and Mary's coronation a **Declaration of Rights** is read: the king may no longer raise taxes or administer justice without Parliament's agreement.",
+          "cards": []
+        },
+        {
+          "when": "1689",
+          "text": "The **Bill of Rights** of **1689** confirms Parliament's rights and the limits of royal power. Parliament now controls who can be monarch and declares that the king or queen **must be a Protestant**.",
+          "cards": [
+            "h-bill-of-rights",
+            "h-protestant-monarch"
+          ]
+        },
+        {
+          "text": "A new Parliament must be elected **at least every three years**; later this becomes seven years, and now it is five.",
+          "cards": [
+            "h-parliament-terms"
+          ]
+        },
+        {
+          "text": "The monarch now needs ministers who can win majorities in both Houses. Parliament has two main groups, the **Whigs and the Tories**: party politics begins. The **Conservative Party** is still sometimes called the Tories.",
+          "cards": [
+            "h-whigs-tories",
+            "h-tories-today"
+          ]
+        },
+        {
+          "when": "1695",
+          "text": "From **1695** newspapers may operate **without a government licence**, and more and more of them are published.",
+          "cards": [
+            "h-free-press"
+          ]
+        },
+        {
+          "text": "The laws passed after the Glorious Revolution begin **constitutional monarchy**: the monarch stays very important but can no longer insist on policies Parliament does not agree with.",
+          "cards": [
+            "h-constitutional-monarchy",
+            "h-constitutional-start"
+          ]
+        },
+        {
+          "text": "Between 1680 and 1720 many **Huguenots** come to Britain: **French Protestants** persecuted for their religion. Many are educated and skilled, working as scientists, in banking, or in weaving and other crafts.",
+          "cards": [
+            "h-huguenots"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "1689",
+          "Bill of Rights"
+        ],
+        [
+          "1695",
+          "Newspapers go licence-free"
+        ],
+        [
+          "Tories",
+          "Conservative Party"
+        ],
+        [
+          "Huguenots",
+          "French Protestant refugees"
+        ],
+        [
+          "New Parliament",
+          "At least every three years"
+        ]
+      ],
+      "order": [
+        "The Glorious Revolution",
+        "The Bill of Rights",
+        "Newspapers need no licence"
+      ],
+      "orderWhen": {
+        "The Glorious Revolution": "1688",
+        "The Bill of Rights": "1689",
+        "Newspapers need no licence": "1695"
+      }
+    }
+  ]
+}

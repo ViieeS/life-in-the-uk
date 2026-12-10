@@ -1,0 +1,796 @@
+{
+  "id": "leisure",
+  "title": "Leisure",
+  "lessons": [
+    {
+      "id": "leisure-gardens",
+      "title": "Gardens and shopping",
+      "story": [
+        {
+          "text": "Many people tend gardens at home, and some rent extra land, an **allotment**, to **grow fruit and vegetables**.",
+          "cards": [
+            "s-allotment",
+            "s-allotment-name"
+          ]
+        },
+        {
+          "text": "Famous gardens to visit, nation by nation. England: **Kew Gardens**, **Sissinghurst** and **Hidcote**. Scotland: **Crathes Castle** and **Inveraray Castle**.",
+          "cards": [
+            "s-gardens-england",
+            "s-gardens-scotland"
+          ]
+        },
+        {
+          "text": "Wales: **Bodnant Garden**. Northern Ireland: **Mount Stewart**.",
+          "cards": [
+            "s-garden-wales",
+            "s-garden-ni"
+          ]
+        },
+        {
+          "text": "Most shops open **seven days a week**, though hours are generally **shorter on Sundays and public holidays**.",
+          "cards": [
+            "s-shops"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Sissinghurst",
+          "England"
+        ],
+        [
+          "Inveraray Castle",
+          "Scotland"
+        ],
+        [
+          "Bodnant Garden",
+          "Wales"
+        ],
+        [
+          "Mount Stewart",
+          "Northern Ireland"
+        ],
+        [
+          "Allotment",
+          "Rented land to grow food"
+        ]
+      ]
+    },
+    {
+      "id": "leisure-food",
+      "title": "Food of four nations",
+      "story": [
+        {
+          "text": "England: **roast beef** with potatoes, vegetables and **Yorkshire puddings**, which are **batter baked in the oven**. **Fish and chips** are popular too.",
+          "cards": [
+            "s-food-england",
+            "s-yorkshire-pudding"
+          ]
+        },
+        {
+          "text": "Wales: **Welsh cakes**, a traditional snack of **flour, dried fruits and spices**, eaten hot or cold.",
+          "cards": [
+            "s-welsh-cakes",
+            "s-welsh-food"
+          ]
+        },
+        {
+          "text": "**Scotland**: **haggis**, a **sheep's stomach stuffed with offal, suet, onions and oatmeal**.",
+          "cards": [
+            "s-haggis",
+            "s-haggis-where"
+          ]
+        },
+        {
+          "text": "Northern Ireland: the **Ulster fry**, a fried meal of **bacon, eggs, sausage, black and white pudding, tomatoes, mushrooms, soda bread and potato bread**.",
+          "cards": [
+            "s-ulster-fry",
+            "s-ulster-fry-what"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Roast beef",
+          "England"
+        ],
+        [
+          "Welsh cakes",
+          "Wales"
+        ],
+        [
+          "Haggis",
+          "Scotland"
+        ],
+        [
+          "Ulster fry",
+          "Northern Ireland"
+        ]
+      ]
+    },
+    {
+      "id": "leisure-early-cinema",
+      "title": "Early British cinema",
+      "story": [
+        {
+          "text": "Films are first shown publicly in the UK in **1896**, and screenings catch on fast. From the start, British film makers are known for **clever special effects**.",
+          "cards": [
+            "s-films-1896",
+            "s-film-expertise"
+          ]
+        },
+        {
+          "text": "From the early days British actors work in both the UK and the USA. **Charlie Chaplin** becomes famous in **silent movies** as a **tramp**, one of many British actors with careers in Hollywood.",
+          "cards": [
+            "s-chaplin"
+          ]
+        },
+        {
+          "when": "1930s",
+          "text": "British studios **flourish in the 1930s**. Leading directors include **Sir Alexander Korda** and **Sir Alfred Hitchcock**.",
+          "cards": [
+            "s-studios-1930s",
+            "s-korda-hitchcock"
+          ]
+        },
+        {
+          "text": "**Hitchcock** later **leaves for Hollywood** and stays an important director until his **death in 1980**.",
+          "cards": [
+            "s-hitchcock",
+            "s-hitchcock-1980"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "1896",
+          "First public film shows"
+        ],
+        [
+          "Charlie Chaplin",
+          "Silent-film tramp"
+        ],
+        [
+          "1930s",
+          "British studios flourish"
+        ],
+        [
+          "Alfred Hitchcock",
+          "Died in 1980"
+        ]
+      ],
+      "order": [
+        "Films first shown publicly",
+        "British studios flourish",
+        "In Which We Serve boosts morale",
+        "Hitchcock dies"
+      ],
+      "orderWhen": {
+        "Films first shown publicly": "1896",
+        "British studios flourish": "1930s",
+        "Hitchcock dies": "1980"
+      }
+    },
+    {
+      "id": "leisure-film-industry",
+      "title": "From war films to Gromit",
+      "story": [
+        {
+          "when": "Second World War",
+          "text": "During the **Second World War**, British films such as **In Which We Serve** help **boost morale**.",
+          "cards": [
+            "s-in-which-we-serve"
+          ]
+        },
+        {
+          "when": "1950s–60s",
+          "text": "The **1950s and 1960s** are a high point for British **comedies**: **The Ladykillers**, **Passport to Pimlico**, and later the **Carry On** films.",
+          "cards": [
+            "s-comedies-50s",
+            "s-film-comedies"
+          ]
+        },
+        {
+          "text": "Many films made in the UK now come out of foreign companies using British expertise. Two hugely successful franchises are UK-produced: **Harry Potter** and **James Bond**.",
+          "cards": [
+            "s-film-franchises"
+          ]
+        },
+        {
+          "text": "**Ealing Studios** has a claim to be the **oldest continuously working film studio facility** in the world.",
+          "cards": [
+            "s-ealing"
+          ]
+        },
+        {
+          "text": "Britain stays strong in **special effects and animation**. **Nick Park** has won **four Oscars** for animated films, three of them for **Wallace and Gromit**.",
+          "cards": [
+            "s-film-strengths",
+            "s-nick-park",
+            "s-nick-park-oscars"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "In Which We Serve",
+          "Wartime morale"
+        ],
+        [
+          "The Ladykillers",
+          "1950s–60s comedy"
+        ],
+        [
+          "Ealing Studios",
+          "Claims to be the oldest"
+        ],
+        [
+          "Nick Park",
+          "Wallace and Gromit"
+        ],
+        [
+          "James Bond",
+          "UK-produced franchise"
+        ]
+      ]
+    },
+    {
+      "id": "leisure-actors",
+      "title": "Actors and awards",
+      "story": [
+        {
+          "text": "**Sir Laurence Olivier**, **David Niven**, **Sir Rex Harrison** and **Richard Burton** star in a **wide variety of popular films**.",
+          "cards": [
+            "s-classic-actors"
+          ]
+        },
+        {
+          "text": "British actors keep winning awards around the world. Recent **Oscar** winners include the actors **Colin Firth** and **Sir Anthony Hopkins**, and the actresses **Dame Judi Dench**, **Kate Winslet** and **Tilda Swinton**.",
+          "cards": [
+            "s-oscar-winners",
+            "s-oscar-actor",
+            "s-oscar-actress"
+          ]
+        },
+        {
+          "text": "At home, the yearly **British Academy Film Awards**, hosted by **BAFTA**, are the **British equivalent of the Oscars**.",
+          "cards": [
+            "s-bafta"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Judi Dench",
+          "Recent Oscar-winning actress"
+        ],
+        [
+          "Nick Park",
+          "Four Oscars, animation"
+        ],
+        [
+          "BAFTA",
+          "British film awards"
+        ],
+        [
+          "Charlie Chaplin",
+          "Silent-film tramp"
+        ]
+      ]
+    },
+    {
+      "id": "leisure-films-1935-62",
+      "title": "Famous films, 1935–62",
+      "story": [
+        {
+          "when": "1935",
+          "text": "**The 39 Steps** is directed by **Alfred Hitchcock**, one of the 1930s studio directors.",
+          "cards": [
+            "s-film-39-steps"
+          ]
+        },
+        {
+          "when": "1945",
+          "text": "**Brief Encounter** is directed by **David Lean**.",
+          "cards": [
+            "s-film-brief-encounter"
+          ]
+        },
+        {
+          "when": "1949",
+          "text": "**The Third Man** is directed by **Carol Reed**.",
+          "cards": [
+            "s-film-third-man"
+          ]
+        },
+        {
+          "when": "1954",
+          "text": "**The Belles of St Trinian's** is directed by **Frank Launder**.",
+          "cards": [
+            "s-film-st-trinians"
+          ]
+        },
+        {
+          "when": "1962",
+          "text": "**Lawrence of Arabia** brings back **David Lean**, so he has two films on the list: **Brief Encounter and Lawrence of Arabia**.",
+          "cards": [
+            "s-film-lawrence",
+            "s-lean-films"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "The 39 Steps",
+          "Alfred Hitchcock"
+        ],
+        [
+          "Brief Encounter",
+          "David Lean"
+        ],
+        [
+          "The Third Man",
+          "Carol Reed"
+        ],
+        [
+          "St Trinian's",
+          "Frank Launder"
+        ]
+      ],
+      "order": [
+        "The 39 Steps",
+        "Brief Encounter",
+        "The Third Man",
+        "The Belles of St Trinian's",
+        "Lawrence of Arabia"
+      ],
+      "orderWhen": {
+        "The 39 Steps": "1935",
+        "Brief Encounter": "1945",
+        "The Third Man": "1949",
+        "The Belles of St Trinian's": "1954",
+        "Lawrence of Arabia": "1962"
+      }
+    },
+    {
+      "id": "leisure-films-1969-2003",
+      "title": "Famous films, 1969–2003",
+      "story": [
+        {
+          "when": "1969 · 1973",
+          "text": "**Women in Love** (1969) is **Ken Russell**'s. **Don't Look Now** (1973) is **Nicolas Roeg**'s.",
+          "cards": [
+            "s-film-women-in-love",
+            "s-film-dont-look-now"
+          ]
+        },
+        {
+          "when": "1981 · 1984",
+          "text": "**Chariots of Fire** (1981) is directed by **Hugh Hudson**; **The Killing Fields** (1984) by **Roland Joffé**.",
+          "cards": [
+            "s-film-chariots",
+            "s-film-killing-fields"
+          ]
+        },
+        {
+          "when": "1994 · 2003",
+          "text": "**Four Weddings and a Funeral** (1994) is **Mike Newell**'s; **Touching the Void** (2003) is **Kevin MacDonald**'s.",
+          "cards": [
+            "s-film-four-weddings",
+            "s-film-touching-void"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Women in Love",
+          "Ken Russell"
+        ],
+        [
+          "Don't Look Now",
+          "Nicolas Roeg"
+        ],
+        [
+          "Chariots of Fire",
+          "Hugh Hudson"
+        ],
+        [
+          "The Killing Fields",
+          "Roland Joffé"
+        ],
+        [
+          "Touching the Void",
+          "Kevin MacDonald"
+        ]
+      ],
+      "order": [
+        "Women in Love",
+        "Don't Look Now",
+        "Chariots of Fire",
+        "The Killing Fields",
+        "Four Weddings and a Funeral",
+        "Touching the Void"
+      ],
+      "orderWhen": {
+        "Women in Love": "1969",
+        "Don't Look Now": "1973",
+        "Chariots of Fire": "1981",
+        "The Killing Fields": "1984",
+        "Four Weddings and a Funeral": "1994",
+        "Touching the Void": "2003"
+      }
+    },
+    {
+      "id": "leisure-satire",
+      "title": "Jesters to Private Eye",
+      "story": [
+        {
+          "text": "Comedy and satire matter to the UK character, and so does **the ability to laugh at ourselves**. Medieval kings and rich nobles keep **jesters**, who tell jokes and **make fun of people at Court**. Later, Shakespeare puts comic characters in his plays.",
+          "cards": [
+            "s-jesters",
+            "s-laugh-at-ourselves"
+          ]
+        },
+        {
+          "when": "18th century",
+          "text": "In the **18th century**, **political cartoons** attacking leading politicians, and sometimes the monarch or other royals, grow **increasingly popular**.",
+          "cards": [
+            "s-cartoons"
+          ]
+        },
+        {
+          "when": "1840s",
+          "text": "The 19th century brings satirical magazines. The most famous, **Punch**, first appears in the **1840s**.",
+          "cards": [
+            "s-punch"
+          ]
+        },
+        {
+          "text": "Today newspapers still print political cartoons, and magazines such as **Private Eye** carry on the **tradition of satire**.",
+          "cards": [
+            "s-private-eye"
+          ]
+        },
+        {
+          "text": "Comedians are a popular part of **music hall**, a kind of **variety theatre** that is very common until **television** becomes the leading entertainment.",
+          "cards": [
+            "s-music-hall"
+          ]
+        },
+        {
+          "text": "Some music-hall performers of the 1940s and 1950s, such as **Morecambe and Wise**, go on to become **television stars**.",
+          "cards": [
+            "s-morecambe-wise"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Jesters",
+          "Medieval courts"
+        ],
+        [
+          "Political cartoons",
+          "18th century"
+        ],
+        [
+          "Punch",
+          "1840s magazine"
+        ],
+        [
+          "Private Eye",
+          "Satirical magazine today"
+        ],
+        [
+          "Morecambe and Wise",
+          "Music hall to TV"
+        ]
+      ],
+      "order": [
+        "Medieval jesters",
+        "Political cartoons grow popular",
+        "Punch first published"
+      ],
+      "orderWhen": {
+        "Political cartoons grow popular": "18th century",
+        "Punch first published": "1840s"
+      }
+    },
+    {
+      "id": "leisure-tv-comedy",
+      "title": "Comedy on television",
+      "story": [
+        {
+          "text": "TV comedy finds its own style. **Sitcoms**, or situation comedies, often look at **family life and relationships in the workplace**, and they remain popular.",
+          "cards": [
+            "s-sitcoms"
+          ]
+        },
+        {
+          "when": "1960s",
+          "text": "Satire stays important on screen: **That Was The Week That Was** runs in the **1960s**.",
+          "cards": [
+            "s-tw3"
+          ]
+        },
+        {
+          "when": "1969",
+          "text": "In **1969**, **Monty Python's Flying Circus** brings in a new kind of **progressive comedy**.",
+          "cards": [
+            "s-monty-python"
+          ]
+        },
+        {
+          "when": "1980s–90s",
+          "text": "The satire of **Spitting Image** follows in the **1980s and 1990s**.",
+          "cards": [
+            "s-spitting-image"
+          ]
+        },
+        {
+          "text": "**Stand-up comedy**, a **solo comedian** talking to a **live audience**, has made a comeback in recent years.",
+          "cards": [
+            "s-stand-up"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "That Was The Week That Was",
+          "Satire, 1960s"
+        ],
+        [
+          "Spitting Image",
+          "Satire, 1980s and 1990s"
+        ],
+        [
+          "Monty Python",
+          "Progressive comedy"
+        ],
+        [
+          "Stand-up",
+          "Solo comedian, live"
+        ],
+        [
+          "Sitcom",
+          "Family and workplace"
+        ]
+      ],
+      "order": [
+        "Morecambe and Wise in music hall",
+        "Monty Python's Flying Circus",
+        "Spitting Image"
+      ],
+      "orderWhen": {
+        "Morecambe and Wise in music hall": "1940s–1950s",
+        "Monty Python's Flying Circus": "1969",
+        "Spitting Image": "1980s–1990s"
+      }
+    },
+    {
+      "id": "leisure-channels",
+      "title": "Channels and networks",
+      "story": [
+        {
+          "text": "The UK has many TV channels, some free and some by paid subscription. Popular programmes include **soap operas** such as **Coronation Street** and **EastEnders**.",
+          "cards": [
+            "s-soaps"
+          ]
+        },
+        {
+          "text": "Scotland shows some Scotland-specific programmes and has a channel with programmes in **Gaelic**. Wales has a **Welsh-language channel**.",
+          "cards": [
+            "s-tv-scotland",
+            "s-tv-wales"
+          ]
+        },
+        {
+          "text": "Northern Ireland has programmes of its own, and some are broadcast in **Irish Gaelic**.",
+          "cards": [
+            "s-tv-ni"
+          ]
+        },
+        {
+          "text": "Off the TV, **social networking** sites such as **Facebook** and **Twitter** (since renamed X) help people keep in touch with friends, plan events, and share photos, videos and opinions.",
+          "cards": [
+            "s-social-networking"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Gaelic channel",
+          "Scotland"
+        ],
+        [
+          "Welsh-language channel",
+          "Wales"
+        ],
+        [
+          "Irish Gaelic programmes",
+          "Northern Ireland"
+        ],
+        [
+          "EastEnders",
+          "Soap opera"
+        ],
+        [
+          "Facebook",
+          "Social networking"
+        ]
+      ]
+    },
+    {
+      "id": "leisure-licence",
+      "title": "The TV licence and the BBC",
+      "story": [
+        {
+          "text": "Watching live TV or BBC iPlayer needs a **TV licence**. One licence usually covers **all the TV equipment in one home**.",
+          "cards": [
+            "s-tv-licence"
+          ]
+        },
+        {
+          "text": "The exception: in a shared house where people rent rooms on **separate tenancy agreements**, **each tenant** who watches such programmes in their own room normally needs a licence of their own.",
+          "cards": [
+            "s-licence-shared"
+          ]
+        },
+        {
+          "text": "Under current rules, people **aged 75 or over** get a free licence only if they or a partner at the same address receive **Pension Credit**. People registered **blind** get **50%** off.",
+          "cards": [
+            "s-licence-75",
+            "s-licence-blind"
+          ]
+        },
+        {
+          "text": "Watching without a licence you need can bring a fine of **up to £1,000**.",
+          "cards": [
+            "s-licence-fine"
+          ]
+        },
+        {
+          "text": "Licence money **pays for the BBC**, a public service broadcaster on TV and radio that is **independent of government**.",
+          "cards": [
+            "s-bbc-funding",
+            "s-bbc-independent"
+          ]
+        },
+        {
+          "text": "Other UK channels are funded mainly by **advertisements and subscriptions**.",
+          "cards": [
+            "s-other-channels"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Free licence at 75+",
+          "Needs Pension Credit"
+        ],
+        [
+          "Registered blind",
+          "50% discount"
+        ],
+        [
+          "Unlicensed viewing",
+          "Fine up to £1,000"
+        ],
+        [
+          "The BBC",
+          "Paid for by licences"
+        ],
+        [
+          "Other channels",
+          "Adverts and subscriptions"
+        ]
+      ]
+    },
+    {
+      "id": "leisure-pubs",
+      "title": "Pubs, betting, lottery",
+      "story": [
+        {
+          "text": "Pubs are an important part of social life, and most communities have a 'local'. **Pub quizzes** are popular, and **pool and darts** are traditional **pub games**.",
+          "cards": [
+            "s-pub-games"
+          ]
+        },
+        {
+          "text": "You must be **18** or over to **buy alcohol** in a pub or night club, though under-18s may be allowed into some pubs with an adult.",
+          "cards": [
+            "s-alcohol-18"
+          ]
+        },
+        {
+          "text": "At **16**, people may drink **wine or beer with a meal** in a hotel or restaurant, pub eating areas included, as long as they are **with someone over 18**.",
+          "cards": [
+            "s-meal-16"
+          ]
+        },
+        {
+          "text": "Pubs usually open from **11.00 am**, or **12 noon on Sundays**. Night clubs open and close later. The **licensee** decides the hours.",
+          "cards": [
+            "s-pub-hours",
+            "s-pub-licensee"
+          ]
+        },
+        {
+          "text": "Gambling needs **18** too: for **betting shops** and **gambling clubs**, and for the **National Lottery**, which holds draws **every week**. You enter with a ticket or a scratch card.",
+          "cards": [
+            "s-betting-18",
+            "s-lottery-18",
+            "s-lottery-draws"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Wine or beer with a meal",
+          "Minimum age 16"
+        ],
+        [
+          "Buying alcohol in a pub",
+          "Minimum age 18"
+        ],
+        [
+          "Sunday pub opening",
+          "From 12 noon"
+        ],
+        [
+          "The licensee",
+          "Sets pub opening hours"
+        ],
+        [
+          "National Lottery draws",
+          "Every week"
+        ]
+      ]
+    },
+    {
+      "id": "leisure-pets",
+      "title": "Pets",
+      "story": [
+        {
+          "text": "Many people keep pets such as cats or dogs. It is **against the law** to treat a pet **cruelly** or to **neglect** it.",
+          "cards": [
+            "s-pet-law"
+          ]
+        },
+        {
+          "text": "In public places every dog must wear a **collar with the owner's name and address**, and the owner must **keep it under control** and **clean up after it**.",
+          "cards": [
+            "s-dog-collar",
+            "s-dog-owner"
+          ]
+        },
+        {
+          "text": "**Vets** (veterinary surgeons) give animals **vaccinations and medical treatment**; some charities help people who cannot afford a vet.",
+          "cards": [
+            "s-vets",
+            "s-vet-charities"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Dog's collar",
+          "Owner's name and address"
+        ],
+        [
+          "Vets",
+          "Vaccinations for animals"
+        ],
+        [
+          "Neglecting a pet",
+          "Against the law"
+        ],
+        [
+          "Dog owner in public",
+          "Cleans up after it"
+        ]
+      ]
+    }
+  ]
+}

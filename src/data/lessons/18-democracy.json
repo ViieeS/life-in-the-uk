@@ -1,0 +1,391 @@
+{
+  "id": "democracy",
+  "title": "Democracy and the constitution",
+  "lessons": [
+    {
+      "id": "democracy-before-reform",
+      "title": "Not yet a democracy",
+      "story": [
+        {
+          "text": "In a **democracy** the **whole adult population** has a say — either by voting directly or by choosing **representatives** to decide for them.",
+          "cards": [
+            "g-democracy-def"
+          ]
+        },
+        {
+          "when": "Turn of 19th c.",
+          "text": "Britain elects MPs, yet it is **not a democracy** as we know it. Only a small group may vote: **men over 21** who own a certain amount of **property**.",
+          "cards": [
+            "g-early-voters"
+          ]
+        },
+        {
+          "when": "19th century",
+          "text": "**The franchise** — how many people have the right to vote — grows through the century, and political parties begin to take ordinary men and women as members.",
+          "cards": [
+            "g-franchise"
+          ]
+        },
+        {
+          "when": "1830s–1840s",
+          "text": "The **Chartists** campaign for six changes: a vote for every man, **elections every year**, equal regions in the electoral system, **secret ballots**, the right of **any man to stand as an MP**, and **pay for MPs**.",
+          "cards": [
+            "g-chartists-when",
+            "g-chartists-demand",
+            "g-chartists-annual",
+            "g-chartists-paid"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Democracy",
+          "Whole adult population has a say"
+        ],
+        [
+          "Voters, turn of 19th c.",
+          "Men over 21 with property"
+        ],
+        [
+          "The franchise",
+          "Number with the right to vote"
+        ],
+        [
+          "Chartist elections",
+          "Every year"
+        ],
+        [
+          "Chartist campaign",
+          "1830s and 1840s"
+        ]
+      ]
+    },
+    {
+      "id": "democracy-votes-for-all",
+      "title": "From 1918 to votes at 18",
+      "story": [
+        {
+          "text": "In its day the Chartist campaign is seen as a **failure**, yet **by 1918 most of the six reforms** are in place. The vote now reaches **women over 30**.",
+          "cards": [
+            "g-chartists-outcome",
+            "g-women-30"
+          ]
+        },
+        {
+          "when": "1928",
+          "text": "Next, **men and women over 21** get the vote — women now vote at the same age as men.",
+          "cards": [
+            "g-equal-21",
+            "g-1928-what"
+          ]
+        },
+        {
+          "when": "1969",
+          "text": "The voting age falls to **18** for men and women. As the years go up, the age goes down: over 30, over 21, then 18.",
+          "cards": [
+            "g-voting-18",
+            "g-1969-what"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "1918",
+          "Women over 30 get the vote"
+        ],
+        [
+          "Men and women over 21",
+          "1928"
+        ],
+        [
+          "1969",
+          "Voting age cut to 18"
+        ],
+        [
+          "Chartists, at the time",
+          "Seen as a failure"
+        ]
+      ],
+      "order": [
+        "Chartists campaign for six reforms",
+        "Women over 30 get the vote",
+        "Men and women over 21 get the vote",
+        "Voting age lowered to 18"
+      ],
+      "orderWhen": {
+        "Chartists campaign for six reforms": "1830s–1840s",
+        "Women over 30 get the vote": "1918",
+        "Men and women over 21 get the vote": "1928",
+        "Voting age lowered to 18": "1969"
+      }
+    },
+    {
+      "id": "democracy-constitution",
+      "title": "An unwritten constitution",
+      "story": [
+        {
+          "text": "A **constitution** is the **set of principles** a country is governed by: the institutions that run it, the checks on their power, plus laws and conventions.",
+          "cards": [
+            "g-constitution-def"
+          ]
+        },
+        {
+          "text": "Britain's is called **unwritten**, because it sits in **no single document**. The main reason: unlike **America or France**, the UK has **never had a revolution** that replaced its system of government with a new one for good. Its key institutions grew over **hundreds of years**.",
+          "cards": [
+            "g-unwritten",
+            "g-unwritten-why",
+            "g-unwritten-contrast"
+          ]
+        },
+        {
+          "text": "Some people want one written document; others say an unwritten constitution gives **more flexibility and better government**.",
+          "cards": [
+            "g-unwritten-debate"
+          ]
+        },
+        {
+          "text": "The main parts of government: the **monarchy** and **Parliament**; the **Prime Minister** and **cabinet**; the courts, or **judiciary**; the **police**; the **civil service**; and **local government**. The **European Council** is not on that list.",
+          "cards": [
+            "g-institutions-eight",
+            "g-institutions",
+            "g-institutions-local",
+            "g-institutions-three"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "'Unwritten' constitution",
+          "In no single document"
+        ],
+        [
+          "America and France",
+          "Revolution, new system"
+        ],
+        [
+          "The judiciary",
+          "The courts"
+        ],
+        [
+          "Key UK institutions",
+          "Grew over centuries"
+        ]
+      ]
+    },
+    {
+      "id": "democracy-monarch-role",
+      "title": "The monarch reigns",
+      "story": [
+        {
+          "text": "The **head of state** is the monarch — today **King Charles III**. The UK is a **constitutional monarchy**: the monarch does **not rule**, but **appoints the government** the voters chose.",
+          "cards": [
+            "g-head-of-state",
+            "g-constitutional-monarchy"
+          ]
+        },
+        {
+          "text": "After an election the monarch asks the **leader of the party with the most MPs** — or the **leader of a coalition** — to be Prime Minister.",
+          "cards": [
+            "g-monarch-invites"
+          ]
+        },
+        {
+          "text": "At regular meetings with the PM, the monarch may **advise, warn and encourage**. The decisions on policy belong to the **Prime Minister and cabinet**.",
+          "cards": [
+            "g-monarch-pm",
+            "g-who-advises-pm",
+            "g-policy-decisions"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Head of state",
+          "King Charles III"
+        ],
+        [
+          "Party leader with most MPs",
+          "Invited to become PM"
+        ],
+        [
+          "The monarch at PM meetings",
+          "Advise, warn, encourage"
+        ],
+        [
+          "PM and cabinet",
+          "Decide government policy"
+        ]
+      ]
+    },
+    {
+      "id": "democracy-royal-family",
+      "title": "From Elizabeth to William",
+      "story": [
+        {
+          "when": "1952",
+          "text": "**Elizabeth II** becomes queen when her **father dies**.",
+          "cards": [
+            "g-elizabeth-reign"
+          ]
+        },
+        {
+          "when": "2012",
+          "text": "She celebrates her **Diamond Jubilee**: **60 years** as queen.",
+          "cards": [
+            "g-diamond-jubilee"
+          ]
+        },
+        {
+          "text": "She dies on **8 September 2022**. Her husband was **Prince Philip**; their eldest son is now **King Charles III**.",
+          "cards": [
+            "g-elizabeth-death",
+            "g-elizabeth-husband"
+          ]
+        },
+        {
+          "text": "The **heir apparent** is the King's elder son, **William, Prince of Wales** — 'Prince of Wales' being the heir apparent's title. Next come William's children in order of birth: **George, Charlotte, Louis**.",
+          "cards": [
+            "g-heir",
+            "g-prince-of-wales",
+            "g-william-children"
+          ]
+        },
+        {
+          "when": "2023",
+          "text": "The King's younger brother, **Prince Edward**, becomes **Duke of Edinburgh** on his **59th birthday**.",
+          "cards": [
+            "g-duke-edinburgh"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Diamond Jubilee",
+          "2012"
+        ],
+        [
+          "Elizabeth II's husband",
+          "Prince Philip"
+        ],
+        [
+          "Heir apparent",
+          "William"
+        ],
+        [
+          "Duke of Edinburgh since 2023",
+          "Prince Edward"
+        ]
+      ],
+      "order": [
+        "Elizabeth II's reign begins",
+        "Elizabeth II's Diamond Jubilee",
+        "Elizabeth II dies",
+        "Edward becomes Duke of Edinburgh"
+      ],
+      "orderWhen": {
+        "Elizabeth II's reign begins": "1952",
+        "Elizabeth II's Diamond Jubilee": "2012",
+        "Elizabeth II dies": "2022",
+        "Edward becomes Duke of Edinburgh": "2023"
+      }
+    },
+    {
+      "id": "democracy-monarch-duties",
+      "title": "The monarch's duties",
+      "story": [
+        {
+          "text": "Each year the monarch **opens the new parliamentary session** with a speech that sums up the **government's policies for the year ahead** — the monarch's voice, the government's plans.",
+          "cards": [
+            "g-opening-parliament",
+            "g-kings-speech"
+          ]
+        },
+        {
+          "text": "Every **Act of Parliament** is made in the **monarch's name**.",
+          "cards": [
+            "g-acts-name"
+          ]
+        },
+        {
+          "text": "To the rest of the world, the monarch represents the UK by **receiving ambassadors**, **entertaining visiting heads of state** and making **state visits**, in support of diplomatic and economic ties.",
+          "cards": [
+            "g-monarch-world"
+          ]
+        },
+        {
+          "text": "Prime Ministers and governments come and go; the monarch stays head of state, giving **stability and continuity** and a **focus for national identity**.",
+          "cards": [
+            "g-monarch-stability"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Monarch's opening speech",
+          "Policies for the year ahead"
+        ],
+        [
+          "Acts of Parliament",
+          "Made in the monarch's name"
+        ],
+        [
+          "State visits",
+          "Representing the UK abroad"
+        ],
+        [
+          "Stability and continuity",
+          "Monarch's role as PMs change"
+        ]
+      ]
+    },
+    {
+      "id": "democracy-anthem-oath",
+      "title": "Anthem and allegiance",
+      "story": [
+        {
+          "text": "The National Anthem is **God Save the King** (or Queen). Its first line: **'God save our gracious King!'**",
+          "cards": [
+            "g-anthem",
+            "g-anthem-first-line"
+          ]
+        },
+        {
+          "text": "You hear it at **important national occasions** and at events the **monarch or Royal Family** attend.",
+          "cards": [
+            "g-anthem-when"
+          ]
+        },
+        {
+          "text": "At the **citizenship ceremony**, new citizens pledge loyalty to **the King**, his heirs and successors.",
+          "cards": [
+            "g-citizen-oath"
+          ]
+        },
+        {
+          "text": "Same loyalty, two forms: the **oath** is sworn **by Almighty God**; the **affirmation** is a **solemn declaration** without God.",
+          "cards": [
+            "g-oath-affirm"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Oath of allegiance",
+          "Sworn by Almighty God"
+        ],
+        [
+          "Affirmation",
+          "Solemn declaration"
+        ],
+        [
+          "National Anthem",
+          "God Save the King"
+        ],
+        [
+          "King, heirs and successors",
+          "Who new citizens pledge to"
+        ]
+      ]
+    }
+  ]
+}

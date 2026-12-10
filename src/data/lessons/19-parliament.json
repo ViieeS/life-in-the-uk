@@ -1,0 +1,823 @@
+{
+  "id": "parliament",
+  "title": "Parliament and government",
+  "lessons": [
+    {
+      "id": "parliament-commons",
+      "title": "The House of Commons",
+      "story": [
+        {
+          "text": "The UK is a **parliamentary democracy**. It is divided into **constituencies**, small areas that each elect **one MP** at a General Election. All the elected **MPs (members of Parliament)** make up the House of Commons.",
+          "cards": [
+            "g-parl-democracy",
+            "g-constituency",
+            "g-commons-name"
+          ]
+        },
+        {
+          "text": "Most MPs belong to a party. Whichever party holds a **majority of MPs** forms the government.",
+          "cards": [
+            "g-majority-govt"
+          ]
+        },
+        {
+          "text": "Its members are **democratically elected**, so the Commons counts as the **more important** chamber. The Prime Minister and almost all the cabinet are MPs in the **House of Commons**.",
+          "cards": [
+            "g-commons-important",
+            "g-pm-commons"
+          ]
+        },
+        {
+          "text": "An MP represents **everyone in their constituency**, helps make new laws, debates big national issues and **scrutinises and comments on what the government does**.",
+          "cards": [
+            "g-mp-represents",
+            "g-mp-duties"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Members of the Commons",
+          "MPs"
+        ],
+        [
+          "Small area electing one MP",
+          "Constituency"
+        ],
+        [
+          "Majority party",
+          "Forms the government"
+        ],
+        [
+          "Democratic election",
+          "Why the Commons matters more"
+        ]
+      ]
+    },
+    {
+      "id": "parliament-lords-members",
+      "title": "Who sits in the Lords",
+      "story": [
+        {
+          "text": "Members of the House of Lords are **peers**. They are **not elected** by the people and **represent no constituency** — the reverse of MPs.",
+          "cards": [
+            "g-peers",
+            "g-peers-elected"
+          ]
+        },
+        {
+          "when": "Until 1958",
+          "text": "Every peer is **hereditary** (the title is inherited), a **senior judge** or a **Church of England bishop**.",
+          "cards": [
+            "g-pre-1958"
+          ]
+        },
+        {
+          "when": "1958",
+          "text": "The Prime Minister gains the power to nominate **life peers**: peers **for their own lifetime only**, usually people with an important career in politics, business, law or another profession.",
+          "cards": [
+            "g-life-peers-1958",
+            "g-life-peer-def"
+          ]
+        },
+        {
+          "text": "The **monarch appoints** life peers **on the PM's advice**. Other nominations are made by the **leaders of the other main parties** and, for non-party peers, by an **independent Appointments Commission**.",
+          "cards": [
+            "g-life-peers-appointed",
+            "g-lords-nominators"
+          ]
+        },
+        {
+          "when": "1999",
+          "text": "**Hereditary peers** lose their **automatic right** to attend. Under that arrangement they **elect a few of their number** to represent them. A 2026 Act later removes hereditary peerage as a basis for membership.",
+          "cards": [
+            "g-hereditary-1999",
+            "g-hereditary-now"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "1958",
+          "PM may nominate life peers"
+        ],
+        [
+          "1999",
+          "Automatic hereditary seats end"
+        ],
+        [
+          "The monarch",
+          "Formally appoints life peers"
+        ],
+        [
+          "Appointments Commission",
+          "Nominates non-party peers"
+        ]
+      ],
+      "order": [
+        "Peers: hereditary, judges or bishops",
+        "PM can nominate life peers",
+        "Hereditary peers lose automatic seat"
+      ],
+      "orderWhen": {
+        "Peers: hereditary, judges or bishops": "Until 1958",
+        "PM can nominate life peers": "1958",
+        "Hereditary peers lose automatic seat": "1999"
+      }
+    },
+    {
+      "id": "parliament-lords-role",
+      "title": "Lords check, Commons decide",
+      "story": [
+        {
+          "text": "Of the two Houses, the **Lords** is normally the **more independent of the government**.",
+          "cards": [
+            "g-lords-independent"
+          ]
+        },
+        {
+          "text": "It **checks laws the Commons has passed** and **suggests amendments**. It can also **propose new laws**, which MPs then discuss, and it holds the government to account.",
+          "cards": [
+            "g-lords-role",
+            "g-lords-propose"
+          ]
+        },
+        {
+          "text": "The elected **House of Commons** has powers to **overrule the Lords**, though it seldom uses them.",
+          "cards": [
+            "g-commons-overrule"
+          ]
+        },
+        {
+          "text": "No one sits in both Houses: a sitting, voting **member of the Lords cannot also be an MP**.",
+          "cards": [
+            "g-lords-stand"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "House of Lords",
+          "Usually more independent"
+        ],
+        [
+          "House of Commons",
+          "The elected House"
+        ],
+        [
+          "New laws proposed by peers",
+          "Discussed by MPs"
+        ],
+        [
+          "Power to overrule the Lords",
+          "Seldom used by the Commons"
+        ]
+      ]
+    },
+    {
+      "id": "parliament-speaker",
+      "title": "The Speaker",
+      "story": [
+        {
+          "text": "The **Speaker** chairs Commons debates and is the House's chief officer.",
+          "cards": [
+            "g-speaker-role"
+          ]
+        },
+        {
+          "text": "MPs pick the Speaker themselves, in a **secret ballot** — unlike life peers, whom the monarch appoints.",
+          "cards": [
+            "g-speaker-chosen"
+          ]
+        },
+        {
+          "text": "The Speaker is **neutral** and represents **no party**, yet remains an MP with a **constituency** and constituents' problems to deal with.",
+          "cards": [
+            "g-speaker-neutral"
+          ]
+        },
+        {
+          "text": "Keeping order includes making sure the **opposition** gets a **guaranteed amount of time** to debate issues of its choice. The Speaker also **represents Parliament on ceremonial occasions**.",
+          "cards": [
+            "g-speaker-opposition",
+            "g-speaker-ceremonial"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Secret ballot",
+          "How MPs choose the Speaker"
+        ],
+        [
+          "Commons debates",
+          "Chaired by the Speaker"
+        ],
+        [
+          "The opposition",
+          "Gets guaranteed debate time"
+        ],
+        [
+          "Ceremonial occasions",
+          "Speaker represents Parliament"
+        ]
+      ]
+    },
+    {
+      "id": "parliament-elections",
+      "title": "First past the post",
+      "story": [
+        {
+          "text": "There must be a **General Election** **at least every five years**. When an MP **dies or resigns**, their constituency holds a fresh election: a **by-election**.",
+          "cards": [
+            "g-ge-frequency",
+            "g-by-election"
+          ]
+        },
+        {
+          "text": "MPs are elected by **first past the post**: in each constituency, the **candidate with the most votes** wins.",
+          "cards": [
+            "g-fptp",
+            "g-fptp-def"
+          ]
+        },
+        {
+          "text": "Usually the party that wins a **majority of constituencies** forms the government. If **no party has a majority**, two parties may join together as a **coalition**.",
+          "cards": [
+            "g-coalition"
+          ]
+        },
+        {
+          "text": "European Parliament elections were held **every five years**, choosing **members of the European Parliament (MEPs)** by **proportional representation**: each party gets **seats in proportion to its total votes**.",
+          "cards": [
+            "g-mep-name",
+            "g-mep-every-five",
+            "g-mep-pr",
+            "g-pr-def"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Electing MPs",
+          "First past the post"
+        ],
+        [
+          "Electing MEPs",
+          "Proportional representation"
+        ],
+        [
+          "By-election",
+          "After an MP dies or resigns"
+        ],
+        [
+          "Coalition",
+          "Two parties governing together"
+        ]
+      ]
+    },
+    {
+      "id": "parliament-contact",
+      "title": "Reaching your MP",
+      "story": [
+        {
+          "text": "Every elected member has a duty to **serve and represent their constituents**. Contact details for your representatives are at your **local library** and on **www.parliament.uk**.",
+          "cards": [
+            "g-phone-book",
+            "g-contact-reps"
+          ]
+        },
+        {
+          "text": "You can write to or phone an MP at their **constituency office** or their **office in the House of Commons**.",
+          "cards": [
+            "g-mp-office"
+          ]
+        },
+        {
+          "text": "Many elected members hold regular local **surgeries**, where constituents come to talk to them **in person**. These are often advertised in the **local newspaper**.",
+          "cards": [
+            "g-surgeries"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Constituents",
+          "Whom elected members serve"
+        ],
+        [
+          "Local newspaper",
+          "Where surgeries are advertised"
+        ],
+        [
+          "An MP's two offices",
+          "Constituency and Commons"
+        ],
+        [
+          "Surgery",
+          "Meeting your MP in person"
+        ]
+      ]
+    },
+    {
+      "id": "parliament-pm-cabinet",
+      "title": "The PM and the cabinet",
+      "story": [
+        {
+          "text": "The **Prime Minister** is the **leader of the party in power** and **appoints the members of the cabinet**.",
+          "cards": [
+            "g-pm-def",
+            "g-pm-appoints"
+          ]
+        },
+        {
+          "text": "The PM's official home is **10 Downing Street**, in central London near Parliament; the country house outside London is **Chequers**.",
+          "cards": [
+            "g-downing",
+            "g-chequers"
+          ]
+        },
+        {
+          "text": "Between elections the PM can be changed if **MPs of the governing party decide so**, or if the **PM resigns**. A PM whose party loses a General Election usually resigns.",
+          "cards": [
+            "g-pm-change"
+          ]
+        },
+        {
+          "text": "The PM puts **about 20** senior MPs in charge of departments. These ministers form the **cabinet**, which usually **meets weekly** to make important policy decisions.",
+          "cards": [
+            "g-cabinet-size",
+            "g-cabinet-meets"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "10 Downing Street",
+          "PM's official home"
+        ],
+        [
+          "Chequers",
+          "PM's country house"
+        ],
+        [
+          "Size of the cabinet",
+          "About 20 ministers"
+        ],
+        [
+          "The Prime Minister",
+          "Appoints the cabinet"
+        ]
+      ]
+    },
+    {
+      "id": "parliament-ministers",
+      "title": "Who runs which department",
+      "story": [
+        {
+          "text": "Three cabinet posts to know: the **Chancellor of the Exchequer** for **the economy**; the **Home Secretary** for **crime, policing and immigration**; the **Foreign Secretary** for **relationships with foreign countries**.",
+          "cards": [
+            "g-chancellor",
+            "g-home-sec",
+            "g-foreign-sec",
+            "g-chancellor-rev",
+            "g-home-sec-rev"
+          ]
+        },
+        {
+          "text": "The other cabinet ministers, for subjects such as education, health and defence, are **Secretaries of State**. Below them, each department has **Ministers of State** and **Parliamentary Under-Secretaries of State**.",
+          "cards": [
+            "g-sec-of-state",
+            "g-junior-ministers"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Chancellor of the Exchequer",
+          "The economy"
+        ],
+        [
+          "Home Secretary",
+          "Crime, policing, immigration"
+        ],
+        [
+          "Foreign Secretary",
+          "Relations with other countries"
+        ],
+        [
+          "Ministers for health, defence",
+          "Secretaries of State"
+        ]
+      ]
+    },
+    {
+      "id": "parliament-opposition",
+      "title": "The opposition",
+      "story": [
+        {
+          "text": "The **largest party that is not in government** forms the official **opposition**.",
+          "cards": [
+            "g-opposition"
+          ]
+        },
+        {
+          "text": "The **leader of the opposition** points out the **government's failures and weaknesses**, notably at **Prime Minister's Questions**, held **every week** while Parliament sits. If the opposition wins the next General Election, its leader usually becomes PM.",
+          "cards": [
+            "g-leader-opposition",
+            "g-pmqs"
+          ]
+        },
+        {
+          "text": "The opposition leader **appoints senior opposition MPs** as **shadow ministers**. Together they form the **shadow cabinet**, which **challenges the government** and **puts forward alternative policies**.",
+          "cards": [
+            "g-shadow-cabinet-who",
+            "g-shadow-cabinet"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Official opposition",
+          "Biggest party out of power"
+        ],
+        [
+          "Leader of the opposition",
+          "Appoints shadow cabinet"
+        ],
+        [
+          "Prime Minister's Questions",
+          "Every week Parliament sits"
+        ],
+        [
+          "Shadow cabinet's role",
+          "Challenge the government"
+        ]
+      ]
+    },
+    {
+      "id": "parliament-parties",
+      "title": "Parties and pressure groups",
+      "story": [
+        {
+          "text": "The minimum age to stand as an MP is **18**, but winning is unlikely without a **major party's** nomination: the **Conservatives**, **Labour**, the **Liberal Democrats**, or a party for **Scottish, Welsh or Northern Irish** interests.",
+          "cards": [
+            "g-stand-age",
+            "g-main-parties"
+          ]
+        },
+        {
+          "text": "A few MPs belong to no main party. These **independents** usually represent an issue that matters in their constituency.",
+          "cards": [
+            "g-independents"
+          ]
+        },
+        {
+          "text": "Each main party holds **policy-making conferences every year**, and has branches in most constituencies.",
+          "cards": [
+            "g-party-conferences"
+          ]
+        },
+        {
+          "text": "**Pressure and lobby groups** try to **influence government policy**. The **CBI** speaks for **British business**; **Greenpeace** campaigns on the **environment**; **Liberty** on **human rights**.",
+          "cards": [
+            "g-pressure-groups",
+            "g-cbi",
+            "g-greenpeace",
+            "g-liberty"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "CBI",
+          "British business"
+        ],
+        [
+          "Greenpeace",
+          "The environment"
+        ],
+        [
+          "Liberty",
+          "Human rights"
+        ],
+        [
+          "Independents",
+          "Often focus on a local issue"
+        ],
+        [
+          "Party conferences",
+          "Every year"
+        ]
+      ]
+    },
+    {
+      "id": "parliament-civil-service",
+      "title": "The civil service",
+      "story": [
+        {
+          "text": "**Civil servants** help the government **develop and implement its policies**, and they **deliver public services**. They are accountable to **ministers**.",
+          "cards": [
+            "g-civil-service",
+            "g-civil-accountable"
+          ]
+        },
+        {
+          "text": "Unlike cabinet ministers, picked by the PM, civil servants are chosen **on merit** and are **politically neutral**. Their core values: **integrity, honesty, objectivity and impartiality**.",
+          "cards": [
+            "g-civil-neutral",
+            "g-civil-values"
+          ]
+        },
+        {
+          "text": "Some posts disqualify their holders from becoming an MP — among them posts held by **civil servants**, **members of the armed forces** and **police officers**. A conviction for **certain criminal offences** can disqualify you too.",
+          "cards": [
+            "g-stand-office",
+            "g-stand-criminal"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Merit",
+          "How civil servants are chosen"
+        ],
+        [
+          "Ministers",
+          "Civil servants answer to them"
+        ],
+        [
+          "Civil service core values",
+          "Integrity and impartiality"
+        ]
+      ]
+    },
+    {
+      "id": "parliament-local-government",
+      "title": "Councils and mayors",
+      "story": [
+        {
+          "text": "Towns, cities and rural areas are run by **democratically elected councils**, often called **local authorities**. Some areas have both district and county councils; most large towns and cities have one authority.",
+          "cards": [
+            "g-local-authorities"
+          ]
+        },
+        {
+          "text": "Councils are paid for by **money from central government** and by **local taxes**.",
+          "cards": [
+            "g-local-funding"
+          ]
+        },
+        {
+          "text": "Many councils appoint a **mayor** as their **ceremonial leader**; in some towns an elected mayor is the effective leader of the administration.",
+          "cards": [
+            "g-mayor"
+          ]
+        },
+        {
+          "text": "**London** has **33 local authorities**. The **Greater London Authority** and the **Mayor of London** coordinate policies across the capital.",
+          "cards": [
+            "g-london-33",
+            "g-gla"
+          ]
+        },
+        {
+          "text": "In most local authorities, councillors are elected **in May every year**.",
+          "cards": [
+            "g-local-elections"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "London's local authorities",
+          "33"
+        ],
+        [
+          "Most local elections",
+          "May"
+        ],
+        [
+          "A mayor, in many councils",
+          "Ceremonial leader"
+        ],
+        [
+          "Local taxes",
+          "Part of council funding"
+        ]
+      ]
+    },
+    {
+      "id": "parliament-who-votes",
+      "title": "Who can vote",
+      "story": [
+        {
+          "when": "1928",
+          "text": "From this year the UK has a **fully democratic** voting system — the year men and women over 21 got the vote.",
+          "cards": [
+            "g-fully-democratic"
+          ]
+        },
+        {
+          "when": "1969",
+          "text": "The voting age becomes **18**, as it still is for UK parliamentary elections.",
+          "cards": [
+            "g-voting-age"
+          ]
+        },
+        {
+          "text": "For UK Parliamentary elections the nationality rule covers **British** and **Irish** citizens and **qualifying Commonwealth citizens**; registration and other conditions apply too.",
+          "cards": [
+            "g-who-votes"
+          ]
+        },
+        {
+          "text": "Living in the UK does **not automatically** give every EU citizen a vote: it depends on **nationality**, the **election** and the **part of the UK**.",
+          "cards": [
+            "g-eu-vote"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "1928",
+          "Fully democratic voting"
+        ],
+        [
+          "1969",
+          "Voting age becomes 18"
+        ],
+        [
+          "Minimum age to stand as MP",
+          "18"
+        ],
+        [
+          "UK Parliament nationality rule",
+          "British, Irish, some Commonwealth"
+        ]
+      ]
+    },
+    {
+      "id": "parliament-register",
+      "title": "The electoral register",
+      "story": [
+        {
+          "text": "No name on the **electoral register**, no vote — in parliamentary, local or European elections alike.",
+          "cards": [
+            "g-electoral-register"
+          ]
+        },
+        {
+          "text": "To register, contact your local council's **electoral registration office**. Forms are available in **English, Welsh and some other languages**.",
+          "cards": [
+            "g-register-how",
+            "g-register-household"
+          ]
+        },
+        {
+          "text": "**Northern Ireland** uses **individual registration**: everyone entitled to vote fills in their own form, and stays on the register **as long as their personal details don't change**.",
+          "cards": [
+            "g-ni-individual",
+            "g-register-update"
+          ]
+        },
+        {
+          "text": "**Anyone** may look at the register, but **under supervision** — at the electoral registration office (in England and Wales, the council office), and at some libraries. The register is updated **every year**.",
+          "cards": [
+            "g-register-inspect",
+            "g-register-annual"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Anyone, under supervision",
+          "May inspect the register"
+        ],
+        [
+          "Northern Ireland's system",
+          "Individual registration"
+        ],
+        [
+          "Council registration office",
+          "Where you register to vote"
+        ],
+        [
+          "English, Welsh, others",
+          "Registration form languages"
+        ]
+      ]
+    },
+    {
+      "id": "parliament-polling-day",
+      "title": "Polling day",
+      "story": [
+        {
+          "text": "Before an election you are sent a **poll card**, telling you **where and when** to vote.",
+          "cards": [
+            "g-poll-card"
+          ]
+        },
+        {
+          "text": "You vote at a **polling station** — a **polling place** in Scotland — open from **7.00 am to 10.00 pm**. Before you get a ballot paper, staff check your **name and address**. In **Northern Ireland** you must show **photographic identification**.",
+          "cards": [
+            "g-polling-station",
+            "g-polling-hours",
+            "g-polling-name-address",
+            "g-ni-photo-id"
+          ]
+        },
+        {
+          "text": "You mark the ballot paper **privately** and decide for yourself: **no one can make you vote** for a particular candidate. Secret ballots were one of the Chartists' demands.",
+          "cards": [
+            "g-secret-ballot"
+          ]
+        },
+        {
+          "text": "Hard to reach the polling station? Register for a **postal ballot**: the paper is sent to your home, and you post it back.",
+          "cards": [
+            "g-postal-ballot"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "7.00 am to 10.00 pm",
+          "Polling station hours"
+        ],
+        [
+          "Poll card",
+          "Tells you where to vote"
+        ],
+        [
+          "Postal ballot",
+          "Paper sent to your home"
+        ],
+        [
+          "Secret ballot",
+          "A Chartist demand"
+        ],
+        [
+          "Photo ID",
+          "Shown at NI polling stations"
+        ]
+      ]
+    },
+    {
+      "id": "parliament-in-public",
+      "title": "Parliament in public",
+      "story": [
+        {
+          "text": "Parliament's proceedings go out on **television** and appear in official reports, **Hansard**, kept in **large libraries** and at **www.parliament.uk**.",
+          "cards": [
+            "g-parliament-tv",
+            "g-hansard",
+            "g-hansard-where"
+          ]
+        },
+        {
+          "text": "Or watch from the public galleries in the Palace of Westminster: **write to your MP for tickets**, or **queue on the day** at the public entrance. **It costs nothing to go in**.",
+          "cards": [
+            "g-visit-parliament",
+            "g-parliament-free"
+          ]
+        },
+        {
+          "text": "Commons queues can mean waiting at least one to two hours; the **House of Lords** is usually **easier to get into**.",
+          "cards": [
+            "g-lords-easier"
+          ]
+        },
+        {
+          "text": "The UK has a **free press**: newspapers are **free from government control**, and some owners and editors run campaigns. But by law **radio and television** must cover the parties in a **balanced** way.",
+          "cards": [
+            "g-free-press",
+            "g-balanced"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Official reports of Parliament",
+          "Hansard"
+        ],
+        [
+          "Radio and television",
+          "Balanced by law"
+        ],
+        [
+          "Newspapers",
+          "Free from government control"
+        ],
+        [
+          "House of Lords",
+          "Usually easier to get into"
+        ],
+        [
+          "Cost to watch debates",
+          "Nothing"
+        ]
+      ]
+    }
+  ]
+}

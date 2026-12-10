@@ -1,0 +1,213 @@
+{
+  "id": "places",
+  "title": "Places of interest",
+  "lessons": [
+    {
+      "id": "places-parks-trust",
+      "title": "Parks and the Trust",
+      "story": [
+        {
+          "text": "England, Wales and Scotland have **15 national parks**: **protected countryside** that **everyone can visit**, and where people also **live and work**.",
+          "cards": [
+            "s-national-parks-count",
+            "s-national-parks-what"
+          ]
+        },
+        {
+          "text": "Two charities keep much of the countryside and many places of interest open: the **National Trust**, covering England, Wales and Northern Ireland, and its Scottish counterpart, the National Trust for Scotland. They preserve important **buildings**, **coastline** and **countryside**.",
+          "cards": [
+            "s-national-trust"
+          ]
+        },
+        {
+          "text": "**Three** volunteers found the National Trust in **1895**. The handbook counts **more than 61,000** volunteers helping to run it.",
+          "cards": [
+            "s-national-trust-1895",
+            "s-national-trust-founders",
+            "s-national-trust-volunteers"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "National parks",
+          "15"
+        ],
+        [
+          "1895",
+          "National Trust founded"
+        ],
+        [
+          "National Trust founders",
+          "Three"
+        ],
+        [
+          "National Trust volunteers",
+          "More than 61,000"
+        ]
+      ]
+    },
+    {
+      "id": "places-london",
+      "title": "London landmarks",
+      "story": [
+        {
+          "text": "'**Big Ben**' is a nickname: it belongs to the **great bell** of the clock at the **Houses of Parliament**, though many people use it for the clock too. The clock is **over 150 years old**.",
+          "cards": [
+            "s-big-ben",
+            "s-big-ben-age"
+          ]
+        },
+        {
+          "when": "2012",
+          "text": "Its clock tower is called **Elizabeth Tower**, in honour of Queen Elizabeth II's **Diamond Jubilee** in **2012**.",
+          "cards": [
+            "s-elizabeth-tower"
+          ]
+        },
+        {
+          "text": "On the **southern bank** of the **Thames** stands the **London Eye**, a Ferris wheel **135 metres** (443 feet) tall. It was built for the UK's celebration of the **new millennium** and is still part of New Year celebrations.",
+          "cards": [
+            "s-london-eye",
+            "s-london-eye-height",
+            "s-london-eye-why"
+          ]
+        },
+        {
+          "text": "**William the Conqueror**, king from 1066, first builds the **Tower of London**. Tours are led by the **Yeoman Warders**, also called **Beefeaters**, and visitors can see the **Crown Jewels** there.",
+          "cards": [
+            "s-tower-built",
+            "s-beefeaters",
+            "s-crown-jewels",
+            "s-beefeaters-where"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Big Ben",
+          "The great bell"
+        ],
+        [
+          "Elizabeth Tower",
+          "Diamond Jubilee, 2012"
+        ],
+        [
+          "London Eye",
+          "135 metres tall"
+        ],
+        [
+          "Beefeaters",
+          "Tower of London"
+        ]
+      ],
+      "order": [
+        "Tower of London first built",
+        "London Eye, for the new millennium",
+        "Clock tower named Elizabeth Tower"
+      ],
+      "orderWhen": {
+        "Clock tower named Elizabeth Tower": "2012"
+      }
+    },
+    {
+      "id": "places-beyond-london",
+      "title": "Beyond London",
+      "story": [
+        {
+          "text": "In **Cornwall**, in the south west of England, the **Eden Project** has **biomes**, like giant greenhouses, holding plants from all over the world. It is also a charity running environmental and social projects internationally.",
+          "cards": [
+            "s-eden",
+            "s-eden-what"
+          ]
+        },
+        {
+          "text": "In Scotland, **Edinburgh Castle** dominates the city's skyline; its history goes back to the early Middle Ages. Its keeper is **Historic Scotland**, a **Scottish government agency**, not a charity like the National Trust for Scotland.",
+          "cards": [
+            "s-edinburgh-castle"
+          ]
+        },
+        {
+          "text": "On the **north-east coast** of **Northern Ireland** lies the **Giant's Causeway**: **columns** of **volcanic lava**, formed about **50 million years** ago. Many legends tell how it was made.",
+          "cards": [
+            "s-giants-causeway",
+            "s-causeway-what",
+            "s-causeway-age"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Eden Project",
+          "Cornwall"
+        ],
+        [
+          "Edinburgh Castle",
+          "Historic Scotland"
+        ],
+        [
+          "Giant's Causeway",
+          "Volcanic lava columns"
+        ]
+      ]
+    },
+    {
+      "id": "places-national-parks",
+      "title": "Three national parks",
+      "story": [
+        {
+          "text": "In the **west of Scotland**, **Loch Lomond and the Trossachs** National Park covers **720 square miles**. Probably its best-known part, **Loch Lomond**, is mainland Britain's **largest expanse of fresh water**.",
+          "cards": [
+            "s-loch-lomond-park",
+            "s-loch-lomond-size",
+            "s-loch-lomond"
+          ]
+        },
+        {
+          "text": "In **North Wales**, **Snowdonia** covers **838 square miles**. Its best-known landmark is **Snowdon**, the **highest mountain in Wales**.",
+          "cards": [
+            "s-snowdonia",
+            "s-snowdonia-size",
+            "s-snowdon"
+          ]
+        },
+        {
+          "text": "England's **largest** national park is the **Lake District**, famous for lakes and mountains. The handbook gives its area as **885 square miles**.",
+          "cards": [
+            "s-lake-district",
+            "s-lake-district-size"
+          ]
+        },
+        {
+          "text": "Its biggest stretch of water is **Windermere**, not to be confused with Loch Lomond in Scotland. In **2007**, **Wastwater** won a TV viewers' vote for Britain's favourite view.",
+          "cards": [
+            "s-windermere",
+            "s-wastwater"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Loch Lomond and the Trossachs",
+          "720 square miles"
+        ],
+        [
+          "Snowdonia",
+          "838 square miles"
+        ],
+        [
+          "Lake District",
+          "885 square miles"
+        ],
+        [
+          "Snowdon",
+          "Highest mountain in Wales"
+        ],
+        [
+          "Wastwater",
+          "Favourite view, 2007"
+        ]
+      ]
+    }
+  ]
+}

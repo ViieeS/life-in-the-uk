@@ -1,0 +1,443 @@
+{
+  "id": "art-design",
+  "title": "Art, architecture and design",
+  "lessons": [
+    {
+      "id": "art-design-galleries",
+      "title": "Galleries and the Turner Prize",
+      "story": [
+        {
+          "when": "Middle Ages",
+          "text": "Most art of the Middle Ages has a **religious theme**: wall paintings in churches, pictures in religious books. Much of it is lost after the Protestant Reformation.",
+          "cards": [
+            "s-medieval-art"
+          ]
+        },
+        {
+          "when": "16th–17th century",
+          "text": "Many painters at work in Britain are from abroad, such as **Hans Holbein** and **Sir Anthony Van Dyck**. British portrait and landscape painters become well known from the 18th century on.",
+          "cards": [
+            "s-foreign-painters"
+          ]
+        },
+        {
+          "text": "British and international art hangs in galleries across the UK. In **London**: the National Gallery, Tate Britain and Tate Modern. In Cardiff: the **National Museum**. In **Edinburgh**: the National Gallery of Scotland.",
+          "cards": [
+            "s-galleries-london",
+            "s-national-museum-cardiff",
+            "s-nat-gallery-scotland"
+          ]
+        },
+        {
+          "when": "1984",
+          "text": "The **Turner Prize** is set up in **1984** to celebrate **contemporary art**. It carries the name of Joseph Turner and counts among Europe's most prestigious visual art awards.",
+          "cards": [
+            "s-turner-prize",
+            "s-turner-prize-year"
+          ]
+        },
+        {
+          "text": "Each year four works make the shortlist. In the handbook they go on show at **Tate Britain** before the winner is announced. Past winners include **Damien Hirst** and Richard Wright.",
+          "cards": [
+            "s-turner-prize-show",
+            "s-turner-prize-winners"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Tate Modern",
+          "London"
+        ],
+        [
+          "National Museum",
+          "Cardiff"
+        ],
+        [
+          "National Gallery of Scotland",
+          "Edinburgh"
+        ],
+        [
+          "Turner Prize",
+          "Contemporary art, since 1984"
+        ],
+        [
+          "Holbein and Van Dyck",
+          "Painters from abroad"
+        ]
+      ]
+    },
+    {
+      "id": "art-design-landscapes",
+      "title": "Portraits and landscapes",
+      "story": [
+        {
+          "when": "1727–88",
+          "text": "**Thomas Gainsborough** paints portraits, often placing his sitters in **country or garden scenery**.",
+          "cards": [
+            "s-gainsborough"
+          ]
+        },
+        {
+          "when": "1744–96",
+          "text": "In Scotland, **David Allan** is best known for portraits; **The Origin of Painting** is one of his most famous works.",
+          "cards": [
+            "s-david-allan"
+          ]
+        },
+        {
+          "when": "1775–1851",
+          "text": "**Joseph Turner** paints landscapes in a modern style and is seen as the artist who **raised the profile of landscape painting**. Yes, the Turner of the Turner Prize.",
+          "cards": [
+            "s-turner"
+          ]
+        },
+        {
+          "when": "1776–1837",
+          "text": "Born a year after Turner, **John Constable** is a landscape painter too, most famous for **Dedham Vale** in the east of England, on the **Suffolk–Essex border**.",
+          "cards": [
+            "s-constable",
+            "s-dedham"
+          ]
+        },
+        {
+          "when": "late 19th century",
+          "text": "In the second half of the 19th century the **Pre-Raphaelites** paint detailed **religious or literary** scenes in **bright colours**. The group: **Holman Hunt**, **Dante Gabriel Rossetti** and **Sir John Millais**.",
+          "cards": [
+            "s-pre-raphaelites",
+            "s-pre-raph-members"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Gainsborough",
+          "Portraits in country scenery"
+        ],
+        [
+          "David Allan",
+          "The Origin of Painting"
+        ],
+        [
+          "Constable",
+          "Dedham Vale"
+        ],
+        [
+          "Turner",
+          "Raised landscape's profile"
+        ],
+        [
+          "Rossetti",
+          "Pre-Raphaelites"
+        ]
+      ],
+      "order": [
+        "Thomas Gainsborough",
+        "David Allan",
+        "Joseph Turner",
+        "John Constable"
+      ],
+      "orderWhen": {
+        "Thomas Gainsborough": "1727–88",
+        "David Allan": "1744–96",
+        "Joseph Turner": "1775–1851",
+        "John Constable": "1776–1837"
+      }
+    },
+    {
+      "id": "art-design-modern-art",
+      "title": "Sculpture to pop art",
+      "story": [
+        {
+          "when": "1856–1941",
+          "text": "**Sir John Lavery**, from Northern Ireland, is a very successful portrait painter whose work includes the **Royal Family**. Not Sir John Millais, the Pre-Raphaelite.",
+          "cards": [
+            "s-lavery"
+          ]
+        },
+        {
+          "when": "1898–1986",
+          "text": "**Henry Moore**, an English sculptor and artist, is best known for **large bronze abstract sculptures**.",
+          "cards": [
+            "s-henry-moore"
+          ]
+        },
+        {
+          "when": "1914–91",
+          "text": "The Welsh artist **John Petts** is best known for **engravings and stained glass**.",
+          "cards": [
+            "s-petts"
+          ]
+        },
+        {
+          "when": "1922–2011",
+          "text": "**Lucian Freud**, a **German-born** British artist, is best known for his **portraits**.",
+          "cards": [
+            "s-freud"
+          ]
+        },
+        {
+          "when": "born 1937",
+          "text": "**David Hockney** is an important part of the **pop art** movement of the **1960s** and is still influential today.",
+          "cards": [
+            "s-hockney"
+          ]
+        },
+        {
+          "text": "Four nations, four artists: **Allan** the Scottish portrait painter, **Lavery** the Northern Irish one, **Petts** the Welsh artist, **Moore** the English sculptor.",
+          "cards": []
+        }
+      ],
+      "match": [
+        [
+          "Sir John Lavery",
+          "Royal Family portraits"
+        ],
+        [
+          "Henry Moore",
+          "Bronze abstract sculpture"
+        ],
+        [
+          "John Petts",
+          "Stained glass"
+        ],
+        [
+          "Lucian Freud",
+          "German-born British artist"
+        ],
+        [
+          "David Hockney",
+          "1960s pop art"
+        ]
+      ],
+      "order": [
+        "Sir John Lavery",
+        "Henry Moore",
+        "John Petts",
+        "Lucian Freud",
+        "David Hockney"
+      ],
+      "orderWhen": {
+        "Sir John Lavery": "1856–1941",
+        "Henry Moore": "1898–1986",
+        "John Petts": "1914–91",
+        "Lucian Freud": "1922–2011",
+        "David Hockney": "1937–"
+      }
+    },
+    {
+      "id": "art-design-buildings",
+      "title": "From keeps to gothic",
+      "story": [
+        {
+          "when": "Middle Ages",
+          "text": "Great cathedrals rise, and many still stand: **Durham**, **Lincoln**, **Canterbury** and **Salisbury**. The Tower of London's **White Tower** is a **Norman castle keep**, built on William the Conqueror's orders.",
+          "cards": [
+            "s-medieval-cathedrals",
+            "s-white-tower"
+          ]
+        },
+        {
+          "text": "As the countryside grows calmer and landowners grow richer, the wealthy build grander homes, great country houses such as **Hardwick Hall** in **Derbyshire**.",
+          "cards": [
+            "s-hardwick"
+          ]
+        },
+        {
+          "when": "17th century",
+          "text": "**Inigo Jones** draws on classical architecture for the **Queen's House at Greenwich** and the **Banqueting House** in Whitehall.",
+          "cards": [
+            "s-inigo-jones"
+          ]
+        },
+        {
+          "when": "late 17th century",
+          "text": "Later that century **Sir Christopher Wren** helps shape **a British version of the ornate styles** popular in Europe; the new **St Paul's Cathedral** is one example.",
+          "cards": [
+            "s-wren-style"
+          ]
+        },
+        {
+          "when": "18th century",
+          "text": "Designs turn simpler. The Scottish architect **Robert Adam** designs the house and its **inside decoration** alike, as at **Dumfries House**. His ideas influence architects in **Bath**, where the **Royal Crescent** is built.",
+          "cards": [
+            "s-robert-adam",
+            "s-bath"
+          ]
+        },
+        {
+          "when": "19th century",
+          "text": "The medieval **gothic** style comes back. Growing cities get gothic public buildings: the **Houses of Parliament**, **St Pancras Station**, and the town halls of Manchester and Sheffield.",
+          "cards": [
+            "s-gothic-19c",
+            "s-gothic-buildings"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "White Tower",
+          "Norman castle keep"
+        ],
+        [
+          "Hardwick Hall",
+          "Derbyshire"
+        ],
+        [
+          "Inigo Jones",
+          "Queen's House, Greenwich"
+        ],
+        [
+          "Christopher Wren",
+          "New St Paul's Cathedral"
+        ],
+        [
+          "Robert Adam",
+          "Dumfries House"
+        ]
+      ],
+      "order": [
+        "Durham Cathedral",
+        "Queen's House, Greenwich",
+        "New St Paul's Cathedral",
+        "Dumfries House",
+        "St Pancras Station"
+      ],
+      "orderWhen": {
+        "Durham Cathedral": "Middle Ages",
+        "Queen's House, Greenwich": "17th century",
+        "New St Paul's Cathedral": "17th century",
+        "Dumfries House": "18th century",
+        "St Pancras Station": "19th century"
+      }
+    },
+    {
+      "id": "art-design-lutyens-gardens",
+      "title": "Lutyens and the gardens",
+      "story": [
+        {
+          "when": "18th century",
+          "text": "Garden design and landscaping have their own masters. **Lancelot 'Capability' Brown** lays out the grounds of country houses so the land **looks natural**, with grass, trees and lakes. He often says a place has **'capabilities'**.",
+          "cards": [
+            "s-capability",
+            "s-capability-why"
+          ]
+        },
+        {
+          "when": "20th century",
+          "text": "**Sir Edwin Lutyens** has influence across the British Empire. He designs **New Delhi** as the seat of government in India.",
+          "cards": [
+            "s-lutyens-delhi"
+          ]
+        },
+        {
+          "when": "after WWI",
+          "text": "He designs many war memorials around the world, among them the **Cenotaph**, a **war memorial in Whitehall** where the annual Remembrance service is held. Whitehall's Banqueting House is Inigo Jones's, not his.",
+          "cards": [
+            "s-cenotaph-architect",
+            "s-cenotaph"
+          ]
+        },
+        {
+          "text": "Later, **Gertrude Jekyll** often works with **Lutyens**, designing **colourful gardens** around the houses he designs.",
+          "cards": [
+            "s-jekyll"
+          ]
+        },
+        {
+          "text": "Gardens are still an important part of UK homes. Every year the **Chelsea Flower Show** puts on **garden design** from Britain and around the world.",
+          "cards": [
+            "s-chelsea"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Lutyens",
+          "New Delhi"
+        ],
+        [
+          "Inigo Jones",
+          "Banqueting House"
+        ],
+        [
+          "Capability Brown",
+          "Grounds that look natural"
+        ],
+        [
+          "Gertrude Jekyll",
+          "Gardens with Lutyens"
+        ],
+        [
+          "Chelsea Flower Show",
+          "Garden design, UK and world"
+        ]
+      ]
+    },
+    {
+      "id": "art-design-designers",
+      "title": "Architects and designers",
+      "story": [
+        {
+          "text": "The handbook names **Sir Norman Foster**, **Lord (Richard) Rogers** and **Dame Zaha Hadid** as modern British architects with **major projects** in the UK and around the world.",
+          "cards": [
+            "s-modern-architects"
+          ]
+        },
+        {
+          "when": "18th century",
+          "text": "Britain has many **great designers**. One is **Thomas Chippendale**, who designs **furniture** in the 18th century.",
+          "cards": [
+            "s-chippendale",
+            "s-designers-common"
+          ]
+        },
+        {
+          "text": "**Clarice Cliff** designs **Art Deco ceramics**.",
+          "cards": [
+            "s-clarice-cliff"
+          ]
+        },
+        {
+          "when": "20th century",
+          "text": "**Sir Terence Conran** is a **20th-century interior designer**.",
+          "cards": [
+            "s-conran"
+          ]
+        },
+        {
+          "text": "In fashion, leading names of recent years are **Mary Quant**, **Alexander McQueen** and **Vivienne Westwood**.",
+          "cards": [
+            "s-fashion"
+          ]
+        },
+        {
+          "text": "Three trios, kept apart: Foster, Rogers, Hadid for **architecture**; Chippendale, Cliff, Conran for **design**; Quant, McQueen, Westwood for **fashion**.",
+          "cards": []
+        }
+      ],
+      "match": [
+        [
+          "Chippendale",
+          "Furniture"
+        ],
+        [
+          "Clarice Cliff",
+          "Art Deco ceramics"
+        ],
+        [
+          "Terence Conran",
+          "Interior design"
+        ],
+        [
+          "Zaha Hadid",
+          "Architecture"
+        ],
+        [
+          "Vivienne Westwood",
+          "Fashion"
+        ]
+      ]
+    }
+  ]
+}

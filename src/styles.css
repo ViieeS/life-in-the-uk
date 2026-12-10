@@ -1,0 +1,657 @@
+:root {
+  --bg: #f7f7f5;
+  --fg: #1b1b1b;
+  --muted: #6b6b6b;
+  --card: #ffffff;
+  --line: #e2e2dd;
+  --accent: #1d3557;
+  --again: #c0392b;
+  --hard: #d68910;
+  --good: #1e8449;
+  --hook-bg: #fff7e0;
+  /* Text on a solid --good fill. */
+  --on-fill: #fff;
+  --gold: #a87400;
+  color-scheme: light dark;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121212;
+    --fg: #ececec;
+    --muted: #9a9a9a;
+    --card: #1e1e1e;
+    --line: #333;
+    --accent: #7fb3e6;
+    --hook-bg: #3a3220;
+    --gold: #e6be55;
+    --good: #4cc27a;
+    --again: #ff6b5e;
+    --on-fill: #121212;
+  }
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); }
+/* iOS rubber-bands even a page that fits the screen; an app shell shouldn't move. A page that scrolls keeps the
+   bounce, which is what says it reached the end. `fits` is set in main.tsx. */
+html.fits, html.fits body { overscroll-behavior: none; }
+/* No double-tap zoom on iOS, which ignores `user-scalable=no`; pinch is cancelled in main.tsx. */
+html { touch-action: manipulation; }
+
+.app { min-height: 100dvh; display: flex; flex-direction: column; }
+main {
+  flex: 1;
+  padding: calc(env(safe-area-inset-top) + 16px) 16px 96px;
+  max-width: 640px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  background: var(--card);
+  border-top: 1px solid var(--line);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+nav button {
+  flex: 1;
+  border: 0;
+  background: none;
+  padding: 8px 2px 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  font-size: 11px;
+  color: var(--muted);
+}
+/* Floats just above the tab bar; tapping it reloads into the downloaded version. */
+.update, .updated {
+  position: fixed;
+  left: 50%;
+  bottom: calc(54px + env(safe-area-inset-bottom) + 12px);
+  transform: translateX(-50%);
+  width: auto;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--good);
+  color: var(--on-fill);
+  font-weight: 600;
+  white-space: nowrap;
+  box-shadow: 0 4px 16px rgb(0 0 0 / 0.2);
+  z-index: 10;
+}
+.app:has(.lesson, .exam-run) .update { display: none; }
+/* A notice, not an action: quieter than the update button, and it fades out by itself (App.tsx). */
+.updated {
+  background: var(--card);
+  color: var(--fg);
+  border: 1px solid var(--line);
+  font-weight: 500;
+  font-size: 14px;
+  animation: updated-in 0.3s ease-out;
+}
+@keyframes updated-in { from { opacity: 0; transform: translate(-50%, 8px); } }
+nav button.active { color: var(--accent); font-weight: 600; }
+
+button, .button {
+  font: inherit;
+  font-size: 16px;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--fg);
+  cursor: pointer;
+  text-align: center;
+}
+button.primary { background: var(--accent); color: var(--bg); border: 0; width: 100%; font-weight: 600; }
+/* Check before enough is picked, Send before anything is typed: visibly not ready yet. */
+button.primary:disabled { opacity: 0.4; cursor: default; }
+button.secondary { width: 100%; }
+button.link { border: 0; background: none; color: var(--muted); font-size: 14px; width: 100%; }
+button.active { border-color: var(--accent); color: var(--accent); font-weight: 600; }
+
+.meta { color: var(--muted); font-size: 14px; margin: 0 0 12px; }
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+/* Clipped to zero height rather than display:none, so the map embed initialises at its real size
+   and the hidden box adds no scroll height. */
+.card .media.preload { height: 0; overflow: hidden; visibility: hidden; }
+/* The question stays put on reveal, so only what appears below it moves in, top to bottom.
+   `both` keeps the later blocks hidden during their delay. */
+.card.revealed :is(.answer, .hook, .media, .asked-note, .ref, .draft) { animation: reveal 0.2s ease-out both; }
+.card.revealed .hook { animation-delay: 50ms; }
+.card.revealed .media { animation-delay: 100ms; }
+.card.revealed :is(.asked-note, .ref, .draft) { animation-delay: 150ms; }
+@keyframes reveal { from { opacity: 0; transform: translateY(8px); } }
+.card .choices-list li { transition: color 0.2s ease-out; }
+@media (prefers-reduced-motion: reduce) {
+  .card.revealed :is(.answer, .hook, .media, .asked-note, .ref, .draft) { animation: none; }
+  .card .choices-list li { transition: none; }
+}
+.card .topic { color: var(--muted); font-size: 13px; margin: 0 0 8px; }
+/* Skip stays as quiet as the mark it follows; the padding, taken back by the margin, makes it a tap target. */
+.card .topic .skip { width: auto; margin: -10px -8px -10px 2px; padding: 10px 8px; border: 0; background: none; color: var(--muted); font: inherit; text-decoration: underline; text-underline-offset: 2px; }
+/* A band across the top-left corner, inside the rounded edge and clear of the topic text, so it needs no clipping. */
+.card .ribbon { position: absolute; top: -1px; left: -1px; width: 40px; height: 40px; clip-path: polygon(33% 0, 75% 0, 0 75%, 0 33%); pointer-events: none; }
+.card .ribbon.nearby { background: var(--hard); }
+.card .ribbon:is(.unseen, .unlikely) { background: var(--again); }
+/* The ribbon's meaning, after the answer; the swatch ties the words to the colour. */
+.card .asked-note { color: var(--muted); font-size: 12px; margin: 8px 0 0; display: flex; align-items: center; gap: 6px; }
+.card .asked-note::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: 2px; }
+.card .asked-note.nearby::before { background: var(--hard); }
+.card .asked-note:is(.unseen, .unlikely)::before { background: var(--again); }
+.card h2 { font-size: 21px; line-height: 1.35; margin: 0; }
+.card .prompt { color: var(--muted); font-size: 14px; margin: 16px 0 0; }
+.card .answer { font-size: 22px; font-weight: 700; color: var(--accent); margin: 16px 0 12px; }
+.card .hook { display: flow-root; background: var(--hook-bg); border-radius: 10px; padding: 12px; margin: 0; line-height: 1.4; }
+/* 文A in the hint's corner, in the text's own colour: a 32px circle drawn, a 44px tap target. Pressed: a grey circle,
+   and the icon stays monochrome. */
+.card .hook .translate { float: right; display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; margin: -4px -4px 4px 8px; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--fg); cursor: pointer; position: relative; }
+.card .hook .translate::before { content: ""; position: absolute; inset: -6px; }
+.card .hook .translate svg { width: 20px; height: 20px; }
+.card .hook .translate.on { background: color-mix(in srgb, var(--fg) 12%, transparent); }
+.card .hook .translate:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.card .choices-list { margin: 14px 0 12px; padding-left: 22px; font-size: 17px; line-height: 1.4; }
+.card .choices-list li + li { margin-top: 6px; }
+.card .choices-list .correct { color: var(--good); font-weight: 700; }
+.card .choices-list .wrong { color: var(--muted); }
+.card .media-map { margin: 12px 0 0; }
+.card .media-map iframe { display: block; width: 100%; height: 220px; border: 0; border-radius: 10px; background: var(--line); }
+.card .map-frame { position: relative; }
+.card .map-photo { position: absolute; top: 8px; right: 8px; width: 88px; height: 66px; padding: 0; border: 2px solid #fff; border-radius: 8px; overflow: hidden; background: var(--line); box-shadow: 0 1px 4px rgb(0 0 0 / 0.35); cursor: zoom-in; }
+.card .map-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; }
+/* One scrolling row: wrapped chips of uneven height looked broken. A chip is capped below the card width so a
+   long title ends in an ellipsis and the next chip shows at the edge, which is what says the row scrolls. */
+.card .chips { display: flex; gap: 6px; margin: 0 0 8px; overflow-x: auto; scrollbar-width: none; }
+.card .chips button { flex: none; max-width: 80%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding: 5px 10px; border: 1px solid var(--line); border-radius: 999px; background: none; font: inherit; font-size: 13px; color: inherit; text-decoration: none; }
+.card .chips button.active { border-color: var(--accent); color: var(--accent); }
+.card .media-gallery { display: flex; gap: 8px; overflow-x: auto; margin: 12px 0 0; scroll-snap-type: x mandatory; }
+.card .media-gallery figure { flex: 0 0 auto; max-width: 85%; margin: 0; scroll-snap-align: start; }
+.card .media-gallery img { display: block; width: 220px; height: 160px; max-width: 100%; object-fit: cover; object-position: 50% 25%; border-radius: 10px; background: var(--line); }
+/* A lone picture (often a map) is shown whole at its own proportions; cropping it to the strip cut the map's edges. */
+.card .media-gallery figure:only-child { max-width: 100%; }
+.card .media-gallery figure:only-child img { width: auto; height: auto; max-height: 320px; object-fit: contain; }
+/* Logos, flags and maps come from Wikimedia as rendered SVGs with a transparent ground, often drawn in black: on a
+   dark ground they vanish. A light ground under them; photos are opaque and keep theirs. */
+@media (prefers-color-scheme: dark) { .card .media-gallery img[src*=".svg."] { background: #f2f2f2; } }
+.card .media-gallery figcaption { font-size: 12px; margin-top: 4px; }
+.card .media-gallery button.zoom { display: block; width: auto; max-width: 100%; padding: 0; border: 0; border-radius: 10px; background: none; cursor: zoom-in; }
+.card .media-gallery figcaption a, .card .media-audio a { color: var(--muted); }
+.card .media-audio { margin: 12px 0 0; font-size: 13px; }
+.card .media-audio audio { display: block; width: 100%; margin-bottom: 4px; }
+/* Every ref is a handbook section, so the book icon replaces the words. */
+.card .ref { color: var(--muted); font-size: 12px; margin: 8px 0 0; display: flex; align-items: center; gap: 4px; }
+.card .ref svg { width: 14px; height: 14px; flex: none; }
+/* A glossary term reads as a word of its sentence; the dotted underline is what says it opens. */
+button.term { display: inline; padding: 0; border: 0; border-radius: 0; background: none; font: inherit; color: inherit; text-align: inherit; text-decoration: underline dotted; text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+button.term:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+/* The dialog sits inside the sentence it explains, so it would inherit that text's look: bold, italic, a hint's
+   line-height. */
+.term-tip { font-weight: normal; font-style: normal; line-height: 1.45; text-align: start; }
+.term-tip .ref { color: var(--muted); font-size: 12px; display: flex; align-items: center; gap: 4px; }
+.term-tip .ref svg { width: 14px; height: 14px; flex: none; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.card .media-player { margin: 12px 0 0; font-size: 13px; }
+.card .media-player a { color: var(--muted); }
+.card .media-player iframe { display: block; width: 100%; aspect-ratio: 16 / 9; margin-bottom: 4px; border: 0; border-radius: 10px; background: var(--line); }
+.card .draft { color: var(--hard); font-size: 12px; margin: 8px 0 0; }
+
+
+.options, .events { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+.options button, .events button { text-align: left; }
+.event.chosen { border-color: var(--accent); }
+.pos {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  line-height: 24px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--bg);
+  text-align: center;
+  font-size: 13px;
+}
+ol.events { padding: 0; list-style: none; }
+ol.events li, .mistakes li {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left-width: 4px;
+  border-radius: 10px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+ol.events li.ok { border-left-color: var(--good); }
+ol.events li.bad { border-left-color: var(--again); }
+/* A misplaced row moves past the ones already in place (OrderResult): it passes over them, not under. */
+ol.events.result li { position: relative; }
+ol.events.result li.bad { z-index: 1; }
+ol.events .your-place { color: var(--again); font-weight: 600; }
+small { color: var(--muted); }
+
+.done { text-align: center; padding-top: 15vh; display: flex; flex-direction: column; gap: 12px; }
+.streak { font-size: 20px; font-weight: 600; }
+/* What a review or mock test did to the items, on its result screen. */
+.item-changes { list-style: none; padding: 0; margin: 4px auto; display: flex; flex-direction: column; gap: 8px; text-align: left; }
+.item-changes li { display: flex; align-items: center; gap: 10px; font-weight: 600; }
+.item-changes img { width: 40px; height: 40px; flex: none; }
+.item-changes .shining span { color: var(--good); }
+.item-changes .worn span { color: var(--hard); }
+
+.results .pass { color: var(--good); }
+.results .fail { color: var(--again); }
+.mistakes { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.mistakes .bad { color: var(--again); text-decoration: line-through; }
+.mistakes .ok { color: var(--good); font-weight: 600; }
+
+.rank { text-align: center; margin-bottom: 20px; }
+.rank img { display: block; height: 120px; width: auto; margin: 0 auto 4px; }
+.rank h1 { font-size: 26px; margin: 0; }
+.rank p { color: var(--muted); font-size: 15px; margin: 4px 0 0; }
+.rank .next { color: var(--accent); font-size: 14px; font-weight: 600; margin-top: 8px; }
+.stats h2 { display: flex; align-items: center; gap: 8px; font-size: 16px; margin: 24px 0 8px; }
+.stats h2 svg { flex: none; width: 18px; height: 18px; color: var(--muted); }
+.choices { display: flex; gap: 8px; }
+.choices > * { flex: 1; }
+
+.guide h1 { font-size: 22px; margin: 0 0 12px; }
+.guide h2 { font-size: 16px; margin: 24px 0 8px; color: var(--muted); }
+/* Guide: the daily plan as numbered cards, then a line per topic that opens to its rules. */
+.plan { list-style: none; counter-reset: plan; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.plan li { counter-increment: plan; position: relative; padding: 12px 12px 12px 48px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); line-height: 1.35; }
+.plan li::before { content: counter(plan); position: absolute; left: 12px; top: 12px; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--accent); color: var(--bg); font-size: 13px; font-weight: 700; }
+.plan small, .topic summary small { display: block; margin-top: 2px; color: var(--muted); font-size: 14px; }
+details.topic { border: 1px solid var(--line); border-radius: 12px; background: var(--card); margin-bottom: 8px; }
+.topic summary { display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 10px 12px; list-style: none; cursor: pointer; }
+.topic summary::-webkit-details-marker { display: none; }
+.topic summary > svg { flex: none; color: var(--accent); }
+.topic summary::after { content: "›"; display: inline-block; margin-left: auto; color: var(--muted); font-size: 22px; transition: transform 0.2s ease-out; }
+.topic[open] summary::after { transform: rotate(90deg); }
+.topic ul { margin: 0; padding: 0 16px 12px 52px; display: flex; flex-direction: column; gap: 6px; line-height: 1.4; }
+@media (prefers-reduced-motion: reduce) { .topic summary::after { transition: none; } }
+.sources { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.sources li { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 4px; }
+.sources a { color: var(--accent); font-weight: 600; text-decoration: none; }
+.guide .start { margin-top: 16px; }
+.guide .version { margin-top: 24px; }
+.note-form textarea { display: block; box-sizing: border-box; width: 100%; min-height: 76px; padding: 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--fg); font: inherit; font-size: 16px; resize: vertical; }
+.note-form .choices { margin-top: 8px; justify-content: flex-end; }
+.note-form .choices > * { flex: none; width: auto; min-height: 44px; padding: 9px 16px; font-size: 15px; }
+/* Questions only, two lines at most: the answer stays hidden until the card is opened. */
+.hardest { list-style: none; padding: 0; margin: 0; }
+.hardest li { border-bottom: 1px solid var(--line); }
+.hardest button { display: flex; align-items: center; gap: 12px; width: 100%; padding: 10px 0; border: 0; border-radius: 0; background: none; color: inherit; font: inherit; font-size: 15px; text-align: left; }
+.hardest button > span { flex: 1; min-width: 0; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.hardest small { flex: none; color: var(--again); font-weight: 600; font-size: 13px; }
+.stats .hardest + .primary { margin-top: 10px; }
+.stats .hardest + .primary + .secondary { margin-top: 8px; }
+.stats details.skipped { margin: 0 0 12px; font-size: 14px; }
+.stats details.skipped summary { color: var(--muted); cursor: pointer; min-height: 44px; display: flex; align-items: center; }
+.stats details.skipped ul { list-style: none; margin: 0; padding: 0; }
+.stats details.skipped li { display: flex; align-items: center; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.stats details.skipped li > span { flex: 1; min-width: 0; }
+.stats details.skipped small { display: block; color: var(--muted); font-size: 13px; }
+.stats details.skipped button { flex: none; padding: 8px 12px; font-size: 14px; }
+button.link.back { width: auto; min-height: 44px; padding: 0 12px 0 0; text-align: left; align-self: flex-start; }
+
+/* Lessons: the path is a list of big tap targets, one per lesson; the next one is outlined, finished ones ticked. */
+.lessons h2 { font-size: 16px; margin: 0 0 10px; }
+/* Express mode's note on top of the course: one quiet line, its Turn off inline. */
+.lessons .express button.link { width: auto; padding: 6px 0; color: var(--accent); text-decoration: underline; }
+.path { list-style: none; padding: 0; margin: 0 0 24px; display: flex; flex-direction: column; gap: 8px; }
+.path button { display: flex; align-items: center; gap: 14px; width: 100%; padding: 10px 12px; text-align: left; }
+.path button > span:last-child { display: flex; flex-direction: column; gap: 2px; }
+.path small { font-size: 13px; }
+.path .node { flex: none; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; border: 2px solid var(--line); font-weight: 700; color: var(--muted); }
+.path .next { border-color: var(--accent); }
+.path .next .node { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+.path .finished .node { background: var(--good); border-color: var(--good); color: var(--on-fill); }
+
+/* Every screen's top bar (ScreenHead, and the lesson's ✕ and progress bar): stays on top while the screen scrolls.
+   Opaque and edge to edge: the content slides under it. */
+.screen-head {
+  position: sticky; top: 0; z-index: 2;
+  margin: calc(-1 * (env(safe-area-inset-top) + 16px)) -16px 8px;
+  padding: calc(env(safe-area-inset-top) + 4px) 16px 4px;
+  background: var(--bg);
+}
+.screen-head .meta { margin-bottom: 4px; }
+.lesson-head { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; padding-top: calc(env(safe-area-inset-top) + 10px); padding-bottom: 10px; }
+.lesson-head .close { width: auto; min-width: 44px; min-height: 44px; padding: 0 12px 0 0; text-align: left; font-size: 20px; }
+.bar { flex: 1; height: 10px; border-radius: 999px; background: var(--line); overflow: hidden; }
+.bar > div { height: 100%; background: var(--good); transition: width 0.3s ease-out; }
+.lesson h1 { font-size: 22px; margin: 0 0 16px; }
+.lesson .task { font-size: 18px; margin: 0 0 14px; }
+/* An opened card with pictures pushes Continue below the fold on a phone: it rides just above the tab bar
+   until the page scrolls to where it really sits. */
+.lesson > button.primary, button.continue {
+  position: sticky;
+  bottom: calc(54px + env(safe-area-inset-bottom) + 12px);
+  box-shadow: 0 4px 16px rgb(0 0 0 / 0.2);
+}
+/* An answer's scene: an 8-frame strip played once, its last frame held, then gone so it doesn't cover the question or
+   the first option for long. Straddles the question card's lower edge; taps pass through to what's under it. */
+.card .scene {
+  position: absolute; right: 8px; bottom: -64px; z-index: 1; width: 192px; height: 192px;
+  background-size: 800% 100%; background-repeat: no-repeat; image-rendering: pixelated; pointer-events: none;
+  /* Lifts it off a picture under it. */
+  filter: drop-shadow(0 2px 3px rgb(0 0 0 / 0.45));
+  /* Things fly in from outside the frame and are cut at its edge: faded there, the cut and its shadow don't show. */
+  mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
+  animation: scene-play 0.8s steps(8, jump-none) forwards, scene-gone 0.3s 1.6s forwards;
+}
+@keyframes scene-play { from { background-position-x: 0%; } to { background-position-x: 100%; } }
+@keyframes scene-gone { to { opacity: 0; visibility: hidden; } }
+@media (prefers-reduced-motion: reduce) {
+  .card .scene { animation: scene-gone 0.3s 1.6s forwards; background-position-x: 100%; }
+}
+/* The story as a thread: a dot per beat on one line, the date above the text where the handbook gives one. */
+.thread { list-style: none; margin: 0 0 20px 6px; padding: 0; border-left: 2px solid var(--line); }
+.thread li { position: relative; padding: 0 0 16px 18px; line-height: 1.45; }
+.thread li::before { content: ""; position: absolute; left: -7px; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); }
+.thread .when { display: block; font-size: 13px; font-weight: 700; color: var(--accent); }
+/* Progress's timeline: an event met is a button with its picture; one ahead is a grey dot and "?". */
+.event-line { margin-top: 24px; }
+.event-line li { padding-bottom: 10px; }
+.event-line button { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; line-height: 1.4; cursor: pointer; }
+.event-line img { flex: 0 0 auto; width: 56px; height: 42px; object-fit: cover; object-position: 50% 25%; border-radius: 6px; background: var(--line); }
+.event-line img[src*=".svg."] { object-fit: contain; background: #f2f2f2; }
+.event-line li.ahead::before { background: var(--line); }
+.event-line li.ahead, .event-line li.ahead .when { color: var(--muted); }
+/* The timeline in brief on the course screen: a tick per event, lit once met, oldest on the left. */
+.event-strip { display: flex; flex-direction: column; gap: 8px; width: 100%; margin: 0 0 20px; padding: 12px 14px; text-align: left; }
+.event-strip-head { display: flex; align-items: center; gap: 8px; }
+.event-strip-head svg { flex: none; width: 18px; height: 18px; color: var(--accent); }
+.event-strip-head small { margin-left: auto; color: var(--muted); }
+.event-strip .ticks { display: flex; gap: 1px; height: 22px; align-items: flex-end; }
+.event-strip .ticks span { flex: 1; min-width: 0; height: 40%; border-radius: 1px; background: var(--line); }
+.event-strip .ticks span.met { height: 100%; background: var(--accent); }
+.event-strip-ends { display: flex; justify-content: space-between; color: var(--muted); }
+.lesson .card .hook { margin-top: 12px; }
+.options button:disabled, .match button:disabled { opacity: 1; color: var(--fg); }
+.options button.right, .match button.matched { border-color: var(--good); color: var(--good); font-weight: 600; }
+.options button.wrong, .match button.wrong { border-color: var(--again); color: var(--again); }
+.options button.right::before { content: "✓ "; }
+.options button.wrong::before { content: "✗ "; }
+/* The hint and pictures an answer opens, under the options. No frame of its own: a second card there reads as the
+   question's card torn in two. Still a .card, for the hint and media rules. */
+.card.opened { background: none; border: 0; border-radius: 0; padding: 0; }
+.card.opened .hook { margin-top: 0; }
+.match { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 16px; }
+.match > div { display: flex; flex-direction: column; gap: 10px; }
+.match button { min-height: 64px; padding: 10px; font-size: 15px; }
+.match button.selected, .options button.selected { border-color: var(--accent); color: var(--accent); font-weight: 600; }
+.match button.matched { opacity: 0.45; }
+
+/* Top of Lessons: the review call is the one coloured block, so it reads as "do this first" without a dialog. */
+.cta { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; width: 100%; margin-bottom: 20px; border: 0; background: color-mix(in srgb, var(--hard) 70%, #000); color: #fff; text-align: left; }
+.cta small { color: inherit; font-size: 14px; }
+.lessons .eyebrow { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin: 0 0 8px; }
+.units { list-style: none; padding: 0; margin: 0 0 16px; display: flex; flex-direction: column; gap: 8px; }
+.units .path { margin: 8px 0 8px 12px; }
+.unit { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 6px 12px; width: 100%; padding: 12px; text-align: left; }
+.unit[aria-expanded="true"] { border-color: var(--accent); }
+.unit small { font-size: 13px; }
+.unit .star { color: var(--gold); }
+.unit .star.empty { color: var(--muted); opacity: 0.6; }
+/* A part of the course: its item, what earns it or how it looks, then its units. */
+.part { scroll-margin-top: 12px; }
+.part + .part { margin-top: 20px; }
+.part-head { display: flex; align-items: center; gap: 12px; margin: 0 0 10px; }
+.part-head img { flex: none; width: 44px; height: 44px; }
+.part-head > div { flex: 1; min-width: 0; }
+.part-head h3 { font-size: 17px; margin: 0; }
+.part-head small { display: block; color: var(--muted); font-size: 13px; margin-top: 2px; }
+.part.missing .part-head img { filter: brightness(0); opacity: 0.15; }
+.part.worn .part-head small { color: var(--hard); font-weight: 600; }
+.part-head .polish { flex: none; min-height: 44px; padding: 8px 14px; font-size: 14px; font-weight: 600; border-color: var(--hard); color: var(--hard); }
+@media (prefers-color-scheme: dark) { .part.missing .part-head img { filter: brightness(0) invert(1); } }
+.unit .meter { grid-column: 1 / -1; height: 4px; border-radius: 999px; background: var(--line); overflow: hidden; }
+.unit .meter > span { display: block; height: 100%; background: var(--good); }
+/* Practice: the pass chance as a ring, then one row per kind of practice. */
+.practice h1 { font-size: 22px; margin: 0 0 12px; }
+.practice .readiness { position: relative; width: 180px; margin: 8px auto 24px; text-align: center; }
+.practice .readiness svg { display: block; width: 180px; height: 180px; transform: rotate(-90deg); }
+.practice .readiness circle { fill: none; stroke-width: 10; stroke-linecap: round; }
+.practice .readiness .track { stroke: var(--line); }
+.practice .readiness .fill { stroke: var(--hard); }
+.practice .readiness strong { position: absolute; top: 90px; left: 0; right: 0; transform: translateY(-50%); font-size: 40px; line-height: 1; }
+.practice .readiness figcaption { margin-top: 8px; color: var(--muted); }
+.practice-rows { display: flex; flex-direction: column; margin-bottom: 16px; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.practice-rows button { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 14px; width: 100%; padding: 16px; border: 0; border-radius: 0; text-align: left; }
+.practice-rows button + button { border-top: 1px solid var(--line); }
+.practice-rows small { display: block; color: var(--muted); font-size: 14px; font-weight: 400; }
+.practice-rows em { font-style: normal; color: var(--hard); }
+.practice-rows .chevron { color: var(--muted); font-size: 22px; }
+.practice-rows button:disabled { opacity: 0.45; }
+/* Recommended: 24 mistakes are a day old. Below that the round still opens, just without the highlight. */
+.practice-rows .recommended { background: color-mix(in srgb, var(--hard) 14%, var(--card)); }
+.practice-rows .recommended svg { color: var(--hard); }
+/* "Flag as wrong" sits in the corner of every card; the first line leaves room for it. */
+.card, .mistakes li { position: relative; }
+.card > :first-child, .mistakes li > :first-child { padding-right: 28px; }
+button.flag { position: absolute; top: 2px; right: 2px; display: flex; width: auto; margin: 0; padding: 14px; border: 0; background: none; color: var(--muted); cursor: pointer; }
+button.flag svg { width: 16px; height: 16px; }
+button.flag[aria-pressed="true"] { color: var(--fg); }
+button.flag[aria-pressed="true"] .cloth { fill: currentColor; }
+button.flag.failed { color: var(--again); }
+button.flag:disabled { opacity: 1; cursor: default; }
+.flag-note { color: var(--muted); font-size: 13px; margin: 12px 0 0; }
+/* Feedback in Guide: a card with an icon; on success the whole card becomes the thank-you. */
+.feedback { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px; }
+.feedback-head, .feedback.sent { display: flex; gap: 12px; align-items: flex-start; }
+.feedback-head { margin-bottom: 14px; }
+.feedback strong { display: block; font-size: 16px; }
+.feedback p { margin: 2px 0 0; color: var(--muted); font-size: 14px; }
+.feedback-icon { flex: none; display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 50%; background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); }
+.feedback-icon svg { width: 18px; height: 18px; }
+.feedback.sent { border-color: color-mix(in srgb, var(--good) 45%, var(--line)); background: color-mix(in srgb, var(--good) 7%, var(--card)); }
+.feedback.sent .feedback-icon { background: var(--good); color: var(--card); }
+.feedback.sent button.link { width: auto; padding: 0; margin-top: 8px; color: var(--accent); }
+.feedback p.feedback-error { color: var(--again); margin: 0 0 8px; }
+/* A finished lesson whose cards are fading, and the checkpoint closing each unit. */
+.path .fading .node { border-color: var(--hard); color: var(--hard); }
+/* The quick round reads as a link on the lesson's own card, not a second card: it sits over the card's corner. */
+.path .with-round { position: relative; }
+.path .with-round > button:first-child { padding-right: 112px; }
+.path button.quick-round { position: absolute; right: 1px; bottom: 1px; width: auto; min-height: 44px; padding: 0 14px; border: 0; background: none; font-size: 14px; font-weight: 600; color: var(--hard); }
+.path button:disabled { opacity: 0.55; }
+/* "Don't mix them up": a place under each question for its answer, the answers below to drag or tap there. */
+.card.contrast { margin-bottom: 10px; }
+.contrast .slot { margin: 12px 0 0; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; font-size: 15px; font-weight: 600; }
+/* An empty place waits with a dashed edge, and turns accent while an answer is picked to go there. */
+.contrast .slot.drop { display: flex; align-items: center; min-height: 52px; box-sizing: border-box; border-style: dashed; color: var(--muted); font-weight: 400; cursor: pointer; }
+.contrast .slot.drop.ready { border-color: var(--accent); color: var(--accent); }
+.contrast .slot.drop.filled { padding: 4px; border-style: solid; }
+.bank { display: flex; flex-direction: column; gap: 8px; min-height: 52px; margin: 16px 0; }
+/* Answers to place; touch-action keeps a drag from scrolling the page. */
+.chip { width: 100%; text-align: left; touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab; }
+.chip.selected { border-color: var(--accent); color: var(--accent); font-weight: 600; }
+.chip.dragging { position: relative; z-index: 5; cursor: grabbing; box-shadow: 0 6px 20px rgb(0 0 0 / 0.25); }
+.contrast .slot.right { border: 1px solid var(--good); color: var(--good); font-weight: 600; }
+/* A wrong slot keeps the learner's pick, struck out, above the right answer. */
+.contrast .slot.wrong { border: 1px solid var(--again); color: var(--good); font-weight: 600; }
+.contrast .slot.wrong s { display: block; color: var(--again); font-weight: 400; margin-bottom: 4px; }
+/* Exam forecast on Progress. */
+.forecast { padding: 14px 16px 12px; margin: 0 0 12px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+.forecast-head { display: flex; align-items: center; gap: 10px; }
+.forecast-head svg { flex: none; width: 22px; height: 22px; color: var(--accent); }
+.forecast-head strong { font-size: 34px; line-height: 1; letter-spacing: -0.02em; }
+.forecast-head strong small { font-size: 16px; color: var(--muted); font-weight: 600; }
+.forecast-head span { font-size: 13px; line-height: 1.35; color: var(--muted); }
+.forecast-head b { color: var(--fg); }
+/* The test's 0–24 scale: pass zone, mock dots, the forecast marker on top. */
+.forecast .scale { position: relative; height: 12px; margin: 26px 0 4px; border-radius: 6px; background: var(--line); }
+.forecast .pass-zone { position: absolute; top: 0; bottom: 0; right: 0; border-radius: 0 6px 6px 0; background: color-mix(in srgb, var(--good) 35%, var(--line)); }
+.forecast .pass-zone small { position: absolute; bottom: 100%; left: 0; margin-bottom: 4px; transform: translateX(-50%); font-size: 11px; font-weight: 600; color: var(--good); white-space: nowrap; }
+.forecast .pass-zone::before { content: ""; position: absolute; left: 0; top: -4px; bottom: -4px; width: 2px; background: var(--good); }
+.forecast .mock { position: absolute; top: 50%; width: 8px; height: 8px; margin: -4px 0 0 -4px; border-radius: 50%; background: var(--fg); }
+.forecast .goal { position: absolute; top: 50%; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; border: 2px solid var(--accent); background: var(--card); }
+.forecast .you { position: absolute; top: -6px; width: 4px; height: 24px; margin-left: -2px; border-radius: 2px; background: var(--accent); box-shadow: 0 0 0 2px var(--card); }
+.forecast .scale-ends { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); }
+.forecast p { margin: 6px 0 0; font-size: 13px; color: var(--muted); }
+.forecast details { margin-top: 6px; font-size: 13px; line-height: 1.45; color: var(--muted); }
+.forecast summary { cursor: pointer; color: var(--accent); }
+.stat-tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.stat-tiles .stat { display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+.stat-tiles strong { font-size: 22px; line-height: 1.1; }
+.stat-tiles strong small { font-size: 13px; color: var(--muted); font-weight: 600; }
+.stat-tiles span { font-size: 12px; line-height: 1.3; color: var(--muted); }
+.legend { display: flex; align-items: center; gap: 6px; margin: 0 0 8px; font-size: 12px; color: var(--muted); }
+.legend i { display: inline-block; width: 10px; height: 10px; margin-left: 6px; border-radius: 3px; background: var(--line); }
+.legend i:first-child { margin-left: 0; }
+.legend i.learned, .chapter-bars .learned { background: var(--accent); }
+.legend i.met, .chapter-bars .met { background: color-mix(in srgb, var(--accent) 35%, var(--line)); }
+.chapter-bars { list-style: none; margin: 0 0 8px; padding: 0; display: grid; gap: 12px; }
+.chapter-bars li { display: grid; grid-template-columns: 1fr auto; gap: 4px 8px; font-size: 14px; }
+.chapter-bars .count { color: var(--muted); font-variant-numeric: tabular-nums; }
+.chapter-bars .bar { grid-column: 1 / -1; position: relative; height: 8px; border-radius: 4px; overflow: hidden; background: var(--line); }
+.chapter-bars .bar span { position: absolute; top: 0; bottom: 0; left: 0; }
+/* The unit checkpoint is an event, so it is gold everywhere: its row, the button leading to it, its own run. */
+.path .checkpoint { background: color-mix(in srgb, var(--gold) 9%, var(--card)); border-color: color-mix(in srgb, var(--gold) 45%, var(--line)); }
+.path .checkpoint .node { border-color: var(--gold); color: var(--gold); }
+.path .checkpoint.next, .path .checkpoint.next .node { border-color: var(--gold); }
+.path .checkpoint.next .node, .path .checkpoint.finished .node { background: var(--gold); color: var(--card); }
+button.primary.checkpoint-next { display: flex; flex-direction: column; align-items: center; gap: 2px; background: var(--gold); color: #1b1b1b; }
+button.primary.checkpoint-next small { font-size: 13px; font-weight: 400; color: rgb(27 27 27 / 0.75); }
+.lesson.checkpoint .bar > div { background: var(--gold); }
+.done.checkpoint .eyebrow { color: var(--gold); font-weight: 700; margin: 0; }
+/* The items under the rank: a faint silhouette until found; a worn one is a button to polish. */
+.items { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: -8px 0 20px; }
+.item { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 2px; min-width: 0; }
+.item:disabled { color: var(--fg); cursor: default; }
+.item img { width: 52px; height: 52px; }
+.item span { font-size: 13px; font-weight: 600; }
+.item small { font-size: 11px; color: var(--muted); white-space: nowrap; }
+.item.missing img { filter: brightness(0); opacity: 0.15; }
+.item.worn { border-color: var(--hard); }
+.item.worn small { color: var(--hard); font-weight: 600; }
+@media (prefers-color-scheme: dark) { .item.missing img { filter: brightness(0) invert(1); } }
+/* A promotion after a checkpoint: the new rank's head, as at the top of Progress, popping in. */
+.promoted { margin: 4px 0 8px; text-align: center; }
+.promoted .eyebrow { margin: 0; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--gold); }
+.promoted img { display: block; height: 120px; width: auto; margin: 0 auto 6px; animation: promoted 0.5s cubic-bezier(0.3, 1.6, 0.6, 1) both; }
+.promoted img.found { height: 96px; }
+.promoted h2 { font-size: 26px; margin: 2px 0 0; }
+@keyframes promoted { from { transform: scale(0.4); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .promoted img { animation: none; } }
+/* A list answer as tiles (Duolingo's word bank): short items wrap side by side; after Check, a missed item shows dashed. */
+.tiles-count { margin: 0 0 8px; }
+.timer { display: flex; align-items: center; gap: 8px; margin: 0 0 12px; color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+.timer .bar { height: 4px; }
+.lesson .timer .bar > div { background: var(--muted); transition: width 0.25s linear; }
+@media (prefers-reduced-motion: reduce) { .lesson .timer .bar > div { transition: none; } }
+.tiles { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.tiles button { padding: 10px 14px; font-size: 15px; text-align: left; }
+.tiles button:disabled { opacity: 1; color: var(--fg); }
+.tiles button.selected { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 14%, var(--card)); color: var(--fg); font-weight: 600; }
+.tiles button.right { border-color: var(--good); background: color-mix(in srgb, var(--good) 16%, var(--card)); color: var(--good); font-weight: 600; }
+.tiles button.wrong { border-color: var(--again); color: var(--again); text-decoration: line-through; }
+.tiles button.missed { border: 1px dashed var(--good); color: var(--good); }
+/* Settings on Progress: a label on the left, an iOS-style switch on the right (a styled checkbox, so it stays a
+   real form control for screen readers and the keyboard). */
+.setting { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); cursor: pointer; }
+.setting + .setting { margin-top: 8px; }
+.setting > span { display: flex; flex-direction: column; gap: 2px; }
+.setting small { color: var(--muted); font-size: 13px; }
+.setting input[role="switch"] { appearance: none; flex: none; position: relative; width: 50px; height: 30px; margin: 0; border-radius: 999px; background: var(--line); cursor: pointer; transition: background 0.2s; }
+.setting input[role="switch"]::after { content: ""; position: absolute; top: 3px; left: 3px; width: 24px; height: 24px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgb(0 0 0 / 0.3); transition: transform 0.2s; }
+.setting input[role="switch"]:checked { background: var(--good); }
+.setting input[role="switch"]:checked::after { transform: translateX(20px); }
+.setting input[role="switch"]:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.setting-group { margin: 8px 0 0; padding: 0; border: 0; min-width: 0; }
+.setting-group legend { display: flex; flex-direction: column; gap: 2px; padding: 12px 2px 8px; }
+.setting-group legend small { color: var(--muted); font-size: 13px; }
+.setting-group + .setting, .setting-group .setting + .setting { margin-top: 8px; }
+.setting input[type="radio"] { flex: none; width: 22px; height: 22px; margin: 0; accent-color: var(--fg); cursor: pointer; }
+.setting-group .retry { margin-top: 8px; }
+
+/* An item up close: the picture grows out of the shelf, then what it covers and what to do about it. */
+.modal { padding: 0; border: 0; background: var(--bg); color: var(--fg); }
+.modal::backdrop { background: rgb(0 0 0 / 0.6); }
+.item-detail { width: min(340px, calc(100% - 32px)); border-radius: 16px; text-align: center; }
+.item-detail > div { padding: 24px 20px 12px; }
+.item-detail img { display: block; width: 160px; height: 160px; margin: 0 auto 12px; animation: item-zoom 0.3s ease-out; }
+.item-detail h2 { display: block; font-size: 26px; margin: 2px 0 8px; }
+.item-detail .eyebrow { margin: 0; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+.item-detail .state { margin-top: 4px; }
+.item-detail.worn .state { color: var(--hard); font-weight: 600; }
+.item-detail.missing img { filter: brightness(0); opacity: 0.15; }
+@media (prefers-color-scheme: dark) { .item-detail.missing img { filter: brightness(0) invert(1); } }
+@keyframes item-zoom { from { transform: scale(0.35); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .item-detail img { animation: none; } }
+
+/* A card's picture over the whole screen, on black whatever the theme: a picture reads best on a dark surround. */
+.picture-zoom { width: 100vw; height: 100dvh; max-width: none; max-height: none; background: #000; color: #fff; }
+.picture-zoom > div { height: 100%; }
+.picture-zoom figure { box-sizing: border-box; height: 100%; margin: 0; padding: max(16px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom)); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; overflow: hidden; cursor: zoom-out; }
+.picture-zoom img { display: block; max-width: 100%; max-height: calc(100% - 40px); object-fit: contain; border-radius: 6px; animation: item-zoom 0.25s ease-out; }
+.picture-zoom img[src*=".svg."] { background: #f2f2f2; }
+/* The image takes every gesture itself: the page around it must not scroll or zoom. */
+.picture-zoom img { position: relative; touch-action: none; cursor: zoom-in; }
+.picture-zoom img.zoomed { cursor: grab; }
+/* Stays readable above a zoomed image. */
+.picture-zoom figcaption { position: relative; z-index: 1; padding: 2px 8px; border-radius: 6px; background: rgb(0 0 0 / 0.6); }
+.picture-zoom .close { position: absolute; top: max(8px, env(safe-area-inset-top)); right: 8px; z-index: 2; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: rgb(0 0 0 / 0.5); color: #fff; font-size: 20px; }
+.picture-zoom figcaption { font-size: 14px; text-align: center; color: rgb(255 255 255 / 0.8); }
+.picture-zoom .count { white-space: nowrap; }
+.picture-zoom .step { position: absolute; top: 50%; z-index: 2; width: 44px; height: 44px; margin-top: -22px; padding: 0; border: 0; border-radius: 50%; background: rgb(0 0 0 / 0.5); color: #fff; font-size: 28px; line-height: 1; }
+.picture-zoom .step.prev { left: 8px; }
+.picture-zoom .step.next { right: 8px; }
+.picture-zoom .step:disabled { opacity: 0.3; }
+@media (prefers-reduced-motion: reduce) { .picture-zoom img { animation: none; } }
+
+/* The flag's note, at the top so the on-screen keyboard can't cover it. */
+.flag-sheet { width: min(420px, calc(100% - 32px)); margin: max(16px, env(safe-area-inset-top)) auto auto; border: 1px solid var(--line); border-radius: 16px; background: var(--card); }
+.flag-sheet > div { padding: 16px; }
+.flag-sheet h2 { font-size: 18px; margin: 0 0 4px; }
+.flag-sheet .meta { margin-bottom: 10px; }
+/* A question before a step that can't be undone, such as leaving a lesson. */
+.confirm { width: min(340px, calc(100% - 32px)); border-radius: 16px; }
+.confirm > div { display: flex; flex-direction: column; gap: 8px; padding: 20px; }
+.confirm h2 { font-size: 20px; margin: 0; }
+.confirm p { margin: 0 0 8px; }
+/* Mock test: the paper's clock, red for its last minutes; Back and Next; the review list before Finish. */
+.exam-run .timer .bar > div { background: var(--muted); }
+.timer.warn { color: var(--again); font-weight: 600; }
+.timer.warn .bar > div { background: var(--again); }
+/* A true-or-false question: the answer put to the learner, under the question. */
+.exam-run .claim { margin: 12px 0 0; padding: 10px 12px; border-left: 3px solid var(--accent); background: var(--bg); font-size: 17px; font-weight: 600; }
+.exam-run .claim .meta { display: block; margin: 0 0 2px; font-size: 13px; font-weight: 400; }
+.exam-nav { margin-bottom: 8px; }
+.exam-nav button { min-height: 48px; }
+.paper { list-style: none; counter-reset: q; margin: 0 0 16px; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.paper li { counter-increment: q; }
+.paper button { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; text-align: left; }
+.paper button span::before { content: counter(q) ". "; color: var(--muted); }
+.paper button small { color: var(--accent); font-weight: 600; }
+.paper button.blank { border-color: var(--hard); }
+.paper button.blank small { color: var(--hard); }
+.mistakes .bad::before { content: "✗ "; }
+.mistakes .ok::before { content: "✓ "; }
+/* The speaker beside a question, left of the flag. */
+button.speak { position: absolute; top: 2px; right: 46px; display: flex; width: auto; margin: 0; padding: 14px; border: 0; background: none; color: var(--muted); cursor: pointer; }
+button.speak svg { width: 20px; height: 20px; }
+button.speak.speaking { color: var(--accent); }
+button.speak.speaking svg { animation: speak-pulse 1s ease-in-out infinite; }
+@keyframes speak-pulse { 50% { opacity: 0.4; transform: scale(1.12); } }
+@media (prefers-reduced-motion: reduce) { button.speak.speaking svg { animation: none; } }
+.card:has(> button.speak) > :first-child { padding-right: 76px; }

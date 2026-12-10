@@ -1,0 +1,318 @@
+{
+  "id": "international",
+  "title": "The UK and the world",
+  "lessons": [
+    {
+      "id": "international-commonwealth",
+      "title": "What the Commonwealth is",
+      "story": [
+        {
+          "text": "The **Commonwealth** brings together countries that **support each other and work towards shared goals in democracy and development**.",
+          "cards": [
+            "g-commonwealth-def"
+          ]
+        },
+        {
+          "text": "Most of its member states **were once part of the British Empire**; a few that never were have joined as well.",
+          "cards": [
+            "g-commonwealth-origin"
+          ]
+        },
+        {
+          "text": "Its ceremonial head is the monarch, today **King Charles III**.",
+          "cards": [
+            "g-commonwealth-head"
+          ]
+        },
+        {
+          "text": "Joining is **voluntary**, and the Commonwealth has **no power over its members**, though it **can suspend** a membership. It rests on three core values: **democracy, good government and the rule of law**.",
+          "cards": [
+            "g-commonwealth-voluntary",
+            "g-commonwealth-values"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Commonwealth's head",
+          "King Charles III"
+        ],
+        [
+          "Most Commonwealth members",
+          "Once in the British Empire"
+        ],
+        [
+          "Commonwealth membership",
+          "Voluntary"
+        ],
+        [
+          "Commonwealth core values",
+          "Democracy, rule of law"
+        ]
+      ]
+    },
+    {
+      "id": "international-members",
+      "title": "Commonwealth members",
+      "story": [
+        {
+          "text": "The handbook lists the members by region. In Asia: **Bangladesh**, India, Pakistan, Sri Lanka, Malaysia, Singapore.",
+          "cards": [
+            "g-commonwealth-member"
+          ]
+        },
+        {
+          "text": "In Europe, besides the UK, just two: **Cyprus and Malta**. Keep them in mind; both turn up again on the EU list.",
+          "cards": [
+            "g-commonwealth-europe"
+          ]
+        },
+        {
+          "text": "In Africa: Ghana, Kenya, Nigeria, South Africa, **Mozambique**, **Namibia**, **Cameroon**, Rwanda, Uganda, Zambia and more.",
+          "cards": [
+            "g-commonwealth-africa",
+            "g-commonwealth-africa-pair"
+          ]
+        },
+        {
+          "text": "In the Pacific: Australia, New Zealand, Fiji, **Nauru** and others. In the Caribbean and Americas: Jamaica, Barbados, Dominica, **Trinidad and Tobago** and others.",
+          "cards": [
+            "g-commonwealth-pacific",
+            "g-commonwealth-caribbean"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Bangladesh",
+          "Asia"
+        ],
+        [
+          "Malta",
+          "Europe"
+        ],
+        [
+          "Mozambique",
+          "Africa"
+        ],
+        [
+          "Nauru",
+          "Pacific"
+        ],
+        [
+          "Trinidad and Tobago",
+          "Caribbean and Americas"
+        ]
+      ]
+    },
+    {
+      "id": "international-eec",
+      "title": "The EEC is born",
+      "story": [
+        {
+          "when": "25 March 1957",
+          "text": "Six countries of western Europe, **Belgium, France, Germany, Italy, Luxembourg and the Netherlands**, sign the **Treaty of Rome** on **25 March 1957**.",
+          "cards": [
+            "g-eec-six",
+            "g-treaty-rome",
+            "g-treaty-rome-date"
+          ]
+        },
+        {
+          "text": "The group they form is the **European Economic Community (EEC)**: the original name of what is now the European Union.",
+          "cards": [
+            "g-eec-name"
+          ]
+        },
+        {
+          "when": "1973",
+          "text": "The UK at first chooses to stay out, then becomes a member in **1973**.",
+          "cards": [
+            "g-uk-joins-eec"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Treaty of Rome",
+          "Signed 25 March 1957"
+        ],
+        [
+          "1973",
+          "UK joins the EEC"
+        ],
+        [
+          "The EU's original name",
+          "EEC"
+        ],
+        [
+          "Founding countries",
+          "Six"
+        ]
+      ]
+    },
+    {
+      "id": "international-brexit",
+      "title": "Brexit and after",
+      "story": [
+        {
+          "when": "2020",
+          "text": "After the Brexit vote the UK leaves the EU. **Brexit** officially takes place in **2020**, at **23:00 GMT on 31 January 2020**.",
+          "cards": [
+            "g-brexit",
+            "g-brexit-time"
+          ]
+        },
+        {
+          "text": "The EU now has **27** member states. **Croatia** is one of them, and so are Cyprus and Malta, which are in the Commonwealth too.",
+          "cards": [
+            "g-eu-27",
+            "g-eu-member"
+          ]
+        },
+        {
+          "when": "2024",
+          "text": "Under the Retained EU Law (Revocation and Reform) Act 2023, retained general principles of EU law are no longer part of UK law from **2024**.",
+          "cards": [
+            "g-eu-law-2024"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "31 January 2020",
+          "UK leaves the EU"
+        ],
+        [
+          "EU member states now",
+          "27"
+        ],
+        [
+          "Cyprus and Malta",
+          "EU and Commonwealth"
+        ],
+        [
+          "Retained EU general principles",
+          "Leave UK law in 2024"
+        ]
+      ],
+      "order": [
+        "Treaty of Rome signed",
+        "UK joins the EEC",
+        "UK leaves the EU",
+        "Retained EU general principles leave UK law"
+      ],
+      "orderWhen": {
+        "Treaty of Rome signed": "1957",
+        "UK joins the EEC": "1973",
+        "UK leaves the EU": "2020",
+        "Retained EU general principles leave UK law": "2024"
+      }
+    },
+    {
+      "id": "international-council-europe",
+      "title": "The Council of Europe",
+      "story": [
+        {
+          "text": "Not to be mixed up with the EU: the Council of Europe is a **separate** body. As of September 2026 it has **46** member countries, the UK among them.",
+          "cards": [
+            "g-council-europe-separate",
+            "g-council-europe-47"
+          ]
+        },
+        {
+          "text": "Its task is **protecting and promoting human rights** in its member countries.",
+          "cards": [
+            "g-council-europe-role"
+          ]
+        },
+        {
+          "text": "**The Council of Europe** cannot make laws. It draws up conventions and charters instead; the best known is the European Convention on Human Rights.",
+          "cards": [
+            "g-council-europe-laws"
+          ]
+        },
+        {
+          "text": "The EU's laws, by contrast, are called **directives, regulations or framework decisions**.",
+          "cards": [
+            "g-eu-laws"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "Council of Europe members",
+          "46"
+        ],
+        [
+          "EU member states",
+          "27"
+        ],
+        [
+          "Conventions and charters",
+          "Council of Europe's output"
+        ],
+        [
+          "EU laws",
+          "Directives and regulations"
+        ]
+      ]
+    },
+    {
+      "id": "international-un-nato",
+      "title": "The UN and NATO",
+      "story": [
+        {
+          "text": "The UK is a member of the **United Nations**, set up **after the Second World War**. It has **more than 190** member countries.",
+          "cards": [
+            "g-un-founded",
+            "g-un-members"
+          ]
+        },
+        {
+          "text": "Its purpose: to **prevent war** and to **promote international peace and security**.",
+          "cards": [
+            "g-un-aim"
+          ]
+        },
+        {
+          "text": "Its **Security Council** has **15** members and **recommends action** in international crises and when peace is threatened. The UK is one of its **5** permanent members.",
+          "cards": [
+            "g-security-council-15",
+            "g-security-council-perm",
+            "g-security-council-role"
+          ]
+        },
+        {
+          "text": "The UK also belongs to **NATO**: European and North American countries that agree to **help each other if attacked**. NATO also aims to **maintain peace between all its members**.",
+          "cards": [
+            "g-nato",
+            "g-nato-peace"
+          ]
+        }
+      ],
+      "match": [
+        [
+          "United Nations",
+          "Prevent war, promote peace"
+        ],
+        [
+          "NATO",
+          "Help each other if attacked"
+        ],
+        [
+          "Council of Europe",
+          "Human rights"
+        ],
+        [
+          "Commonwealth",
+          "Democracy and development"
+        ],
+        [
+          "UN Security Council members",
+          "15"
+        ]
+      ]
+    }
+  ]
+}
