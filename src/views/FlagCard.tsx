@@ -49,7 +49,7 @@ export function FlagCard({ card }: { card: StudyCard }) {
               <h2 id="flag-sheet-title">Flag this card</h2>
               <p class="meta">{card.front}</p>
               <NoteForm
-                placeholder="What's wrong with it? (optional)"
+                placeholder="What's wrong with it? (optional, public)"
                 initial={draft}
                 sendLabel="Send flag"
                 onSend={(note) => (close(), send(note))}

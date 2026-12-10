@@ -79,7 +79,7 @@ const SECTIONS: { icon: IconName; title: string; summary: string; points: string
     summary: "Flag a card",
     points: [
       "Tap the flag in the corner of any card that looks wrong, in lessons, reviews, Mistakes or the mock test.",
-      "Add a note if you like: it goes straight to the author.",
+      "Add a note if you like. It is posted as a public GitHub issue, so leave out personal details.",
     ],
   },
 ];
@@ -207,7 +207,7 @@ function Feedback() {
         </span>
         <div>
           <strong>Thanks!</strong>
-          <p>Your message reached the author.</p>
+          <p>Your message is posted on GitHub.</p>
           <button class="link" onClick={() => setState("writing")}>
             Send another
           </button>
@@ -226,7 +226,7 @@ function Feedback() {
         </span>
         <div>
           <strong>Found a bug or have an idea?</strong>
-          <p>Write a line — it goes straight to the author.</p>
+          <p>Write a line. It is posted as a public GitHub issue, so leave out personal details.</p>
         </div>
       </div>
       {state === "writing" || state === "failed" ? (
