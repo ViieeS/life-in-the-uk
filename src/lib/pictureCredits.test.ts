@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { deck } from "../data/deck";
 import found from "./picture-credits.json";
+import { creditsDue, fileName } from "./pictureCredits";
 
 const onCards = new Set(deck.flatMap((c) => [...(c.look ?? []), ...Object.values(c.mapPhotos ?? {})]).map((p) => p.src));
 
@@ -19,5 +20,12 @@ describe("picture credits", () => {
       ([, c]) => !c.licence || !/^https:\/\/(commons\.wikimedia|en\.wikipedia)\.org\/wiki\/File:/.test(c.page),
     );
     expect(bad).toEqual([]);
+  });
+
+  it("list every picture whose licence asks for a credit, and no public domain one", () => {
+    const due = creditsDue();
+    expect(due.filter((c) => /^(Public domain|PD|CC0)$/.test(c.licence))).toEqual([]);
+    expect(due.length).toBe(Object.values(found).filter((c) => /^(CC BY|OGL|GFDL|Attribution)/.test(c.licence)).length);
+    expect(due.every((c) => fileName(c) && !fileName(c).includes("File:"))).toBe(true);
   });
 });

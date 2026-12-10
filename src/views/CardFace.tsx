@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import { explainedIn } from "../lib/glossary";
 import { englishName, useHintPack } from "../lib/hintPacks";
-import { creditOf } from "../lib/pictureCredits";
+import { CreditLine } from "./Credit";
 import { focusOf } from "../lib/pictureFocus";
 import { asksToChoose, makeQuestion } from "../lib/quiz";
 import { CHAPTERS, type Picture, type StudyCard } from "../types";
@@ -183,12 +183,6 @@ export function Media({ card }: { card: StudyCard }) {
               </button>
             )}
           </div>
-          {mapPhoto && !broken.includes(mapPhoto.src) && (
-            <p class="photo-caption">
-              Photo: {mapPhoto.title}
-              <PictureCredit src={mapPhoto.src} />
-            </p>
-          )}
         </div>
       )}
       {images && images.length > 0 && (
@@ -202,7 +196,6 @@ export function Media({ card }: { card: StudyCard }) {
                 <a href={`https://en.wikipedia.org/wiki/${encodeURIComponent(i.title.replace(/ /g, "_"))}`} target="_blank" rel="noopener">
                   {i.title}
                 </a>
-                <PictureCredit src={i.src} />
               </figcaption>
             </figure>
           ))}
@@ -219,44 +212,6 @@ export function Media({ card }: { card: StudyCard }) {
       ))}
       {card.listen && <Player recordings={card.listen} />}
     </>
-  );
-}
-
-/**
- * An ⓘ after a picture's caption that opens its credit below, so the card stays uncluttered; the zoomed picture shows
- * the credit outright.
- */
-function PictureCredit({ src }: { src: string }) {
-  const [open, setOpen] = useState(false);
-  return (
-    <>
-      <button class={open ? "credit-toggle on" : "credit-toggle"} aria-expanded={open} aria-label="Picture credit" onClick={() => setOpen(!open)}>
-        ⓘ
-      </button>
-      {open && <CreditLine src={src} />}
-    </>
-  );
-}
-
-/** Author, licence and the file page on Wikimedia, which credit a picture under CC BY, CC BY-SA, OGL and GFDL. */
-function CreditLine({ src }: { src: string }) {
-  const credit = creditOf(src);
-  if (!credit) return null;
-  return (
-    <span class="credit">
-      {credit.author && <>{credit.author} · </>}
-      {credit.licenceUrl ? (
-        <a href={credit.licenceUrl} target="_blank" rel="noopener">
-          {credit.licence}
-        </a>
-      ) : (
-        credit.licence
-      )}
-      {" · "}
-      <a href={credit.page} target="_blank" rel="noopener">
-        {credit.page.startsWith("https://en.wikipedia.org/") ? "Wikipedia" : "Wikimedia Commons"}
-      </a>
-    </span>
   );
 }
 

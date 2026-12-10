@@ -1,5 +1,6 @@
 import { useState } from "preact/hooks";
 import { versionLabel } from "../lib/version";
+import { Credits } from "./Credit";
 import { Icon, type IconName } from "./Icon";
 import { NoteForm } from "./NoteForm";
 
@@ -176,6 +177,7 @@ export function Guide({ onStart }: { onStart: () => void }) {
 
       <h2>Feedback</h2>
       <Feedback />
+      <Credits />
       <p class="meta version">Version {versionLabel()}</p>
     </section>
   );

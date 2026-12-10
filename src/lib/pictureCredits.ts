@@ -17,3 +17,21 @@ const CREDITS: Record<string, Credit> = found;
 export function creditOf(src: string): Credit | undefined {
   return CREDITS[src];
 }
+
+/** Licences that ask for no credit. Every other one (CC BY, CC BY-SA, OGL, GFDL) asks for author, licence and a link. */
+const NO_CREDIT_NEEDED = new Set(["Public domain", "PD", "CC0", "No restrictions", "Copyrighted free use"]);
+
+/** The file's name as Wikimedia shows it, from its page URL. */
+export function fileName(credit: Credit): string {
+  return decodeURIComponent(credit.page.split("File:")[1] ?? credit.page).replace(/_/g, " ");
+}
+
+/**
+ * The pictures whose licence asks for a credit, by file name. The app credits them on one page rather than on every
+ * card, which CC licences allow ("any reasonable manner based on the medium").
+ */
+export function creditsDue(): Credit[] {
+  return Object.values(CREDITS)
+    .filter((c) => !NO_CREDIT_NEEDED.has(c.licence))
+    .sort((a, b) => fileName(a).localeCompare(fileName(b)));
+}
