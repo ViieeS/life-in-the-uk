@@ -20,6 +20,15 @@ source for the test.
 Progress lives in the phone's `localStorage` (`lifeuk:v1`; a mock test in progress in `lifeuk:mock`); export it
 before clearing Safari data.
 
+## Install on the home screen
+
+Open <https://life-in-the-uk-6hk.pages.dev> in the phone's browser, then add it to the home screen. It runs full-screen and works offline.
+
+- **iPhone / iPad (Safari or Chrome):** Share → Add to Home Screen (turn on "Open as Web App" if it is offered) → Add.
+- **Android (Chrome):** menu ⋮ → Install app.
+
+Progress stays in the browser's storage, so export it from Progress before clearing browser data or reinstalling.
+
 ## Content
 
 One file per handbook chapter in `src/data/<chapter>.json`, schema in `src/types.ts`. Each card has an English hint
